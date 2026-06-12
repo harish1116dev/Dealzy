@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+    <title>Deal Details - BOGO ON ALL MCSPICY SPECIALS</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-surface": "#1d1c17",
+                        "secondary": "#8b5000",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#a33e00",
+                        "on-tertiary-container": "#fdfcff",
+                        "on-background": "#1d1c17",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#ece8e0",
+                        "inverse-surface": "#32302b",
+                        "surface-container-highest": "#e7e2da",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "tertiary-fixed": "#d6e4f9",
+                        "primary": "#9f3d00",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-surface-variant": "#594137",
+                        "surface-container-low": "#f8f3eb",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#fffbff",
+                        "inverse-on-surface": "#f5f0e8",
+                        "inverse-primary": "#ffb596",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "surface-bright": "#fef9f1",
+                        "on-primary-fixed": "#360f00",
+                        "tertiary": "#505d6f",
+                        "surface-variant": "#e7e2da",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#687688",
+                        "background": "#fef9f1",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdcbf",
+                        "primary-container": "#c74e00",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "surface-container": "#f2ede5",
+                        "secondary-container": "#fea443",
+                        "secondary-fixed-dim": "#ffb872",
+                        "on-error": "#ffffff",
+                        "surface": "#fef9f1",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "outline-variant": "#e1bfb2",
+                        "surface-dim": "#ded9d2",
+                        "primary-fixed": "#ffdbcd",
+                        "outline": "#8d7165",
+                        "on-secondary-container": "#6d3e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .flip-digit {
+            position: relative;
+            perspective: 1000px;
+        }
+
+        .flip-digit::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 1px;
+            background: rgba(0, 0, 0, 0.1);
+            z-index: 10;
+        }
+
+        .kinetic-bg {
+            background: linear-gradient(135deg, #F5F0E8 0%, #FFFFFF 100%);
+        }
+
+        .blur-overlay {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-container">
+    <!-- Top Navigation Anchor -->
+    <header
+        class="fixed top-0 w-full z-50 flex items-center justify-between px-4 h-16 bg-[#F5F0E8] dark:bg-slate-900 transition-colors">
+        <button
+            class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 active:scale-95 transition-all">
+            <span class="material-symbols-outlined text-[#E85D04] dark:text-orange-500">arrow_back</span>
+        </button>
+        <h1 class="text-lg font-bold text-[#0D1B2A] dark:text-slate-100 font-headline">Deal Details</h1>
+        <div class="flex gap-2">
+            <button
+                class="w-10 h-10 flex items-center justify-center rounded-full hover:opacity-80 active:scale-95 transition-all">
+                <span class="material-symbols-outlined text-[#E85D04] dark:text-orange-500">share</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-16 pb-32 max-w-md mx-auto min-h-screen">
+        <!-- Hero Section: Kinetic Curator Aesthetic -->
+        <section class="relative px-4 pt-6 overflow-hidden">
+            <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container-highest">
+                <img alt="Spicy Burger Deal" class="w-full h-full object-cover"
+                    data-alt="Close-up of two gourmet spicy chicken burgers with melting cheese and vibrant toppings on a warm rustic wooden surface with dynamic lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuZwEc6a7bXSkKrCAd7zsfnz4rKThksRdMAuhp5_MnecLevB_IT4Ud1eUtEXkDXmKFHjrVPiiHXLq4Vim3zm4lDnftg0or4WC6_ghL6Y8gQ_vyvT5vmm_ckCX53AIgauZAR9-QKorUnVN2uvwGOCKim6oEOVhiclX7d9aCRbz85dGI_cyHHD4jA0jJrckOFWArmabTRMZHsaXCYi3F4dpDvG23cx-6bGAMhazHMBVHooZX4mJHzP14No_M1d2qw8x3dXVBaXGQyvQ" />
+                <!-- Category Floating Stamp -->
+                <div
+                    class="absolute top-4 left-4 bg-[#E85D04] text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest font-label z-10">
+                    Flash Sale
+                </div>
+            </div>
+            <!-- Overlapping Typography Content -->
+            <div class="relative -mt-12 mx-4 p-6 bg-surface-container-lowest rounded-2xl shadow-sm z-20">
+                <div class="flex justify-between items-start mb-2">
+                    <h2 class="text-2xl font-extrabold font-headline leading-tight tracking-tight text-[#0D1B2A]">
+                        BOGO ON ALL MCSPICY SPECIALS
+                    </h2>
+                    <div class="flex flex-col items-end">
+                        <span class="text-3xl font-black text-primary font-headline italic">50%</span>
+                        <span
+                            class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant">Savings</span>
+                    </div>
+                </div>
+                <p class="text-sm text-on-surface-variant leading-relaxed font-body mb-4">
+                    Double the spice, double the fun. Purchase any McSpicy Special and get another one absolutely free.
+                    Limited time offer only.
+                </p>
+                <div class="flex items-center gap-2 text-xs font-semibold text-secondary">
+                    <span class="material-symbols-outlined text-sm">event_available</span>
+                    Valid until Oct 24, 2023
+                </div>
+            </div>
+        </section>
+        <!-- Flash Sale Countdown: Flip Digit Aesthetic -->
+        <section class="mt-8 px-4">
+            <div class="bg-[#0D1B2A] rounded-2xl p-6 relative overflow-hidden">
+                <!-- Decorative Kinetic Element -->
+                <div class="absolute -right-4 -top-4 w-24 h-24 bg-secondary-container opacity-10 rounded-full blur-3xl">
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#F9A03F] mb-4">Time
+                        Remaining</span>
+                    <div class="flex gap-3 items-center">
+                        <!-- Hour -->
+                        <div class="flex flex-col items-center gap-1">
+                            <div
+                                class="flip-digit w-14 h-16 bg-surface-container-highest rounded-lg flex items-center justify-center">
+                                <span class="text-2xl font-black font-headline text-[#0D1B2A]">02</span>
+                            </div>
+                            <span class="text-[8px] font-bold text-surface-container-low uppercase">Hours</span>
+                        </div>
+                        <span class="text-2xl font-bold text-[#F9A03F] mt-[-1rem]">:</span>
+                        <!-- Minutes -->
+                        <div class="flex flex-col items-center gap-1">
+                            <div
+                                class="flip-digit w-14 h-16 bg-surface-container-highest rounded-lg flex items-center justify-center">
+                                <span class="text-2xl font-black font-headline text-[#0D1B2A]">45</span>
+                            </div>
+                            <span class="text-[8px] font-bold text-surface-container-low uppercase">Mins</span>
+                        </div>
+                        <span class="text-2xl font-bold text-[#F9A03F] mt-[-1rem]">:</span>
+                        <!-- Seconds -->
+                        <div class="flex flex-col items-center gap-1">
+                            <div class="flip-digit w-14 h-16 bg-[#F9A03F] rounded-lg flex items-center justify-center">
+                                <span class="text-2xl font-black font-headline text-[#0D1B2A]">12</span>
+                            </div>
+                            <span class="text-[8px] font-bold text-surface-container-low uppercase">Secs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Shop Info Card -->
+        <section class="mt-8 px-4">
+            <div class="bg-surface-container-lowest rounded-2xl p-4 flex flex-col gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 rounded-xl bg-surface-container-low overflow-hidden flex-shrink-0">
+                        <img alt="Restaurant Logo" class="w-full h-full object-cover"
+                            data-alt="Modern minimalist logo of a burger restaurant on a clean bright background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgbM7dUPFGqjCoIAHrkqcq9tGj64ubouQ0VqOdm4UrKhAHYEVxRlGwnVZgQY8vcKSdusDa_OSZtimvaGr77__V_zCr2fFiXxTMgN2w4xsDRO5JCt9Dz9Z-YBYzGR0r6D-xF9bn3Yno4iW8WCMMbDqUgCSaoGM0gpL_UFucin2W6-a2WCPwT5u_zss07QW-yDNpp4r2CkyaGVQRXFQhIBQ0wTjlZsesoeJYmgn0vMaNPELorfGecS_RIhve7TpnwmVkDqSuW8BE3Xw" />
+                    </div>
+                    <div class="flex-grow">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-lg font-headline text-[#0D1B2A]">Big Bite Burger Co.</h3>
+                            <span
+                                class="text-[10px] font-bold text-secondary bg-secondary-container/20 px-2 py-0.5 rounded-full">0.4
+                                KM AWAY</span>
+                        </div>
+                        <p class="text-xs text-on-surface-variant mt-1">12/A, Cyber Hub, Gurgaon, India</p>
+                    </div>
+                </div>
+                <!-- Mini Map Preview -->
+                <div class="w-full h-24 rounded-xl bg-surface-container-high relative overflow-hidden">
+                    <img alt="Map" class="w-full h-full object-cover opacity-60 grayscale-[0.5]"
+                        data-location="Gurgaon, India"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZDqcAXgC3oaELgrRxumwR5TYmOV5_Vt5__kdfjRi3yxjC8y5oyK3T1M68YeTx9lvjpe8-EsIKSGlqDpw9nKwJjGmRmBesKHlaKntRBotaEMOXj5qb6xv_C3lV9pGUEWI6fHH_h5H7tEE3caybvQvZx5Wsv_H8VVICQ5Kjm7ZHub5Rr-Pyx1i7oHZBTCW7ikET350XcDW9L5T_lg3sLR8u8DpqqW4Bgo25v4kKWOIh2oFUssh6jiCvM54d2sCNMbeVWEFrf2zktmo" />
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div
+                            class="w-8 h-8 bg-primary rounded-full border-4 border-white flex items-center justify-center shadow-lg">
+                            <span class="material-symbols-outlined text-white text-sm"
+                                style="font-variation-settings: 'FILL' 1;">location_on</span>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-2 right-2 bg-white/80 blur-overlay px-2 py-1 rounded-md text-[9px] font-bold uppercase tracking-wider shadow-sm">
+                        Tap for directions
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Redemption Instructions -->
+        <section class="mt-8 px-4 pb-8">
+            <h4 class="text-[10px] font-bold uppercase tracking-[0.15em] text-on-surface-variant mb-3 px-1">How to
+                Redeem</h4>
+            <div class="bg-surface-container-low rounded-2xl p-5 relative overflow-hidden border border-white">
+                <div class="flex items-start gap-4">
+                    <div
+                        class="w-8 h-8 bg-surface-container-highest rounded-full flex items-center justify-center flex-shrink-0">
+                        <span class="material-symbols-outlined text-primary text-xl">qr_code_scanner</span>
+                    </div>
+                    <p class="text-sm font-medium leading-relaxed text-on-surface">
+                        Show the code at the counter to redeem your free burger. Ensure your server is present when
+                        tapping 'Redeem Deal'.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Sticky Bottom CTA Section -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 p-4 bg-white/80 blur-overlay flex gap-3 max-w-md mx-auto">
+        <button
+            class="w-14 h-14 bg-surface-container-highest rounded-[10px] flex items-center justify-center text-on-surface active:scale-95 transition-all">
+            <span class="material-symbols-outlined">favorite</span>
+        </button>
+        <button
+            class="flex-grow h-14 bg-[#E85D04] text-white rounded-[10px] font-bold text-base font-headline flex items-center justify-center gap-2 active:scale-95 transition-all shadow-lg shadow-primary/20">
+            Redeem Deal
+            <span class="material-symbols-outlined text-xl">arrow_forward</span>
+        </button>
+    </div>
+    <!-- Bottom Nav Bar Anchor (Responsive Pivot) -->
+    <nav
+        class="md:hidden fixed bottom-0 w-full z-40 flex justify-around items-center px-4 py-3 pb-safe bg-white dark:bg-slate-950 shadow-[0_-4px_24px_rgba(0,0,0,0.06)] rounded-t-3xl hidden">
+        <div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+            <span class="material-symbols-outlined" data-icon="explore">explore</span>
+            <span class="text-[10px] uppercase tracking-wider font-label">Explore</span>
+        </div>
+        <div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+            <span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+            <span class="text-[10px] uppercase tracking-wider font-label">Saved</span>
+        </div>
+        <div
+            class="flex flex-col items-center justify-center text-[#E85D04] dark:text-orange-400 font-bold bg-[#FEF9F1] dark:bg-orange-900/20 rounded-2xl px-4 py-1">
+            <span class="material-symbols-outlined" data-icon="Confirmation_Number">confirmation_number</span>
+            <span class="text-[10px] uppercase tracking-wider font-label">My Deals</span>
+        </div>
+        <div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+            <span class="material-symbols-outlined" data-icon="person">person</span>
+            <span class="text-[10px] uppercase tracking-wider font-label">Profile</span>
+        </div>
+    </nav>
+</body>
+
+</html>

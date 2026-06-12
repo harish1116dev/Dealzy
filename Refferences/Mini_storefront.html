@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Mini Storefront — Big Bite Burger Co.</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fef9f1;
+        }
+
+        h1,
+        h2,
+        h3,
+        .headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#fef9f1",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fea443",
+                        "on-primary-fixed": "#360f00",
+                        "tertiary": "#505d6f",
+                        "surface-bright": "#fef9f1",
+                        "on-surface-variant": "#594137",
+                        "primary-fixed-dim": "#ffb596",
+                        "outline-variant": "#e1bfb2",
+                        "on-secondary-container": "#6d3e00",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#2d1600",
+                        "inverse-on-surface": "#f5f0e8",
+                        "primary-fixed": "#ffdbcd",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "primary-container": "#c74e00",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f2ede5",
+                        "on-primary-container": "#fffbff",
+                        "tertiary-container": "#687688",
+                        "surface-container-high": "#ece8e0",
+                        "surface-dim": "#ded9d2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f8f3eb",
+                        "secondary-fixed-dim": "#ffb872",
+                        "inverse-surface": "#32302b",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ffdcbf",
+                        "tertiary-fixed": "#d6e4f9",
+                        "surface-container-highest": "#e7e2da",
+                        "primary": "#9f3d00",
+                        "background": "#fef9f1",
+                        "on-tertiary-container": "#fdfcff",
+                        "inverse-primary": "#ffb596",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "surface-tint": "#a33e00",
+                        "secondary": "#8b5000",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-background": "#1d1c17",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "outline": "#8d7165",
+                        "on-surface": "#1d1c17",
+                        "surface-variant": "#e7e2da"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-background min-h-screen pb-32">
+    <!-- TopAppBar -->
+    <header
+        class="w-full sticky top-0 z-50 bg-[#F5F0E8] dark:bg-gray-950 flex items-center justify-between px-6 py-4 w-full">
+        <div class="flex items-center gap-4">
+            <button
+                class="hover:opacity-80 transition-opacity active:scale-95 duration-150 text-[#1D1C17] dark:text-gray-400">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </button>
+            <h1 class="text-xl font-bold text-[#0D1B2A] dark:text-white font-['Plus_Jakarta_Sans']">Big Bite Burger Co.
+            </h1>
+        </div>
+        <button
+            class="hover:opacity-80 transition-opacity active:scale-95 duration-150 text-[#1D1C17] dark:text-gray-400">
+            <span class="material-symbols-outlined">search</span>
+        </button>
+    </header>
+    <main class="px-6 mt-4">
+        <!-- Shop Meta Context -->
+        <div class="flex items-center gap-2 mb-6">
+            <div class="flex items-center gap-1 bg-surface-container-high px-2 py-1 rounded-full">
+                <span class="material-symbols-outlined text-[14px] text-primary"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="text-xs font-semibold tracking-wide">4.8</span>
+            </div>
+            <span class="text-xs text-on-surface-variant font-medium uppercase tracking-wider font-['Inter']">2.4 km •
+                Closed at 11PM</span>
+        </div>
+        <!-- Search & Filter Cluster -->
+        <div class="space-y-4 mb-8">
+            <div class="relative">
+                <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                    <span class="material-symbols-outlined text-outline">search</span>
+                </div>
+                <input
+                    class="w-full bg-surface-container-highest border-none rounded-[10px] py-3 pl-12 pr-4 text-sm focus:ring-1.5 focus:ring-primary placeholder-outline transition-all"
+                    placeholder="Search in Big Bite Burger Co." type="text" />
+            </div>
+            <!-- Category Chips -->
+            <div class="flex gap-2 overflow-x-auto hide-scrollbar -mx-6 px-6 pb-2">
+                <button
+                    class="bg-primary text-white px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap active:scale-95 duration-150">All</button>
+                <button
+                    class="bg-surface-container-lowest text-on-surface px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap active:scale-95 duration-150 border border-outline-variant/30">Burgers</button>
+                <button
+                    class="bg-surface-container-lowest text-on-surface px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap active:scale-95 duration-150 border border-outline-variant/30">Sides</button>
+                <button
+                    class="bg-surface-container-lowest text-on-surface px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap active:scale-95 duration-150 border border-outline-variant/30">Drinks</button>
+                <button
+                    class="bg-surface-container-lowest text-on-surface px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap active:scale-95 duration-150 border border-outline-variant/30">Combos</button>
+            </div>
+        </div>
+        <!-- Product Grid -->
+        <div class="grid grid-cols-2 gap-4">
+            <!-- Product Card 1 -->
+            <div class="bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col group">
+                <div class="relative aspect-square">
+                    <img alt="Gourmet Burger" class="w-full h-full object-cover"
+                        data-alt="close-up of a juicy gourmet wagyu beef burger with melted cheddar cheese and fresh lettuce on a toasted brioche bun"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG0wBTJYJfmaAIlKdYjuwCXCBQuQnY6HyfaCzknWXVyN91Btv7kx6JBicb95STONjol_dyOvgLAO6UtIlDjJHaKZ4SvJqXw5Q8s1p-Nk5sbhi1AzSoT3za-zVNkrfDrzwC5j9-C4FvnT25IeMgdlSptDBHbsIzE4nV5o8MuMLB7ZnQopNUTWbQHS40oKPxxG5664Tns6op8beoOvqIN8_mGDSJTB06dEekaIPSkW5jheZ_tZBJ9wTIf7_iXThQa7uZywBonEcL5v4" />
+                    <div class="absolute top-2 left-2">
+                        <span
+                            class="bg-surface-container-lowest/90 backdrop-blur-md px-2 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider text-primary border border-primary/20">Bestseller</span>
+                    </div>
+                </div>
+                <div class="p-3 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="text-sm font-semibold text-on-surface leading-tight line-clamp-2">Classic Wagyu
+                            Double Cheese</h3>
+                        <div
+                            class="w-3 h-3 border border-[#3B6D11] rounded-[2px] flex items-center justify-center flex-shrink-0 mt-1">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#3B6D11]"></div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-2">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-primary font-bold text-base font-['Inter']">₹449</span>
+                            <span class="text-[10px] text-outline line-through font-medium">₹599</span>
+                        </div>
+                        <button
+                            class="mt-3 w-full bg-primary text-white py-2 rounded-[10px] text-[11px] font-bold uppercase tracking-wider transition-all hover:opacity-90 active:scale-95">Add</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col">
+                <div class="relative aspect-square">
+                    <img alt="Crispy Veggie Burger" class="w-full h-full object-cover"
+                        data-alt="crispy deep-fried vegetable patty burger with spicy mayo and onions on a sesame seed bun with warm ambient lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmYEjur_q4ASha0uIyrVgpdSgXiY67Y-5MPvVJWKiB7wjJzjwZFt1FaCOq4DvBf-U182eQ8gEGTkkw4eSjayyYQ2WGto_n6jbBlp4dlcCO23MXoR7tMD1QjRKyxbWamP3cln5uhJkJcDo2db29CIqSPo-7_Atx8BMuQl6uKmaLP4Q3K3bkDG1gVx3gsvAspoDKdxO5j5UhC3uDf1sxiPscZVKyEMuXsXZbEdnMyeXFLxlWt9XG562ZCd5pwXn_WgpBDKj5X29cXDY" />
+                    <div class="absolute top-2 right-2">
+                        <div class="w-4 h-4 bg-white/80 backdrop-blur rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-[12px] text-primary"
+                                style="font-variation-settings: 'FILL' 0;">favorite</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-3 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="text-sm font-semibold text-on-surface leading-tight line-clamp-2">Spicy Paneer Crunch
+                        </h3>
+                        <div
+                            class="w-3 h-3 border border-[#3B6D11] rounded-[2px] flex items-center justify-center flex-shrink-0 mt-1">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#3B6D11]"></div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-2">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-primary font-bold text-base font-['Inter']">₹289</span>
+                            <span class="text-[10px] text-outline line-through font-medium">₹350</span>
+                        </div>
+                        <button
+                            class="mt-3 w-full border border-outline-variant bg-surface-container-low text-on-surface py-2 rounded-[10px] text-[11px] font-bold uppercase tracking-wider transition-all active:scale-95">Add</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col">
+                <div class="relative aspect-square">
+                    <img alt="French Fries" class="w-full h-full object-cover"
+                        data-alt="golden brown crispy salted french fries served in a paper cone with a small dish of ketchup on a wooden surface"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6_6fZaH60zAHxT7PmksyWJ0o1OvNMlhzrBqoYuGBaNAvEHfTbCXng-JuXsGNyYwZdS_8NthHX3ufvfa3sQXsG9U1cPTYYYMSAjwkpDacLg9DK4ursFWyiXVM992_WHnqwKa7rmvPo4dfzopNHT4M4K35BPNHeIh1cAlxKfSEfZFjf3Po3J93uXmsHWuWCf3okGga0Tbesouc-_FCdrACNtwD6H6jexSH-P7WzpwwEmxNdjZMBajYgSduu0_3wk7jrhkl4ggZARFU" />
+                </div>
+                <div class="p-3 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="text-sm font-semibold text-on-surface leading-tight line-clamp-2">Peri-Peri Monster
+                            Fries</h3>
+                        <div
+                            class="w-3 h-3 border border-[#3B6D11] rounded-[2px] flex items-center justify-center flex-shrink-0 mt-1">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#3B6D11]"></div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-2">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-primary font-bold text-base font-['Inter']">₹159</span>
+                            <span class="text-[10px] text-outline line-through font-medium">₹220</span>
+                        </div>
+                        <button
+                            class="mt-3 w-full border border-outline-variant bg-surface-container-low text-on-surface py-2 rounded-[10px] text-[11px] font-bold uppercase tracking-wider transition-all active:scale-95">Add</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 4 -->
+            <div class="bg-surface-container-lowest rounded-2xl overflow-hidden flex flex-col">
+                <div class="relative aspect-square">
+                    <img alt="Bacon BBQ Burger" class="w-full h-full object-cover"
+                        data-alt="double beef burger with crispy bacon, barbecue sauce, and fried onion rings on a rustic dark background"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSeUGXkIbQyoQYXXkwNe1lbz_qL7g5N5fEmkWs7A6K2YeVbmfBzZf_rIBJ9lYNFAXTbNt3VV5xMkFZo6d-ULGwEstMmbvQbCgZI8kDQYSwdQD5UAfhG-w4Sr5my1pFJc0GYdLdf7TFs2i3OV1QpImf5M4Ngk09GQ3KoVGj3MIBQpUeT7wDBSHqIz2_2rn4-B32ErMgeOS-ngPiQUwvnmZWnd_UScy0yVd5-PRrIAuKZYCpdSZrt_4Li--vO0OPZBVw-YyLUsIjpjQ" />
+                </div>
+                <div class="p-3 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start mb-1">
+                        <h3 class="text-sm font-semibold text-on-surface leading-tight line-clamp-2">The BBQ Outlaw</h3>
+                        <div
+                            class="w-3 h-3 border border-error rounded-[2px] flex items-center justify-center flex-shrink-0 mt-1">
+                            <div class="w-1.5 h-1.5 rounded-full bg-error"></div>
+                        </div>
+                    </div>
+                    <div class="mt-auto pt-2">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-primary font-bold text-base font-['Inter']">₹529</span>
+                            <span class="text-[10px] text-outline line-through font-medium">₹649</span>
+                        </div>
+                        <button
+                            class="mt-3 w-full border border-outline-variant bg-surface-container-low text-on-surface py-2 rounded-[10px] text-[11px] font-bold uppercase tracking-wider transition-all active:scale-95">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Contextual Floating Button -->
+    <div class="fixed bottom-24 left-0 w-full flex justify-center pointer-events-none">
+        <button
+            class="pointer-events-auto bg-[#0D1B2A] text-white px-8 py-4 rounded-full flex items-center gap-3 shadow-2xl active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-secondary-container">shopping_bag</span>
+            <span class="text-sm font-bold font-['Plus_Jakarta_Sans'] uppercase tracking-wider">View Order (2
+                Items)</span>
+            <span class="bg-primary text-[10px] px-2 py-0.5 rounded-md font-bold">₹738</span>
+        </button>
+    </div>
+    <!-- BottomNavBar -->
+    <nav
+        class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 bg-white dark:bg-gray-900 shadow-[0_-4px_20px_rgba(29,28,23,0.06)] z-50 rounded-t-2xl">
+        <a class="flex flex-col items-center justify-center text-[#E85D04] dark:text-orange-500 bg-[#FEF9F1] dark:bg-orange-950/20 rounded-xl px-3 py-1"
+            href="#">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+            <span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Shop</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#5F5E5A] dark:text-gray-500 hover:text-[#E85D04] dark:hover:text-orange-400"
+            href="#">
+            <span class="material-symbols-outlined">local_fire_department</span>
+            <span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Deals</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#5F5E5A] dark:text-gray-500 hover:text-[#E85D04] dark:hover:text-orange-400"
+            href="#">
+            <span class="material-symbols-outlined">bookmark</span>
+            <span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Saved</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#5F5E5A] dark:text-gray-500 hover:text-[#E85D04] dark:hover:text-orange-400"
+            href="#">
+            <span class="material-symbols-outlined">person</span>
+            <span class="font-['Inter'] text-[10px] font-medium tracking-wide uppercase mt-1">Profile</span>
+        </a>
+    </nav>
+</body>
+
+</html>

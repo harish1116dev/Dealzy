@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Dealzy | The Kinetic Curator of Local Commerce</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-surface": "#1d1c17",
+                        "inverse-primary": "#ffb596",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "primary-fixed": "#ffdbcd",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#f2ede5",
+                        "surface": "#fef9f1",
+                        "surface-container-low": "#f8f3eb",
+                        "background": "#fef9f1",
+                        "surface-container-highest": "#e7e2da",
+                        "tertiary-container": "#687688",
+                        "surface-tint": "#a33e00",
+                        "inverse-surface": "#32302b",
+                        "on-secondary-container": "#6d3e00",
+                        "secondary-fixed-dim": "#ffb872",
+                        "on-background": "#1d1c17",
+                        "secondary-container": "#fea443",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#fef9f1",
+                        "on-surface-variant": "#594137",
+                        "on-tertiary-container": "#fdfcff",
+                        "outline-variant": "#e1bfb2",
+                        "tertiary": "#505d6f",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#fffbff",
+                        "inverse-on-surface": "#f5f0e8",
+                        "secondary-fixed": "#ffdcbf",
+                        "surface-container-high": "#ece8e0",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary": "#9f3d00",
+                        "primary-container": "#c74e00",
+                        "outline": "#8d7165",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-primary-fixed": "#360f00",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "secondary": "#8b5000",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "surface-dim": "#ded9d2",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "surface-variant": "#e7e2da"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F0E8;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+
+        .deal-card {
+            transition: transform 0.2s ease;
+        }
+
+        .deal-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface">
+    <!-- TopNavBar -->
+    <header class="bg-[#F5F0E8] dark:bg-slate-950 sticky top-0 z-50">
+        <div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+            <a class="text-2xl font-bold tracking-tighter text-[#E85D04]" href="/">Dealzy</a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="text-[#E85D04] font-semibold border-b-2 border-[#E85D04] pb-1 hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">Home</a>
+                <a class="text-slate-700 dark:text-slate-300 font-medium hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">Pricing</a>
+                <a class="text-slate-700 dark:text-slate-300 font-medium hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">About</a>
+                <a class="text-slate-700 dark:text-slate-300 font-medium hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button
+                    class="text-slate-700 dark:text-slate-300 font-medium hover:text-[#E85D04] px-4 py-2">Login</button>
+                <button
+                    class="bg-[#E85D04] text-white px-6 py-2.5 rounded-[10px] font-semibold active:scale-95 transition-transform">Sign
+                    Up</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden px-6 pt-16 pb-24 md:pt-32 md:pb-40 bg-surface">
+            <div class="max-w-7xl mx-auto editorial-grid">
+                <div class="col-span-12 md:col-span-7">
+                    <h1
+                        class="text-[3.5rem] md:text-[5rem] leading-[0.9] font-extrabold tracking-[-0.04em] text-on-surface mb-8">
+                        Find Deals. <br />
+                        <span class="text-[#E85D04]">Near You.</span> <br />
+                        Right Now.
+                    </h1>
+                    <p class="text-xl md:text-2xl text-on-surface-variant max-w-lg mb-12 font-body">
+                        The Kinetic Curator of local commerce. Discover exclusive discounts from your favorite
+                        neighborhood stores.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button
+                            class="bg-[#E85D04] text-white text-lg px-8 py-4 rounded-[10px] font-bold shadow-sm active:scale-95 transition-transform">
+                            Explore Deals
+                        </button>
+                        <button
+                            class="bg-transparent border border-outline-variant text-on-surface text-lg px-8 py-4 rounded-[10px] font-bold active:scale-95 transition-transform">
+                            Register Shop/Brand
+                        </button>
+                    </div>
+                </div>
+                <div class="hidden md:block col-span-5 relative">
+                    <div
+                        class="aspect-[4/5] rounded-[24px] overflow-hidden bg-surface-container-highest transform translate-y-8 rotate-3 shadow-sm">
+                        <img alt="Dealzy Hero" class="w-full h-full object-cover"
+                            data-alt="Modern retail storefront in a sunlit urban street with warm golden hour lighting and vibrant shopping bags in focus"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfcjVQ2WEnDhrn63gO1MVBE10fsOm86gm6tlvf82T0NcBfTxzqbJ9ha4y0aJEC-BBCNLgUhfpKIX-ZgyLdQ8vDvO0K3Y2r0Lc2bivCrVN7scHwM9TzSa98zY4ifUAc2H_fhpcXM_I11bLsjMTYloMIOCrgIcB2h3H7eKZrJK7HvWnBcLGbEg3xh8lIbG-gUoCPRg43XG8hZLvUfbXDUxuRL7Cz_gBow8g2MsGF6MK68_cOEMYKwTQMm6JAS9n_N5pU9Lh-I-w7Zqg" />
+                    </div>
+                    <div
+                        class="absolute -bottom-8 -left-12 aspect-square w-64 rounded-[24px] overflow-hidden bg-white p-4 shadow-xl -rotate-6">
+                        <div class="bg-primary p-4 h-full rounded-xl flex flex-col justify-end">
+                            <span class="text-white text-4xl font-black italic">60% OFF</span>
+                            <span class="text-white/80 font-bold uppercase tracking-widest text-xs mt-2">Flash
+                                Deal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Category Highlights -->
+        <section class="py-24 bg-surface-container-low">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <span
+                            class="label-sm text-[#E85D04] font-bold tracking-widest uppercase mb-2 block">Categories</span>
+                        <h2 class="text-4xl font-bold tracking-tight">Curated Essentials</h2>
+                    </div>
+                    <a class="text-primary font-bold flex items-center gap-2" href="#">View all <span
+                            class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <!-- Food -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#E85D04] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl" data-icon="restaurant">restaurant</span>
+                        </div>
+                        <span class="font-bold text-lg">Food</span>
+                    </div>
+                    <!-- Fashion -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#1B998B] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl" data-icon="apparel">apparel</span>
+                        </div>
+                        <span class="font-bold text-lg">Fashion</span>
+                    </div>
+                    <!-- Electronics -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#185FA5] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl" data-icon="devices">devices</span>
+                        </div>
+                        <span class="font-bold text-lg">Electronics</span>
+                    </div>
+                    <!-- Grocery -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#3B6D11] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl"
+                                data-icon="shopping_basket">shopping_basket</span>
+                        </div>
+                        <span class="font-bold text-lg">Grocery</span>
+                    </div>
+                    <!-- Salon -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#D4537E] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl" data-icon="content_cut">content_cut</span>
+                        </div>
+                        <span class="font-bold text-lg">Salon</span>
+                    </div>
+                    <!-- Services -->
+                    <div
+                        class="bg-surface-container-lowest p-6 rounded-[16px] flex flex-col items-center text-center deal-card">
+                        <div
+                            class="w-16 h-16 rounded-full bg-[#5F5E5A] text-white flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl" data-icon="settings">settings</span>
+                        </div>
+                        <span class="font-bold text-lg">Services</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Value Prop Bento Grid -->
+        <section class="py-24 bg-surface">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <!-- For Users -->
+                    <div
+                        class="md:col-span-7 bg-surface-container-lowest p-12 rounded-[24px] flex flex-col justify-between overflow-hidden relative group">
+                        <div class="relative z-10">
+                            <span
+                                class="bg-[#ffdbcd] text-[#7c2e00] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">For
+                                Users</span>
+                            <h3 class="text-5xl font-black leading-none mb-6">Save Daily. <br />Find Rewards.</h3>
+                            <p class="text-on-surface-variant text-lg max-w-sm mb-8">Access localized digital coupons
+                                that update in real-time. Turn your everyday shopping into a hunt for value.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 font-medium"><span
+                                        class="material-symbols-outlined text-[#E85D04]"
+                                        data-icon="check_circle">check_circle</span> Hyper-local discovery</li>
+                                <li class="flex items-center gap-3 font-medium"><span
+                                        class="material-symbols-outlined text-[#E85D04]"
+                                        data-icon="check_circle">check_circle</span> Instant digital redemption</li>
+                                <li class="flex items-center gap-3 font-medium"><span
+                                        class="material-symbols-outlined text-[#E85D04]"
+                                        data-icon="check_circle">check_circle</span> Verified shop reviews</li>
+                            </ul>
+                        </div>
+                        <div
+                            class="absolute right-0 bottom-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity translate-x-10 translate-y-10">
+                            <span class="material-symbols-outlined text-[300px]"
+                                data-icon="local_mall">local_mall</span>
+                        </div>
+                    </div>
+                    <!-- For Shops -->
+                    <div
+                        class="md:col-span-5 bg-primary text-white p-12 rounded-[24px] flex flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10">
+                            <span
+                                class="bg-white/20 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">For
+                                Shops</span>
+                            <h3 class="text-4xl font-black leading-tight mb-4">Grow Your Footfall.</h3>
+                            <p class="text-white/80 mb-8">Push real-time deals to users within 5km of your store.
+                                Control your inventory velocity with surgical precision.</p>
+                        </div>
+                        <button
+                            class="bg-white text-primary px-8 py-4 rounded-[10px] font-bold w-fit mt-auto active:scale-95 transition-transform">Get
+                            Started</button>
+                    </div>
+                    <!-- For Brands -->
+                    <div
+                        class="md:col-span-12 bg-[#0D1B2A] text-white p-12 rounded-[24px] grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <span
+                                class="bg-[#F9A03F]/20 text-[#F9A03F] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block">For
+                                Brands</span>
+                            <h3 class="text-5xl font-black leading-tight mb-6">Aggregate Intelligence.</h3>
+                            <p class="text-white/70 text-xl mb-8">Manage 100+ branches from a single dashboard. Track
+                                conversion metrics and campaign performance across city zones.</p>
+                            <div class="flex gap-4">
+                                <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                    <span class="block text-2xl font-bold">12k+</span>
+                                    <span class="text-xs uppercase opacity-50 tracking-widest">Active Stores</span>
+                                </div>
+                                <div class="bg-white/5 p-4 rounded-xl border border-white/10">
+                                    <span class="block text-2xl font-bold">85%</span>
+                                    <span class="text-xs uppercase opacity-50 tracking-widest">Conversion</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-[24px] overflow-hidden aspect-video bg-white/5 flex items-center justify-center p-8 border border-white/10">
+                            <img alt="Analytics Dashboard" class="w-full h-full object-cover rounded-xl"
+                                data-alt="Clean futuristic data visualization dashboard on a tablet showing vibrant orange and navy bar charts and performance metrics"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpZOJc5mOCXG0WAR6083hzeegznZrEbK0lINirJbpkHpdCxarHgEaKl7fuAbVNfraLCkMCJ4xgOK2rN6H06kPm3xrwE70HbhkxppZBPlDUegiHfpvoMawdhIQll7D5GVh6CPilrIEBn6kuQ81HF-gTzGTyfINwNGRNFBQ4kWfamPENS5bb3_IS9z5pbxow20Y_YtfRA99mPb8IY3Lb8UAlJz5vaFNwFM3WIIap7jTcK-2yzGHJLNI8CZxUAy7GIFzyiRoohwX-Cpc" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Social Proof & Map -->
+        <section class="py-24 bg-surface-container-low overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="editorial-grid items-center">
+                    <div class="col-span-12 md:col-span-5 order-2 md:order-1">
+                        <div
+                            class="aspect-square bg-surface-container-highest rounded-full border-[16px] border-white relative overflow-hidden">
+                            <!-- Map Placeholder -->
+                            <img alt="Map Coverage" class="w-full h-full object-cover grayscale contrast-125 opacity-30"
+                                data-alt="Monochrome aerial map of a coastal metropolitan city with intricate road patterns and dense urban architecture"
+                                data-location="Tamil Nadu"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFvsI1AKgBVWgMCTb0DqFJ-V1Rc-LcuKD-JZ4JeB4iQykqdMMtPhJijfAZXX2niywk3IpVdebrg5rndqNyu7vEXvU4sGSdsEBSuWQ0BwmYZu2dWhlQl36Oie6XcqdetMCSBNMd9kIXpdOvXvzKS724EPuFyr5Gb9BNW9DmGzwmMVit-OFqHkDDcL-UYXo9I4Kf51nzyXRm6KCEuMbKqPQW7Fdl2Dp3YT08hoJj7_n5O5LhHVdb7a00EDJGDvq14HI4b7BoLlMR3sI" />
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="relative">
+                                    <div class="w-4 h-4 bg-primary rounded-full animate-ping absolute"></div>
+                                    <div class="w-4 h-4 bg-primary rounded-full relative"></div>
+                                </div>
+                                <div class="absolute top-1/4 left-1/3">
+                                    <div class="w-3 h-3 bg-primary rounded-full opacity-60"></div>
+                                </div>
+                                <div class="absolute bottom-1/3 right-1/4">
+                                    <div class="w-3 h-3 bg-primary rounded-full opacity-40"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-span-12 md:col-span-7 md:pl-12 order-1 md:order-2 mb-12 md:mb-0">
+                        <h2 class="text-5xl font-black leading-[1.1] mb-8">Dominated in <br /><span
+                                class="text-primary">Tamil Nadu.</span></h2>
+                        <p class="text-xl text-on-surface-variant mb-12 max-w-lg">We've mapped over 5,000 active deals
+                            across Chennai, Coimbatore, and Madurai. From elite malls to corner tea stalls, Dealzy is
+                            the pulse of local commerce.</p>
+                        <div class="grid grid-cols-2 gap-8">
+                            <div>
+                                <h4 class="text-3xl font-bold mb-1">22+</h4>
+                                <p class="text-sm uppercase tracking-widest text-on-surface-variant font-bold">Cities
+                                    Covered</p>
+                            </div>
+                            <div>
+                                <h4 class="text-3xl font-bold mb-1">500k+</h4>
+                                <p class="text-sm uppercase tracking-widest text-on-surface-variant font-bold">Happy
+                                    Users</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- How it Works -->
+        <section class="py-24 bg-surface">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-4xl font-bold tracking-tight text-center mb-16">The Dealzy Protocol</h2>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="text-center group">
+                        <div
+                            class="w-24 h-24 bg-surface-container-high rounded-full mx-auto mb-8 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl" data-icon="my_location">my_location</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">1. Find</h4>
+                        <p class="text-on-surface-variant">Open the app and see deals within walking distance. Use
+                            filters to narrow your search.</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-24 h-24 bg-surface-container-high rounded-full mx-auto mb-8 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl" data-icon="ads_click">ads_click</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">2. Tap</h4>
+                        <p class="text-on-surface-variant">Claim your digital coupon instantly. No credit card required
+                            to browse or claim.</p>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="w-24 h-24 bg-surface-container-high rounded-full mx-auto mb-8 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl"
+                                data-icon="confirmation_number">confirmation_number</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">3. Redeem</h4>
+                        <p class="text-on-surface-variant">Show the digital stamp at the counter and save money. Simple,
+                            kinetic, local.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Final CTA -->
+        <section class="py-24 bg-surface overflow-hidden px-6">
+            <div class="max-w-5xl mx-auto bg-[#0D1B2A] rounded-[32px] p-12 md:p-24 text-center relative">
+                <div class="absolute inset-0 opacity-10">
+                    <img alt="Pattern" class="w-full h-full object-cover"
+                        data-alt="Abstract dynamic pattern with flowing geometric lines and high-contrast orange and navy highlights for a modern corporate look"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2oxQBx9KFVE9u3x6qDCVgdmOh1obhVtmeWe8QmiIkxVvlbQ4n5Hn6lgO71dmbGqucyKaOF4otv-CNMEh9btKuTVCsF642crbTrsn_mLCDvCXSSxl-1PN4oBNup_W3yFFyGRdM-ZUFBp9R0BXsgCKWy-tkO7UW4it67Xhdr5VtcmK4f-YenqFuxGkOXnryf7SibX3_Ay87wzLr-A-a4giFGQPxCr_BJjYhy2_yRMEZMnM6QuFoLpf86Sg2c7-X7YUB6aasAMmy2nw" />
+                </div>
+                <h2 class="text-4xl md:text-6xl font-black text-white mb-8 relative z-10 leading-tight">Ready to curate
+                    your next deal?</h2>
+                <button
+                    class="bg-[#F9A03F] text-[#0D1B2A] text-xl px-12 py-5 rounded-[12px] font-black relative z-10 hover:bg-white transition-colors">Download
+                    App Now</button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#F8F3EB] dark:bg-slate-900 py-12 px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto">
+            <div class="col-span-1 md:col-span-1">
+                <a class="text-xl font-black text-[#0D1B2A] dark:text-white mb-4 block" href="/">Dealzy</a>
+                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                    © 2024 Dealzy. The Kinetic Curator of Local Commerce.
+                </p>
+                <div class="flex gap-4">
+                    <span class="material-symbols-outlined text-[#E85D04] cursor-pointer" data-icon="share">share</span>
+                    <span class="material-symbols-outlined text-[#E85D04] cursor-pointer"
+                        data-icon="public">public</span>
+                </div>
+            </div>
+            <div>
+                <h5 class="text-xs uppercase tracking-widest font-black mb-6 text-on-surface opacity-50">Discovery</h5>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Shop Categories</a></li>
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Brand Partners</a></li>
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Featured Deals</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs uppercase tracking-widest font-black mb-6 text-on-surface opacity-50">Support</h5>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">User Guide</a></li>
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Merchant Help</a></li>
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs uppercase tracking-widest font-black mb-6 text-on-surface opacity-50">Legal</h5>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Privacy Policy</a></li>
+                    <li><a class="text-slate-600 dark:text-slate-400 hover:underline hover:text-[#E85D04] transition-opacity opacity-80 hover:opacity-100"
+                            href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

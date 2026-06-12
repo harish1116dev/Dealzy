@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffdbcd",
+                        "surface-variant": "#e7e2da",
+                        "secondary": "#8b5000",
+                        "on-surface": "#1d1c17",
+                        "surface-container-highest": "#e7e2da",
+                        "surface-tint": "#a33e00",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-primary-fixed": "#360f00",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "inverse-surface": "#32302b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#594137",
+                        "on-secondary-fixed": "#2d1600",
+                        "surface": "#fef9f1",
+                        "secondary-container": "#fea443",
+                        "tertiary-container": "#687688",
+                        "surface-container": "#f2ede5",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f8f3eb",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f5f0e8",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-tertiary-container": "#fdfcff",
+                        "outline-variant": "#e1bfb2",
+                        "error": "#ba1a1a",
+                        "on-background": "#1d1c17",
+                        "surface-dim": "#ded9d2",
+                        "surface-container-high": "#ece8e0",
+                        "surface-bright": "#fef9f1",
+                        "outline": "#8d7165",
+                        "secondary-fixed-dim": "#ffb872",
+                        "primary-fixed-dim": "#ffb596",
+                        "inverse-primary": "#ffb596",
+                        "on-primary-container": "#fffbff",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "primary": "#9f3d00",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#c74e00",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "background": "#fef9f1",
+                        "on-secondary-container": "#6d3e00",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#505d6f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+    <!-- TopAppBar -->
+    <header class="bg-[#F5F0E8] dark:bg-slate-950 fixed top-0 left-0 w-full z-40 transition-colors">
+        <div class="flex items-center justify-between px-4 h-20 w-full max-w-7xl mx-auto gap-3">
+            <button
+                class="p-2 flex items-center justify-center hover:bg-[#ECE8E0] rounded-full transition-colors active:scale-95 duration-150">
+                <span class="material-symbols-outlined text-slate-600">arrow_back</span>
+            </button>
+            <div class="flex-1 relative">
+                <input
+                    class="w-full bg-surface-container-high border-none rounded-[12px] h-11 pl-11 pr-4 text-on-surface focus:ring-2 focus:ring-primary font-body text-sm placeholder-slate-400"
+                    type="text" value="Burgers near me" />
+                <span
+                    class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+            </div>
+            <button class="p-2 flex items-center justify-center hover:bg-[#ECE8E0] rounded-full transition-colors">
+                <span class="material-symbols-outlined text-slate-600">tune</span>
+            </button>
+        </div>
+    </header>
+    <!-- Category Chips (Sticky below Header) -->
+    <nav class="sticky top-20 z-30 bg-[#F5F0E8] py-3 overflow-x-auto whitespace-nowrap no-scrollbar px-4 flex gap-2">
+        <button
+            class="px-5 py-2 rounded-full font-label text-[11px] uppercase tracking-wider bg-surface-container-lowest text-slate-600 font-semibold border border-transparent shadow-sm">All</button>
+        <button
+            class="px-5 py-2 rounded-full font-label text-[11px] uppercase tracking-wider bg-primary text-white font-semibold shadow-md">Food</button>
+        <button
+            class="px-5 py-2 rounded-full font-label text-[11px] uppercase tracking-wider bg-surface-container-lowest text-slate-600 font-semibold border border-transparent shadow-sm">Fashion</button>
+        <button
+            class="px-5 py-2 rounded-full font-label text-[11px] uppercase tracking-wider bg-surface-container-lowest text-slate-600 font-semibold border border-transparent shadow-sm">Grocery</button>
+        <button
+            class="px-5 py-2 rounded-full font-label text-[11px] uppercase tracking-wider bg-surface-container-lowest text-slate-600 font-semibold border border-transparent shadow-sm">Electronics</button>
+    </nav>
+    <!-- Main Content -->
+    <main class="px-4 mt-4 space-y-6">
+        <!-- Result 1: Big Bite Burger Co. -->
+        <article
+            class="bg-surface-container-lowest rounded-[16px] overflow-hidden shadow-sm flex flex-col group active:scale-[0.98] transition-transform duration-200">
+            <div class="relative h-48 w-full overflow-hidden">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    data-alt="a massive gourmet burger with melting cheese, crispy bacon, and fresh greens on a sesame seed bun in a rustic restaurant"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_hrVDhup6jgGiYZ_BGKHhBePXV3Ct7OHvn5bxnRheNaPStHJ_u4rqag-j_H6OMWGHRAsJIw23lIIT3BM5wksIJp0WOMu51FpMZ4_Pi54cQoZhydAg2v1uiZugnO2Fwmd77xCwFXBD1pEtaRAJ7_kmPnt1L9lsGpeGukyF-1tXGrU9Wr6YFrAD0J3BlLwv_lL8QMrTrecnb0jsr1Ifd1DO-4w-X0rTaEemH6J5pI-j0NIalKpHuDWK_fIqsGF5W09xCzXorUHjNx0" />
+                <div
+                    class="absolute top-4 left-4 bg-primary text-white font-headline font-bold text-xs px-3 py-1.5 rounded-full shadow-lg">
+                    2 ACTIVE DEALS
+                </div>
+                <div
+                    class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-semibold text-on-surface shadow-sm">
+                    0.4 km
+                </div>
+            </div>
+            <div class="p-5 flex justify-between items-start">
+                <div>
+                    <h3 class="text-xl font-bold font-headline leading-tight">Big Bite Burger Co.</h3>
+                    <p class="text-sm text-slate-500 mt-1 font-body">Artisan Burgers &amp; Craft Shakes</p>
+                    <div class="flex gap-2 mt-3">
+                        <span
+                            class="text-[10px] font-label font-bold text-[#3B6D11] bg-[#F1F8E9] px-2 py-0.5 rounded uppercase tracking-wider">Top
+                            Rated</span>
+                        <span
+                            class="text-[10px] font-label font-bold text-primary bg-[#FEF9F1] px-2 py-0.5 rounded uppercase tracking-wider">Free
+                            Delivery</span>
+                    </div>
+                </div>
+                <button
+                    class="bg-primary hover:bg-primary-container text-white px-6 py-2.5 rounded-[10px] font-headline font-bold text-sm shadow-md transition-colors">
+                    View Shop
+                </button>
+            </div>
+        </article>
+        <!-- Result 2: Burger King HQ -->
+        <article
+            class="bg-surface-container-lowest rounded-[16px] p-5 shadow-sm active:scale-[0.98] transition-transform duration-200">
+            <div class="flex gap-4">
+                <div class="w-20 h-20 rounded-[12px] bg-slate-100 flex-shrink-0 overflow-hidden">
+                    <img class="w-full h-full object-cover"
+                        data-alt="Close up of a classic fast food burger brand logo on a bright commercial storefront with warm yellow lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA49BQSrXhYUc5Fwajj-0JuRwlD1aanp769fFub5icLbHpsQmPp1blXVpQAGgZqpt4G91I2fPw57QutJTn3Jcw6iqEv5TAnvk-UDJwwJ1yfl_mZ_sbajmTjjSeuXb2-SPNJ8w-VveXlCMpmuKBYev5PvJAXhYm_5YTg6TF64krPoMvHPYCB91ZUQqXrWMzQiftwrDLm3-BggpgTxARfvQlFrPj_Nct2jXCkxedFfI7iA0Of3p4Etjn9ghmA2oUDUTWGyMZQTcCTCdA" />
+                </div>
+                <div class="flex-1">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-bold font-headline">Burger King HQ</h3>
+                        <span class="text-xs font-medium text-slate-500 font-body">1.2 km</span>
+                    </div>
+                    <p class="text-primary font-bold font-headline text-lg">3 active deals</p>
+                    <div class="flex items-center gap-1.5 mt-2 text-slate-600">
+                        <span class="material-symbols-outlined text-sm">location_on</span>
+                        <span class="text-xs font-medium font-body">3 Branches Nearby</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 pt-4 border-t border-surface-container flex justify-between items-center">
+                <div class="flex -space-x-2">
+                    <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="portrait of a young man smiling"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4Ol6sR75l39NBqyumUchFoZaMtJULQQUWQ3tMLYu5-YnIGYQ9rIMeASeZHryXVqTX-2BB8N1f-aXddkmZlK-6k-J7eDg4NWGJIvsDGTB_9TI6h_yy3hHh3W6eqjL0MXMykl8lN78qCCO7dp8l0HYw3aFcyH2i8ULCUnMoZzzitXb89mTgpHJZGjgcXuEJYaZWo2Zf-Yu4b_s9w4ZY0ResUatB9NMT0iM538S7_JTr80sCJ16w_-ohQmz2ck4PynaGNAVK6bbCY0w" />
+                    </div>
+                    <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="portrait of a woman smiling"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3yty1O1znQd67RbevedB8ArDWGo8tUeovX1VQadYkUzyJ76841oYlKrUGsKUjOFq00Y5JnJOszUrc041nEfRF_jfct4iBYuwDUqaPXtpQeL85PQbLENo-AA3CqZO0zIsagYS6JZV-EZoyzEB645WLe_D4E6kmpcNLbwC1pBxZ2nZ98qSZIlheXcEtY81wm3_v3TPQA1__StyEaL2lIa5VDgnbokqruHe2xhOpTmdIdNvH2F1QfWm3Lr0OSxNlJ4pa5vuAciO67_4" />
+                    </div>
+                    <div
+                        class="w-8 h-8 rounded-full border-2 border-white bg-primary text-white flex items-center justify-center text-[10px] font-bold">
+                        +12
+                    </div>
+                </div>
+                <p class="text-[11px] text-slate-500 font-body">Redeemed recently</p>
+            </div>
+        </article>
+        <!-- Result 3: The Grill House (Flash Sale Style) -->
+        <article
+            class="bg-[#0D1B2A] rounded-[16px] p-6 shadow-xl relative overflow-hidden active:scale-[0.98] transition-transform duration-200">
+            <!-- Decorative kinetic element -->
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F9A03F] opacity-10 rounded-full blur-3xl"></div>
+            <div class="flex justify-between items-start relative z-10">
+                <div class="space-y-1">
+                    <span
+                        class="bg-[#F9A03F] text-[#0D1B2A] text-[9px] font-extrabold px-2 py-0.5 rounded uppercase tracking-widest">Flash
+                        Sale</span>
+                    <h3 class="text-2xl font-bold font-headline text-white mt-2 leading-tight">The Grill House</h3>
+                    <p class="text-slate-400 text-sm font-body">Flame Grilled Perfection • 2.1 km</p>
+                </div>
+                <div class="h-16 w-16 rounded-xl bg-white/5 flex items-center justify-center backdrop-blur-sm">
+                    <span class="material-symbols-outlined text-[#F9A03F] text-3xl"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                </div>
+            </div>
+            <div class="mt-8 flex items-center justify-between relative z-10">
+                <div class="flex flex-col">
+                    <span class="text-[#F9A03F] font-headline text-3xl font-extrabold tracking-tighter">FLAT 40%
+                        OFF</span>
+                    <span class="text-slate-400 text-[10px] font-label uppercase tracking-widest">Limited Time
+                        Only</span>
+                </div>
+                <button
+                    class="bg-[#F9A03F] text-[#0D1B2A] px-5 py-2.5 rounded-[10px] font-headline font-bold text-sm hover:scale-105 transition-transform">
+                    Claim Now
+                </button>
+            </div>
+        </article>
+        <!-- Extra spacing for map view button or similar -->
+        <div class="h-4"></div>
+    </main>
+    <!-- Map FAB (Suppressed on details, but relevant for search results) -->
+    <button
+        class="fixed bottom-28 right-6 bg-white/70 backdrop-blur-xl p-4 rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform group border border-white/30 z-40">
+        <span class="material-symbols-outlined text-primary text-2xl"
+            style="font-variation-settings: 'FILL' 1;">map</span>
+        <span
+            class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 font-headline font-bold text-primary ml-0 group-hover:ml-2">Map
+            View</span>
+    </button>
+    <!-- BottomNavBar -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 bg-white dark:bg-slate-900 rounded-t-[24px] shadow-[0_-4px_20px_0_rgba(0,0,0,0.05)] transition-colors">
+        <div class="flex justify-around items-center px-4 pt-2 pb-6 w-full">
+            <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-[#E85D04] transition-colors"
+                href="#">
+                <span class="material-symbols-outlined">local_offer</span>
+                <span class="font-label font-medium text-[10px] mt-1">Deals</span>
+            </a>
+            <a class="flex flex-col items-center justify-center bg-[#FEF9F1] dark:bg-orange-950/30 text-[#E85D04] dark:text-orange-400 rounded-2xl px-5 py-2 active:scale-90 duration-200"
+                href="#">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span>
+                <span class="font-label font-semibold text-[10px] mt-1">Map</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-[#E85D04] transition-colors"
+                href="#">
+                <span class="material-symbols-outlined">bookmark</span>
+                <span class="font-label font-medium text-[10px] mt-1">Saved</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-[#E85D04] transition-colors"
+                href="#">
+                <span class="material-symbols-outlined">person</span>
+                <span class="font-label font-medium text-[10px] mt-1">Profile</span>
+            </a>
+        </div>
+    </nav>
+</body>
+
+</html>

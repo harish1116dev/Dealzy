@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>My Redemptions | Dealzy</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "inverse-primary": "#ffb596",
+                        "on-surface-variant": "#594137",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-tertiary-container": "#fdfcff",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f5f0e8",
+                        "tertiary": "#505d6f",
+                        "primary-container": "#c74e00",
+                        "surface-tint": "#a33e00",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fef9f1",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "on-primary-fixed": "#360f00",
+                        "inverse-surface": "#32302b",
+                        "tertiary-container": "#687688",
+                        "on-surface": "#1d1c17",
+                        "surface-bright": "#fef9f1",
+                        "surface": "#fef9f1",
+                        "secondary": "#8b5000",
+                        "on-background": "#1d1c17",
+                        "primary": "#9f3d00",
+                        "surface-container-low": "#f8f3eb",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "outline": "#8d7165",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#fffbff",
+                        "surface-container": "#f2ede5",
+                        "primary-fixed": "#ffdbcd",
+                        "primary-fixed-dim": "#ffb596",
+                        "secondary-fixed-dim": "#ffb872",
+                        "surface-variant": "#e7e2da",
+                        "surface-container-highest": "#e7e2da",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#e1bfb2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#d6e4f9",
+                        "secondary-container": "#fea443",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-secondary-container": "#6d3e00",
+                        "background": "#fef9f1",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ece8e0",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+    <!-- TopAppBar -->
+    <header class="docked full-width top-0 sticky z-50 bg-[#F5F0E8] flex justify-between items-center px-6 h-16 w-full">
+        <div class="flex items-center gap-4">
+            <span
+                class="material-symbols-outlined text-[#E85D04] cursor-pointer active:scale-95 transition-transform duration-150"
+                data-icon="arrow_back">arrow_back</span>
+            <h1 class="text-xl font-bold text-[#0D1B2A] tracking-tight">My Redemptions</h1>
+        </div>
+        <div class="flex items-center">
+            <span class="material-symbols-outlined text-[#1D1C17] opacity-60" data-icon="more_vert">more_vert</span>
+        </div>
+    </header>
+    <main class="px-6 py-4 max-w-md mx-auto">
+        <!-- Summary Stats Bento Grid Section -->
+        <section class="grid grid-cols-2 gap-4 mb-8">
+            <div
+                class="col-span-2 bg-[#0D1B2A] p-6 rounded-2xl flex flex-col justify-between h-40 relative overflow-hidden">
+                <div class="z-10">
+                    <p class="text-[#F9A03F] font-label text-[10px] uppercase tracking-widest mb-1">Total Savings</p>
+                    <h2 class="text-white text-3xl font-headline font-bold">₹12,450</h2>
+                </div>
+                <div class="z-10 flex items-center gap-2 bg-white/10 w-fit px-3 py-1 rounded-full backdrop-blur-md">
+                    <span class="material-symbols-outlined text-[14px] text-[#F9A03F]"
+                        data-icon="auto_awesome">auto_awesome</span>
+                    <p class="text-white/80 text-xs font-medium">Top 5% of Curators</p>
+                </div>
+                <div class="absolute -right-4 -bottom-4 w-32 h-32 bg-[#E85D04]/20 rounded-full blur-3xl"></div>
+            </div>
+        </section>
+        <!-- Redemption List Section -->
+        <div class="flex flex-col gap-4">
+            <h3 class="text-[0.6875rem] font-label font-bold uppercase tracking-[0.15em] text-on-surface/40 mb-2">Recent
+                Activity</h3>
+            <!-- Card 1: Confirmed -->
+            <div
+                class="bg-surface-container-lowest rounded-2xl p-4 flex flex-col gap-4 transition-transform active:scale-[0.98] duration-150 border-[0.5px] border-outline-variant/30">
+                <div class="flex justify-between items-start">
+                    <div class="flex gap-4">
+                        <img alt="Restaurant Logo" class="w-14 h-14 rounded-xl object-cover"
+                            data-alt="Modern minimalist logo for a gourmet burger restaurant with clean typography and warm color palette"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEtcPyuxRCKxzbfNBbZVmTv6TMRLycbUzqq5SdDLl4khYcy_Ac2SUNWR21OekVwZjISy8pRvff25kIaQJMfT1fpmwrxEMOmm0gjKpWrmQxyDLMef4gdSbsEqXz0dqhNYf9BiS1mxK6TxrtirsUpVAk0tHC2GxmfFNwssnrAK74BQS-DB8ONyIHJyRdkpGW2MOCWMjFT9VSAZl5sy3uDzONCersVV0myeX0rDhWsipDk08b4-9WcO9G8jf9NGS68maxhkT9cOacZJg" />
+                        <div>
+                            <h4 class="font-headline text-base font-bold text-on-surface leading-tight">Big Bite Burger
+                                Co.</h4>
+                            <p class="text-sm text-on-surface/60 mt-1 font-body">BOGO on McSpicy Specials</p>
+                        </div>
+                    </div>
+                    <span
+                        class="bg-[#1B998B]/10 text-[#1B998B] text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">Confirmed</span>
+                </div>
+                <div class="flex justify-between items-end border-t border-surface-container-high pt-4">
+                    <div class="space-y-1">
+                        <p class="text-[10px] text-on-surface/40 font-label uppercase tracking-widest">Date &amp; Time
+                        </p>
+                        <p class="text-xs font-medium">Oct 24, 2023 • 08:14 PM</p>
+                    </div>
+                    <div class="bg-surface-container-low px-3 py-2 rounded-lg text-center">
+                        <p class="text-[9px] text-on-surface/40 font-label uppercase tracking-widest mb-0.5">Code</p>
+                        <p class="text-sm font-headline font-bold text-[#E85D04] tracking-wider">DLZ-4829</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2: Pending -->
+            <div
+                class="bg-surface-container-lowest rounded-2xl p-4 flex flex-col gap-4 transition-transform active:scale-[0.98] duration-150 border-[0.5px] border-outline-variant/30">
+                <div class="flex justify-between items-start">
+                    <div class="flex gap-4">
+                        <img alt="Retail Store Logo" class="w-14 h-14 rounded-xl object-cover"
+                            data-alt="Stylish logo for a contemporary fashion boutique featuring elegant serif fonts and muted earth tones"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiR7J2BpyzQWVF0xCmyWZfIRYqxbFEtOaMmem7TUeF97SQ5rx8qtLDXnBGS3LimLKBz2u2q7TmqMtidV6L5fNeB3LqbaY2gLX3yI0aV7w39nmFEgAlPNPBYvVWayEaiKs4cEGb-DeLkuWB7CUJMTWDSYt8A6z2sng92X6wkYE47lCQs85sAYOYx2VrS11ERoN9Qngedhc49ia45h4qgn-ZSCF_bEb9cH4dzIYhRDClol4Po6N7KlHWoWJnrhAlvOrTDRAVNf-fInw" />
+                        <div>
+                            <h4 class="font-headline text-base font-bold text-on-surface leading-tight">Trendsetters Hub
+                            </h4>
+                            <p class="text-sm text-on-surface/60 mt-1 font-body">Flat 40% OFF - New Arrivals</p>
+                        </div>
+                    </div>
+                    <span
+                        class="bg-[#F9A03F]/10 text-[#F9A03F] text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">Pending</span>
+                </div>
+                <div class="flex justify-between items-end border-t border-surface-container-high pt-4">
+                    <div class="space-y-1">
+                        <p class="text-[10px] text-on-surface/40 font-label uppercase tracking-widest">Date &amp; Time
+                        </p>
+                        <p class="text-xs font-medium">Oct 23, 2023 • 11:45 AM</p>
+                    </div>
+                    <div class="bg-surface-container-low px-3 py-2 rounded-lg text-center">
+                        <p class="text-[9px] text-on-surface/40 font-label uppercase tracking-widest mb-0.5">Code</p>
+                        <p class="text-sm font-headline font-bold text-[#E85D04] tracking-wider">DLZ-9210</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3: Confirmed -->
+            <div
+                class="bg-surface-container-lowest rounded-2xl p-4 flex flex-col gap-4 transition-transform active:scale-[0.98] duration-150 border-[0.5px] border-outline-variant/30">
+                <div class="flex justify-between items-start">
+                    <div class="flex gap-4">
+                        <img alt="Cafe Logo" class="w-14 h-14 rounded-xl object-cover"
+                            data-alt="Cozy artisanal coffee shop logo with rustic textures and warm lighting elements in a lifestyle setting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCac4P4qCmW07goOoKP12R402vgZEDPWRa89GPdrg0jw16NmSdSwi6G7lVPJREzjCpvtefUyF-SKrD5Yx7YoZBWKVzT58VawMSJr8SZqojB5O2K4RQRxocyzuF4NWfs0OEr7DbwcQYPkD9yGhuAkpplfstiW8e6FsF2xbPZHl-mmn980qogPEzbyRP7uRGj28hF8-Lzn3-bcRybcLkEoyX5nOi86set8nseDzEDrMC5oIooYf11CDOry9ICVeh5z6pmiUeOLJ-86LI" />
+                        <div>
+                            <h4 class="font-headline text-base font-bold text-on-surface leading-tight">The Roastery Lab
+                            </h4>
+                            <p class="text-sm text-on-surface/60 mt-1 font-body">Free Pastry with Large Brew</p>
+                        </div>
+                    </div>
+                    <span
+                        class="bg-[#1B998B]/10 text-[#1B998B] text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">Confirmed</span>
+                </div>
+                <div class="flex justify-between items-end border-t border-surface-container-high pt-4">
+                    <div class="space-y-1">
+                        <p class="text-[10px] text-on-surface/40 font-label uppercase tracking-widest">Date &amp; Time
+                        </p>
+                        <p class="text-xs font-medium">Oct 21, 2023 • 09:20 AM</p>
+                    </div>
+                    <div class="bg-surface-container-low px-3 py-2 rounded-lg text-center">
+                        <p class="text-[9px] text-on-surface/40 font-label uppercase tracking-widest mb-0.5">Code</p>
+                        <p class="text-sm font-headline font-bold text-[#E85D04] tracking-wider">DLZ-3341</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4: Confirmed (Flash Sale Aesthetic) -->
+            <div
+                class="bg-[#0D1B2A] rounded-2xl p-4 flex flex-col gap-4 transition-transform active:scale-[0.98] duration-150 border-[0.5px] border-white/10">
+                <div class="flex justify-between items-start">
+                    <div class="flex gap-4">
+                        <img alt="Electronics Logo" class="w-14 h-14 rounded-xl object-cover grayscale opacity-80"
+                            data-alt="Futuristic neon-lit electronics brand logo with sharp geometric shapes and deep blue and white contrast"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCP3uShW4FrqwoSQv3A_Un5UyfL5WmWIR7VVeLLpYBFHQqvhNQgQRKBdBfq6Tv6CCFtVDSgSenMjOfkBu4NgE8DNKTO3zvJ8OMk3OzAS5akeNxF6GrfrYPuc9H3DisSbGew2Yi2EwH9AlS7hfkxFwrwXP6blBq2TIdPn67dswACHSyZro6BGFobJ_xh-ZQub6urKAYR5Tr3oyezuFss6tsX9CYBejBU46BeX-jxvr5KUcp4zpf2jGEGz8dkUYyN7JoKI0fjLXz6pc" />
+                        <div>
+                            <h4 class="font-headline text-base font-bold text-white leading-tight">Pixel Pulse Gear</h4>
+                            <p class="text-sm text-white/60 mt-1 font-body">Flash Deal: ₹2000 OFF Headphones</p>
+                        </div>
+                    </div>
+                    <span
+                        class="bg-[#F9A03F] text-[#0D1B2A] text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider">Confirmed</span>
+                </div>
+                <div class="flex justify-between items-end border-t border-white/5 pt-4">
+                    <div class="space-y-1">
+                        <p class="text-[10px] text-white/40 font-label uppercase tracking-widest">Date &amp; Time</p>
+                        <p class="text-xs font-medium text-white/90">Oct 18, 2023 • 10:10 PM</p>
+                    </div>
+                    <div class="bg-white/5 px-3 py-2 rounded-lg text-center">
+                        <p class="text-[9px] text-white/40 font-label uppercase tracking-widest mb-0.5">Code</p>
+                        <p class="text-sm font-headline font-bold text-[#F9A03F] tracking-wider">DLZ-FLASH</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-6 bg-[#FFFFFF] rounded-t-3xl shadow-[0_-4px_24px_0_rgba(29,28,23,0.06)]">
+        <a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#E85D04] transition-colors"
+            href="#">
+            <span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+            <span class="text-[0.6875rem] font-label uppercase tracking-wider">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#E85D04] transition-colors"
+            href="#">
+            <span class="material-symbols-outlined mb-1" data-icon="confirmation_number">confirmation_number</span>
+            <span class="text-[0.6875rem] font-label uppercase tracking-wider">Redeem</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-[#E85D04] font-bold scale-110" href="#">
+            <span class="material-symbols-outlined mb-1" data-icon="receipt_long"
+                style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+            <span class="text-[0.6875rem] font-label uppercase tracking-wider">Activity</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-500 hover:text-[#E85D04] transition-colors"
+            href="#">
+            <span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+            <span class="text-[0.6875rem] font-label uppercase tracking-wider">Account</span>
+        </a>
+    </nav>
+</body>
+
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1d1c17",
+                        "outline": "#8d7165",
+                        "tertiary-fixed": "#d6e4f9",
+                        "surface-container": "#f2ede5",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "primary-fixed-dim": "#ffb596",
+                        "primary-fixed": "#ffdbcd",
+                        "tertiary-container": "#687688",
+                        "surface-dim": "#ded9d2",
+                        "surface-container-low": "#f8f3eb",
+                        "background": "#fef9f1",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "secondary-container": "#fea443",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#e1bfb2",
+                        "surface-container-highest": "#e7e2da",
+                        "on-surface-variant": "#594137",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "tertiary": "#505d6f",
+                        "surface-container-high": "#ece8e0",
+                        "inverse-primary": "#ffb596",
+                        "on-tertiary-container": "#fdfcff",
+                        "surface-bright": "#fef9f1",
+                        "secondary": "#8b5000",
+                        "secondary-fixed-dim": "#ffb872",
+                        "secondary-fixed": "#ffdcbf",
+                        "surface-tint": "#a33e00",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#fffbff",
+                        "inverse-surface": "#32302b",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary": "#9f3d00",
+                        "on-primary-fixed": "#360f00",
+                        "surface-variant": "#e7e2da",
+                        "error": "#ba1a1a",
+                        "primary-container": "#c74e00",
+                        "inverse-on-surface": "#f5f0e8",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-surface": "#1d1c17",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "on-secondary-container": "#6d3e00",
+                        "surface": "#fef9f1",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        .display-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface min-h-screen">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full bg-orange-50 dark:bg-slate-950 flex justify-between items-center px-6 py-4 w-full z-50">
+        <div class="text-2xl font-bold text-orange-600 dark:text-orange-500">Dealzy</div>
+        <div class="flex items-center gap-4">
+            <button
+                class="material-symbols-outlined text-slate-600 dark:text-slate-400 hover:bg-orange-100 dark:hover:bg-orange-900/30 p-2 rounded-full transition-colors active:scale-95">help</button>
+        </div>
+    </header>
+    <main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+        <!-- Progress Bar Section -->
+        <div class="mb-12">
+            <div class="flex justify-between items-end mb-4">
+                <div>
+                    <span class="text-label text-xs font-semibold uppercase tracking-widest text-primary">Final
+                        Step</span>
+                    <h1 class="text-3xl font-extrabold text-on-background tracking-tight">Complete Your Setup</h1>
+                </div>
+                <div class="text-right">
+                    <span class="text-sm font-medium text-on-surface-variant">Step 6 of 6</span>
+                    <p class="text-xs text-primary font-bold italic">100% Completed</p>
+                </div>
+            </div>
+            <div class="w-full h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                <div class="h-full bg-primary rounded-full w-full"></div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Left Column: Plan Selection -->
+            <div class="lg:col-span-7 space-y-6">
+                <h2 class="text-xl font-semibold mb-2">Choose your growth plan</h2>
+                <div class="space-y-4">
+                    <!-- Selected Plan -->
+                    <div
+                        class="relative p-6 rounded-[16px] bg-surface-container-lowest ring-2 ring-primary transition-all">
+                        <div
+                            class="absolute -top-3 right-6 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">
+                            Current Selection</div>
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-on-background">Individual</h3>
+                                <p class="text-sm text-on-surface-variant">Perfect for solo entrepreneurs</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-3xl font-extrabold text-primary">₹999</span>
+                                <span class="text-sm text-on-surface-variant">/mo</span>
+                            </div>
+                        </div>
+                        <div class="space-y-3 mb-2">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-sm"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="text-sm text-on-surface">Unlimited deal listings</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-sm"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="text-sm text-on-surface">Verified Merchant badge</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-sm"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="text-sm text-on-surface">Basic analytics dashboard</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-primary text-sm"
+                                    style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                <span class="text-sm text-on-surface">Email support response &lt; 24h</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Alternate Plan (Not Selected) -->
+                    <div
+                        class="group p-6 rounded-[16px] bg-surface-container-low hover:bg-surface-container-lowest transition-all cursor-pointer">
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-on-surface-variant group-hover:text-on-background">
+                                    Scale Pro</h3>
+                                <p class="text-sm text-on-surface-variant">For growing boutique agencies</p>
+                            </div>
+                            <div class="text-right">
+                                <span
+                                    class="text-2xl font-bold text-on-surface-variant group-hover:text-primary">₹2,499</span>
+                                <span class="text-sm text-on-surface-variant">/mo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 rounded-[16px] bg-primary-fixed-dim/20 space-y-4">
+                    <h3 class="text-sm font-bold flex items-center gap-2 text-on-primary-fixed-variant">
+                        <span class="material-symbols-outlined text-lg">info</span> Why Dealzy Marketplace?
+                    </h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">
+                        Join over 5,000+ verified merchants across India. Our platform ensures secure data handling and
+                        instant payout settlement directly to your linked accounts.
+                    </p>
+                </div>
+            </div>
+            <!-- Right Column: Payment & Summary -->
+            <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
+                <div class="bg-surface-container-lowest p-8 rounded-[16px] shadow-sm">
+                    <h2 class="text-xl font-bold mb-6">Payment Summary</h2>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-on-surface-variant">Individual Plan (Monthly)</span>
+                            <span class="font-medium">₹999.00</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-on-surface-variant">Setup Fee</span>
+                            <span class="text-primary font-medium">FREE</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-on-surface-variant">GST (18%)</span>
+                            <span class="font-medium">₹179.82</span>
+                        </div>
+                        <div class="pt-4 border-t border-surface-container-high flex justify-between">
+                            <span class="font-bold text-lg">Total Due</span>
+                            <span class="font-extrabold text-lg text-on-background">₹1,178.82</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-4">Select Payment
+                        Method</h3>
+                    <div class="grid grid-cols-2 gap-3 mb-8">
+                        <button
+                            class="flex flex-col items-center gap-2 p-4 rounded-[10px] bg-surface-container-high border-2 border-primary ring-offset-2 ring-primary/20 ring-2 transition-all">
+                            <span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+                            <span class="text-xs font-bold">UPI</span>
+                        </button>
+                        <button
+                            class="flex flex-col items-center gap-2 p-4 rounded-[10px] bg-surface-container-high hover:bg-surface-container-highest border-2 border-transparent transition-all">
+                            <span class="material-symbols-outlined text-on-surface-variant">credit_card</span>
+                            <span class="text-xs font-bold">CARD</span>
+                        </button>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-surface-container-highest rounded-[10px] flex items-center gap-3">
+                            <span class="material-symbols-outlined text-on-surface-variant">lock</span>
+                            <span class="text-[11px] text-on-surface-variant font-medium">SSL Encrypted Secure
+                                Transaction</span>
+                        </div>
+                        <button
+                            class="w-full bg-primary hover:bg-primary-container text-white py-4 rounded-[10px] font-bold text-base transition-all shadow-lg active:scale-[0.98]">
+                            Finish &amp; Launch
+                        </button>
+                        <p class="text-[10px] text-center text-on-surface-variant px-4">
+                            By clicking "Finish &amp; Launch", you agree to the Dealzy Terms of Service and recurring
+                            monthly billing.
+                        </p>
+                    </div>
+                </div>
+                <!-- Trusted Badge -->
+                <div class="flex items-center justify-center gap-6 opacity-60">
+                    <img alt="Visa" class="h-6 grayscale" data-alt="visa payment logo monochrome minimalist"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLfK0x0Xnicsszz6NXaEE-p2UBQ6BFeuGqpjPiNwvPHPIwKqsSYHDTCBwo6bc5-KLiOzrmuuf_YlH3P-q6o-Ptb_bvelY1uPkBHlLz4iKlfH_xoZzalK470Tvg4SjYZv3xRZzxxRYBVPfdEA0SFShJNvLuubs5FjaE1Gspsm_nvsWL1y_TPBWwt7S25KQk0cc0NqGkAnRJLxiyRW_D3ZbkXCez8xpUwjm5LmtH7mCdb4TZjOc7q1qM89L_EJwwG3Ij8y2rj5QaW2w" />
+                    <img alt="Mastercard" class="h-6 grayscale" data-alt="mastercard payment logo monochrome minimalist"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-KfJQ-ITi3LIzOlEUFUNuMhb2t3MfwGasNPbhboeccB1qf-1noGEQ4C6OrQGHIq-9Qa-ClwR_o19ulFCJu7HFiv-Fc8E9F0GGrbXrlrcgiKv1SGIjaHUsfkBan4E48qxTmfTsK1z9thdcFoXOZeic-7ju3KxKS9DtwnRu7lsDa239IA6699h88f12MnVRCtapqG9iIjhM7UNjBWY1ZE7SFCFUg9AzI2S8wGpXGvw35gL9LFjVwyk2yQXyNRJwA4leZPgeYC-M6vU" />
+                    <img alt="UPI" class="h-6 grayscale"
+                        data-alt="upi unified payments interface logo monochrome minimalist"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxIXqMg7Y4odRoPMckT7e_XajalPDSAvpCF89_aBkazIokXvRQDlyRufTSEYS7NE7IIBOpswyvrc_7xp-iDRrflT_eO3pgOL31xyo-j-uBmBMgKuCs-DtA3mvxP8nzAVyqQIrirrb72NcTJgwBwgujmNtKfDoNPhXUHfm2KxWkxG9XWneNiogaxsnRmY0HaYrhWziFTOouGA_HlM1VwGNQOPYbt__b8qed8oT11zPKxtWp4093q9cjFkn5nHLtOfSgA2gK1bsyapE" />
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-orange-50 dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-8 py-12 flex flex-col items-center gap-4">
+            <div class="flex gap-8 text-sm font-medium">
+                <a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 dark:hover:text-orange-400 transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 dark:hover:text-orange-400 transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-orange-500 dark:hover:text-orange-400 transition-colors"
+                    href="#">Security Standards</a>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400">© 2024 Dealzy Marketplace. Secure Data &amp; Verified
+                Merchants.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

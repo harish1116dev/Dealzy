@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+    <title>Dealzy | Map Discovery</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e7e2da",
+                        "on-error": "#ffffff",
+                        "background": "#fef9f1",
+                        "on-surface": "#1d1c17",
+                        "secondary-container": "#fea443",
+                        "tertiary-container": "#687688",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-primary-fixed": "#360f00",
+                        "on-tertiary-container": "#fdfcff",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#ece8e0",
+                        "on-surface-variant": "#594137",
+                        "outline": "#8d7165",
+                        "surface-variant": "#e7e2da",
+                        "on-secondary-fixed": "#2d1600",
+                        "surface-bright": "#fef9f1",
+                        "inverse-surface": "#32302b",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#e1bfb2",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#505d6f",
+                        "on-primary-container": "#fffbff",
+                        "primary-fixed": "#ffdbcd",
+                        "surface-container-low": "#f8f3eb",
+                        "surface-tint": "#a33e00",
+                        "inverse-primary": "#ffb596",
+                        "secondary-fixed-dim": "#ffb872",
+                        "surface-container": "#f2ede5",
+                        "primary-container": "#c74e00",
+                        "primary": "#9f3d00",
+                        "on-secondary-container": "#6d3e00",
+                        "surface-dim": "#ded9d2",
+                        "error": "#ba1a1a",
+                        "secondary": "#8b5000",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "on-primary": "#ffffff",
+                        "surface": "#fef9f1",
+                        "primary-fixed-dim": "#ffb596",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-background": "#1d1c17",
+                        "inverse-on-surface": "#f5f0e8",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+
+        .flash-sale-pulse {
+            box-shadow: 0 0 0 0 rgba(13, 27, 42, 0.4)
+        }
+
+        .category-scroll::-webkit-scrollbar {
+            display: none
+        }
+
+        .category-scroll {
+            -ms-overflow-style: none;
+            scrollbar-width: none
+        }
+
+        .map-base {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAYkDZxPrFxvrCigYyYRQHPEtQswf7yOjqX5osCJdN5a9rZseP0bTFWADwJ_xxWt3YwgKpsnIDLcWMEzx8QrUD9f5o_ViDhUGgr1FLDbvj2B63mo9RfiJn1QSf7ULBsKvA7q7eFDP-83DyHC8BIbjt9e159DIWBx016ogj0BvoxWuLfSGg4Or1a2tpX0pJ72fCMQA_sa4yNPLxhx4yUDPhJ6z46R0Z_Sjd4iHY0J9FPLCPCnYzD6P2Bth_QMJL8qcTWBV5tkePtg5Q);
+            background-size: cover;
+            background-position: center
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface overflow-hidden">
+    <!-- TopAppBar Shared Component -->
+    <header
+        class="fixed top-0 left-0 w-full z-50 flex flex-col px-4 pt-2 pb-4 bg-[#F5F0E8] dark:bg-slate-900 transition-colors">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2 text-[#E85D04] dark:text-orange-500">
+                <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                <h1 class="font-headline font-semibold text-[1.75rem] text-on-surface leading-tight">Near Me</h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <button
+                    class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#ECE8E0] dark:hover:bg-slate-700 transition-colors">
+                    <span class="material-symbols-outlined text-on-surface" data-icon="search">search</span>
+                </button>
+            </div>
+        </div>
+        <!-- Category Filter Row (Directly below Top Bar) -->
+        <div class="flex gap-3 overflow-x-auto category-scroll mt-4 pb-2">
+            <button
+                class="px-5 py-2 rounded-full bg-primary text-on-primary font-medium text-[0.875rem] whitespace-nowrap shadow-sm">All
+                Deals</button>
+            <button
+                class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant/20 font-medium text-[0.875rem] whitespace-nowrap flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#E85D04]"></span> Food
+            </button>
+            <button
+                class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant/20 font-medium text-[0.875rem] whitespace-nowrap flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#1B998B]"></span> Fashion
+            </button>
+            <button
+                class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant/20 font-medium text-[0.875rem] whitespace-nowrap flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#185FA5]"></span> Electronics
+            </button>
+            <button
+                class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant/20 font-medium text-[0.875rem] whitespace-nowrap flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#3B6D11]"></span> Grocery
+            </button>
+        </div>
+    </header>
+    <!-- Full-Screen Map Canvas -->
+    <main class="relative h-screen w-full bg-[#F5F0E8] map-base"
+        data-alt="high quality top-down stylized map of urban city streets in warm beige and off-white tones with minimalist vector buildings"
+        data-location="Mumbai City">
+        <!-- Interactive Map Pins -->
+        <!-- Food Pin -->
+        <div class="absolute top-[35%] left-[25%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+            <div class="relative flex flex-col items-center">
+                <div
+                    class="w-10 h-10 bg-[#E85D04] rounded-full flex items-center justify-center text-white shadow-lg border-2 border-white transform transition-transform group-hover:scale-110">
+                    <span class="material-symbols-outlined text-[20px]" data-icon="restaurant">restaurant</span>
+                </div>
+                <div class="w-1 h-3 bg-[#E85D04] -mt-1"></div>
+            </div>
+        </div>
+        <!-- Fashion Pin -->
+        <div class="absolute top-[50%] left-[65%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+            <div class="relative flex flex-col items-center">
+                <div
+                    class="w-10 h-10 bg-[#1B998B] rounded-full flex items-center justify-center text-white shadow-lg border-2 border-white transform transition-transform group-hover:scale-110">
+                    <span class="material-symbols-outlined text-[20px]" data-icon="shopping_bag">shopping_bag</span>
+                </div>
+                <div class="w-1 h-3 bg-[#1B998B] -mt-1"></div>
+            </div>
+        </div>
+        <!-- Flash Sale Pin (Pulsing) -->
+        <div class="absolute top-[42%] left-[48%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+            <div class="relative flex flex-col items-center">
+                <div
+                    class="w-14 h-14 bg-[#0D1B2A] rounded-full flex items-center justify-center text-[#F9A03F] shadow-xl border-2 border-[#F9A03F] transform transition-transform group-hover:scale-110 animate-pulse flash-sale-pulse">
+                    <span class="material-symbols-outlined text-[28px]" data-icon="bolt" data-weight="fill"
+                        style="font-variation-settings: 'FILL' 1;">bolt</span>
+                </div>
+                <div class="w-1.5 h-4 bg-[#0D1B2A] -mt-1"></div>
+            </div>
+            <div
+                class="mt-1 bg-[#0D1B2A] text-[#F9A03F] text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-tighter">
+                Ends 2h</div>
+        </div>
+        <!-- Electronics Pin -->
+        <div class="absolute top-[65%] left-[20%] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+            <div class="relative flex flex-col items-center">
+                <div
+                    class="w-10 h-10 bg-[#185FA5] rounded-full flex items-center justify-center text-white shadow-lg border-2 border-white transform transition-transform group-hover:scale-110">
+                    <span class="material-symbols-outlined text-[20px]" data-icon="devices">devices</span>
+                </div>
+                <div class="w-1 h-3 bg-[#185FA5] -mt-1"></div>
+            </div>
+        </div>
+        <!-- Floating Distance Slider (Bottom Left) -->
+        <div
+            class="absolute bottom-40 left-4 z-40 bg-surface-container-lowest/80 backdrop-blur-xl p-4 rounded-3xl shadow-xl border border-white/40 min-w-[140px]">
+            <div class="flex flex-col gap-3">
+                <div class="flex justify-between items-center px-1">
+                    <span class="font-headline font-bold text-[1rem]">Range</span>
+                    <span class="text-primary font-bold text-[0.875rem]">5km</span>
+                </div>
+                <div class="relative w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+                    <div class="absolute top-0 left-0 h-full w-3/5 bg-primary rounded-full"></div>
+                </div>
+                <div class="flex justify-between text-[10px] font-bold text-outline uppercase tracking-widest px-1">
+                    <span>1k</span>
+                    <span>10k</span>
+                </div>
+            </div>
+        </div>
+        <!-- Current Location Button -->
+        <button
+            class="absolute bottom-40 right-4 z-40 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white shadow-2xl transition-transform active:scale-90">
+            <span class="material-symbols-outlined" data-icon="my_location">my_location</span>
+        </button>
+        <!-- Deal Preview Card (Bottom Sheet Peek) -->
+        <div class="absolute bottom-20 left-0 w-full z-40 px-4">
+            <div
+                class="bg-surface-container-lowest rounded-t-[24px] shadow-[0_-4px_30px_rgba(29,28,23,0.1)] p-5 border-t border-surface-container-high">
+                <div class="w-12 h-1.5 bg-surface-container-highest rounded-full mx-auto mb-6"></div>
+                <div class="flex items-start gap-4">
+                    <div class="w-20 h-20 rounded-2xl overflow-hidden flex-shrink-0">
+                        <img class="w-full h-full object-cover"
+                            data-alt="close up of a gourmet double cheeseburger with melting cheese and fresh lettuce on a brioche bun"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4HYPShCe2kuYfDBBIHAuKrQLfOG1S7on8rgZr_o-R2VzQt9HCkceMK919ADaTspB75kUrh_jgFyOIBtkVk5KLFgYILn04zEXrcrsyJFXGB6NfOaUAgB2uPhpgTanyNcKyUIlLcDecEL3bYYQxlvq4eaMV9xv3C5R_LR5XdrhReDRpmadcTioj5e_H17oviO-PknpgH7WbFx0hYtmS5qR6N4cmdzrkacmqsY9839qM0OyGT_EX2xPkVWUIOq9Izvo0tbVHBFhBBZY" />
+                    </div>
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span
+                                class="bg-primary/10 text-primary text-[10px] font-extrabold uppercase px-2 py-0.5 rounded">Hot
+                                Deal</span>
+                            <span class="text-outline text-[11px] font-medium flex items-center gap-1">
+                                <span class="material-symbols-outlined text-[12px]" data-icon="distance">distance</span>
+                                0.4 km away
+                            </span>
+                        </div>
+                        <h3 class="font-headline font-bold text-[1.125rem] text-on-surface leading-tight mb-1">Big Bite
+                            Burger Co.</h3>
+                        <p class="text-primary font-bold text-[0.875rem]">BOGO on all McSpicy Specials</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex gap-3">
+                    <button
+                        class="flex-grow h-12 bg-primary text-on-primary rounded-[10px] font-headline font-bold text-[0.875rem] shadow-[0_4px_12px_rgba(163,62,0,0.2)] transition-transform active:scale-[0.98]">Claim
+                        Now</button>
+                    <button
+                        class="px-6 h-12 bg-transparent text-on-surface border border-outline-variant/30 rounded-[10px] font-headline font-bold text-[0.875rem] transition-colors hover:bg-surface-container-low">View
+                        All</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- BottomNavBar Shared Component -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-[#FFFFFF] dark:bg-slate-950 shadow-[0_-4px_20px_rgba(29,28,23,0.06)] rounded-t-[24px]">
+        <!-- Map Tab (Active) -->
+        <a class="flex flex-col items-center justify-center text-[#E85D04] dark:text-orange-400 bg-[#FEF9F1] dark:bg-orange-900/20 rounded-2xl px-3 py-1 transform scale-90 transition-transform"
+            href="#">
+            <span class="material-symbols-outlined" data-icon="map" data-weight="fill"
+                style="font-variation-settings: 'FILL' 1;">map</span>
+            <span class="font-['Inter'] text-[0.6875rem] uppercase tracking-wider font-medium mt-1">Map</span>
+        </a>
+        <!-- Explore Tab -->
+        <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity"
+            href="#">
+            <span class="material-symbols-outlined" data-icon="explore">explore</span>
+            <span class="font-['Inter'] text-[0.6875rem] uppercase tracking-wider font-medium mt-1">Explore</span>
+        </a>
+        <!-- Saved Tab -->
+        <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity"
+            href="#">
+            <span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+            <span class="font-['Inter'] text-[0.6875rem] uppercase tracking-wider font-medium mt-1">Saved</span>
+        </a>
+        <!-- Redemptions Tab -->
+        <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity"
+            href="#">
+            <span class="material-symbols-outlined" data-icon="local_activity">local_activity</span>
+            <span class="font-['Inter'] text-[0.6875rem] uppercase tracking-wider font-medium mt-1">Redemptions</span>
+        </a>
+        <!-- Profile Tab -->
+        <a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity"
+            href="#">
+            <span class="material-symbols-outlined" data-icon="person">person</span>
+            <span class="font-['Inter'] text-[0.6875rem] uppercase tracking-wider font-medium mt-1">Profile</span>
+        </a>
+    </nav>
+</body>
+
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Brand HQ Setup - Dealzy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#fdfcff",
+                        "tertiary": "#505d6f",
+                        "surface-dim": "#ded9d2",
+                        "primary-container": "#c74e00",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fef9f1",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#360f00",
+                        "on-background": "#1d1c17",
+                        "primary-fixed": "#ffdbcd",
+                        "on-secondary-fixed": "#2d1600",
+                        "surface-variant": "#e7e2da",
+                        "secondary-container": "#fea443",
+                        "outline-variant": "#e1bfb2",
+                        "surface-tint": "#a33e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "inverse-surface": "#32302b",
+                        "on-secondary-container": "#6d3e00",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#687688",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#ece8e0",
+                        "secondary": "#8b5000",
+                        "primary": "#9f3d00",
+                        "secondary-fixed-dim": "#ffb872",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-surface": "#1d1c17",
+                        "surface-container-low": "#f8f3eb",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffdcbf",
+                        "surface-bright": "#fef9f1",
+                        "inverse-on-surface": "#f5f0e8",
+                        "surface-container-highest": "#e7e2da",
+                        "outline": "#8d7165",
+                        "surface-container": "#f2ede5",
+                        "on-primary-container": "#fffbff",
+                        "inverse-primary": "#ffb596",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "background": "#fef9f1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .plus-jakarta-sans {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .glass-blur {
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-surface font-body text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+    <!-- Top Navigation Placeholder (Fixed) -->
+    <header class="fixed top-0 w-full bg-[#F5F0E8] z-50">
+        <div class="flex justify-between items-center px-6 py-4 w-full">
+            <div class="text-2xl font-bold text-[#E85D04] tracking-tight plus-jakarta-sans">Dealzy</div>
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-slate-600">help</span>
+            </div>
+        </div>
+    </header>
+    <main class="min-h-screen pt-24 pb-12 px-4 flex flex-col items-center">
+        <!-- Progress Indicator -->
+        <div class="w-full max-w-md mb-8">
+            <div class="flex justify-between items-end mb-2">
+                <span class="text-[10px] font-bold uppercase tracking-widest text-[#E85D04] plus-jakarta-sans">Step 1 of
+                    6</span>
+                <span class="text-sm font-medium text-on-surface-variant">Brand Account Setup</span>
+            </div>
+            <div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+                <div class="h-full bg-primary w-1/6 rounded-full"></div>
+            </div>
+        </div>
+        <!-- Main Card Container -->
+        <div class="w-full max-w-lg bg-surface-container-lowest rounded-[16px] overflow-hidden relative">
+            <!-- Hero Imagery Section (Asymmetric Bleed) -->
+            <div class="h-48 relative w-full bg-surface-container-low overflow-hidden">
+                <img alt="Corporate Headquarters" class="w-full h-full object-cover opacity-60 mix-blend-multiply"
+                    data-alt="Modern geometric skyscraper facade with warm sunset reflections and a clean corporate architectural aesthetic representing brand headquarters."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdLYp3e4OIROZFMxUDhZmQQXYAt8D2a7UZbRIcBX8_lozwc1z6DiwLyio7j-gaSwxQF6fTCDz8cXqK-9u_eM3Yw5JEIKLkIv8b59E5EhTeaPnyryPRBc7MZXdoHsdnGaFSUFVWfLNnJWOnMd5BLHJ2Tf8lIZ2u9DvAS0r2fI5EvOqiHJTOzwtBzD5QE8-ZUa8A6m_p_ulLzXoG3RvlsrgSLLZILM1AjMWOjAvMGVuefQPDoRBYs0KBfdgy-78B75BjmRd2SOOo-iU" />
+                <!-- Floating Category Stamps (Design System Detail) -->
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <div class="flex gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-[#E85D04] flex items-center justify-center text-white shadow-lg transform -translate-y-4 -rotate-12">
+                            <span class="material-symbols-outlined">store</span>
+                        </div>
+                        <div
+                            class="w-12 h-12 rounded-full bg-[#1B998B] flex items-center justify-center text-white shadow-lg transform translate-y-6 rotate-6">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div
+                            class="w-12 h-12 rounded-full bg-[#185FA5] flex items-center justify-center text-white shadow-lg transform -translate-y-8 rotate-12">
+                            <span class="material-symbols-outlined">business</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card Content -->
+            <div class="p-8 md:p-10">
+                <div class="space-y-2 mb-8">
+                    <h1 class="text-[28px] leading-tight font-bold plus-jakarta-sans text-on-surface tracking-tight">
+                        Set up your Brand HQ
+                    </h1>
+                    <p class="text-on-surface-variant text-base leading-relaxed">
+                        Register your multi-branch brand and start managing your deals across India.
+                    </p>
+                </div>
+                <!-- Primary Action: Google -->
+                <button
+                    class="w-full h-14 bg-[#E85D04] text-white rounded-[10px] font-semibold flex items-center justify-center gap-3 transition-transform active:scale-95 shadow-[0_4px_14px_0_rgba(232,93,4,0.3)] bg-gradient-to-r from-[#E85D04] to-[#F9A03F]">
+                    <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                        <path
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                            fill="#4285F4"></path>
+                        <path
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-1.02.68-2.33 1.08-3.71 1.08-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                            fill="#34A853"></path>
+                        <path
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"
+                            fill="#FBBC05"></path>
+                        <path
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                            fill="#EA4335"></path>
+                    </svg>
+                    Continue with Google
+                </button>
+                <!-- Separator -->
+                <div class="relative flex items-center py-8">
+                    <div class="flex-grow border-t border-surface-container-highest"></div>
+                    <span
+                        class="flex-shrink mx-4 text-[11px] font-bold uppercase tracking-widest text-on-surface-variant plus-jakarta-sans">or
+                        use phone number</span>
+                    <div class="flex-grow border-t border-surface-container-highest"></div>
+                </div>
+                <!-- Secondary Action: Phone Input -->
+                <div class="space-y-4">
+                    <div class="relative">
+                        <div class="flex">
+                            <div
+                                class="flex items-center justify-center px-4 bg-surface-container-highest rounded-l-[10px] border-r border-surface-variant">
+                                <span class="text-sm font-semibold text-on-surface-variant">+91</span>
+                            </div>
+                            <input
+                                class="flex-1 h-14 bg-surface-container-highest border-none focus:ring-1.5 focus:ring-[#E85D04] rounded-r-[10px] text-base px-4 placeholder:text-outline"
+                                placeholder="Mobile Number" type="tel" />
+                        </div>
+                    </div>
+                    <button
+                        class="w-full h-14 bg-transparent border-2 border-surface-variant text-[#E85D04] rounded-[10px] font-semibold hover:bg-surface-container-low transition-colors">
+                        GET OTP
+                    </button>
+                </div>
+                <!-- Footer Links -->
+                <div class="mt-10 pt-6 space-y-4 text-center">
+                    <p class="text-xs text-on-surface-variant leading-relaxed px-4">
+                        By signing up, you agree to our <a class="text-primary font-medium underline underline-offset-2"
+                            href="#">Terms</a> and <a class="text-primary font-medium underline underline-offset-2"
+                            href="#">Privacy Policy</a>.
+                    </p>
+                    <div class="inline-block p-1">
+                        <a class="group text-sm font-semibold flex items-center gap-1 text-on-surface" href="#">
+                            Already have an account?
+                            <span class="text-[#E85D04] group-hover:underline underline-offset-4">Log in</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Map Visual (Asymmetric Editorial Style) -->
+        <div
+            class="mt-12 w-full max-w-lg grid grid-cols-2 gap-4 opacity-40 grayscale group hover:grayscale-0 transition-all duration-700">
+            <div class="bg-surface-container-low rounded-2xl h-24 overflow-hidden">
+                <img alt="Storefront details" class="w-full h-full object-cover"
+                    data-alt="Close-up of a modern boutique storefront signage with warm ambient lighting in a premium shopping district."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrSOf3ongkQHqbSZTvcXyfCPjT9rB1icNLJ7kmYS7G-fPR33euCCIkR2ZO8wrE2RV2zAKvqIHXiF3RAT-EX_fIYIvqNnhzR0-XkvFeFAtGfCAvf1OTF3f9fp9Kczmqiefw-u_7a-uijIdIrybDTV6hsN5zQ_4odEotOCCWdQKeQ5Ru6xBKeeqtoANMPumQPJgL4k2Bgzvvk_RyNzLGkNIWnQE_FNQ2OuoUu462-QlI14Zv5Tx9rbFwiwu2Xe1R_DOL8R8zZ-dqAYg" />
+            </div>
+            <div class="bg-surface-container-low rounded-2xl h-24 overflow-hidden mt-4">
+                <img alt="Multi-city branches" class="w-full h-full object-cover"
+                    data-alt="Blurred urban city map with multiple glowing orange pins representing business branch locations across a metropolitan area."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJa6VG3JXqSJw1HkzBX0SPWfXPEgToplHnDF4q2PfX9rNKcvxzx9RLEPlHaKJjKAOC6zQ5nugqpCB1lc60gKfVwje-SExNPy5C-0ni8Za_WOdEVvS7GrJ1vkjcbgkQOTrDciwYbfG6XvBgOxhZrpb1VwB3mYpaBMA8hnpTKfyQ6biDLVQZVlwNWdqCn1YQz2rw3PfyhnYQPlEPBrAngo6zavUVlDqFL4sZceR9dnUdcOCbIF6AgBnofmXj3yi1TaUzXJAhTz8tE1w" />
+            </div>
+        </div>
+    </main>
+    <!-- Bottom Spacing for Mobile -->
+    <div class="h-12 md:hidden"></div>
+</body>
+
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sign Up - Step 1 | Dealzy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffdbcd",
+                        "surface-container-low": "#f8f3eb",
+                        "primary-fixed-dim": "#ffb596",
+                        "surface-dim": "#ded9d2",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "inverse-primary": "#ffb596",
+                        "surface": "#fef9f1",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "tertiary-fixed": "#d6e4f9",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fef9f1",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#687688",
+                        "on-background": "#1d1c17",
+                        "on-surface-variant": "#594137",
+                        "on-primary-container": "#fffbff",
+                        "inverse-surface": "#32302b",
+                        "inverse-on-surface": "#f5f0e8",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-primary-fixed": "#360f00",
+                        "surface-variant": "#e7e2da",
+                        "primary": "#9f3d00",
+                        "outline-variant": "#e1bfb2",
+                        "on-secondary-container": "#6d3e00",
+                        "secondary-fixed-dim": "#ffb872",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#8b5000",
+                        "on-surface": "#1d1c17",
+                        "surface-tint": "#a33e00",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#fef9f1",
+                        "on-tertiary-container": "#fdfcff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "outline": "#8d7165",
+                        "surface-container-highest": "#e7e2da",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "surface-container-high": "#ece8e0",
+                        "surface-container": "#f2ede5",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#505d6f",
+                        "secondary-container": "#fea443",
+                        "primary-container": "#c74e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        .headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface min-h-screen text-on-surface">
+    <!-- Header / Branding Anchor -->
+    <header class="bg-[#F5F0E8] w-full sticky top-0 z-50">
+        <div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+            <div class="text-2xl font-bold tracking-tight text-[#E85D04]">Dealzy</div>
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-slate-600">help_outline</span>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-xl mx-auto px-6 pt-10 pb-20">
+        <!-- Progress Indicator -->
+        <div class="mb-12">
+            <div class="flex justify-between items-center mb-4">
+                <span class="text-[11px] font-medium Inter uppercase tracking-wider text-[#E85D04]">Step 1 of 6</span>
+                <span class="text-[11px] font-medium Inter uppercase tracking-wider text-slate-400">Account
+                    Details</span>
+            </div>
+            <div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden flex">
+                <div class="h-full bg-[#E85D04] w-1/6 rounded-full"></div>
+                <div class="h-full flex-1"></div>
+            </div>
+            <div class="mt-8">
+                <h1 class="text-3xl font-extrabold text-on-surface tracking-tight mb-2">Grow your business.</h1>
+                <p class="text-slate-500 text-sm">Join thousands of merchants reaching local customers daily.</p>
+            </div>
+        </div>
+        <!-- Registration Card -->
+        <div class="bg-surface-container-lowest rounded-2xl p-8 md:p-10">
+            <!-- Primary Social Action -->
+            <button
+                class="w-full flex items-center justify-center gap-3 py-4 px-6 rounded-[10px] bg-surface-container-lowest border border-outline-variant hover:bg-surface-container-low transition-all active:scale-95 duration-150 mb-8">
+                <img alt="Google logo" class="w-5 h-5"
+                    data-alt="Official Google multi-colored G icon logo for social authentication"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVJ8vFwbUqbcKm57bsOygx-mxdIR7VhZfHtOuMoek5Fku-oyyePlfjgDvGKSd3a_w5qCV9fzvEJwL1pdvOajpnJln27-wH9v2WNJ_R9zKXhgG4efTc5C_95Zd5XvXRmHLHfJaQ26YI9rabFBogXtkGCQkinr9d-VgSWpgG7IWDX02twPV3xeP57sx_C7kmE0BhjplphP0Mdbm8HcR8Z9Xyxb52P-H8cebNS3VYE_yqgon4Nf-yx8oJDLalHk9u2u_fdMAKQBCXVZ8" />
+                <span class="font-semibold text-on-surface">Continue with Google</span>
+            </button>
+            <!-- Divider -->
+            <div class="relative flex items-center mb-8">
+                <div class="flex-grow border-t border-surface-container-highest"></div>
+                <span class="flex-shrink mx-4 text-[10px] font-bold tracking-[0.2em] text-slate-400 uppercase">OR</span>
+                <div class="flex-grow border-t border-surface-container-highest"></div>
+            </div>
+            <!-- Form Fields -->
+            <form class="space-y-6">
+                <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-2 ml-1">Full
+                        Name</label>
+                    <input
+                        class="w-full px-4 py-4 bg-surface-container-highest border-none rounded-[10px] focus:ring-2 focus:ring-[#E85D04] text-on-surface placeholder:text-slate-400"
+                        placeholder="e.g. Rahul Sharma" type="text" />
+                </div>
+                <div>
+                    <label
+                        class="block text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-2 ml-1">Business
+                        Email (Optional)</label>
+                    <input
+                        class="w-full px-4 py-4 bg-surface-container-highest border-none rounded-[10px] focus:ring-2 focus:ring-[#E85D04] text-on-surface placeholder:text-slate-400"
+                        placeholder="rahul@business.com" type="email" />
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-2 ml-1">Phone
+                        Number</label>
+                    <div class="flex gap-3">
+                        <div
+                            class="flex items-center px-4 py-4 bg-surface-container-highest rounded-[10px] text-slate-600 font-medium">
+                            +91
+                        </div>
+                        <input
+                            class="flex-1 px-4 py-4 bg-surface-container-highest border-none rounded-[10px] focus:ring-2 focus:ring-[#E85D04] text-on-surface placeholder:text-slate-400"
+                            placeholder="98765 43210" type="tel" />
+                    </div>
+                </div>
+                <!-- Secondary OTP Action -->
+                <button
+                    class="w-full py-4 px-6 rounded-[10px] bg-gradient-to-r from-[#E85D04] to-[#F9A03F] text-white font-bold text-lg shadow-lg shadow-[#E85D04]/20 active:scale-95 transition-all duration-200"
+                    type="submit">
+                    GET OTP
+                </button>
+            </form>
+            <!-- Footer Link -->
+            <div class="mt-10 text-center">
+                <p class="text-slate-500 text-sm">
+                    Already have a shop?
+                    <a class="text-[#E85D04] font-bold ml-1 hover:underline" href="#">Sign in instead</a>
+                </p>
+            </div>
+        </div>
+        <!-- Trust Badges -->
+        <div class="mt-12 flex flex-wrap justify-center gap-8 opacity-40 grayscale">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-xl">verified_user</span>
+                <span class="text-[10px] font-bold uppercase tracking-tighter">Verified Merchants</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-xl">security</span>
+                <span class="text-[10px] font-bold uppercase tracking-tighter">Secure Data</span>
+            </div>
+        </div>
+    </main>
+    <!-- Side Content for Desktop (Conceptual Asymmetry) -->
+    <div class="hidden lg:block fixed left-12 bottom-12 max-w-xs">
+        <div class="bg-primary text-white p-6 rounded-2xl rotate-[-2deg] shadow-xl">
+            <span class="material-symbols-outlined text-4xl mb-4" data-weight="fill">rocket_launch</span>
+            <h3 class="text-xl font-bold mb-2">Reach 50,000+ local shoppers.</h3>
+            <p class="text-xs opacity-90 leading-relaxed">Dealzy merchants see an average increase of 30% in store
+                footfall within the first month of joining.</p>
+        </div>
+    </div>
+    <div class="hidden lg:block fixed right-12 top-24 max-w-xs">
+        <div class="bg-surface-container-lowest p-1 rounded-2xl shadow-sm rotate-[1deg]">
+            <div class="overflow-hidden rounded-xl h-48">
+                <img class="w-full h-full object-cover"
+                    data-alt="smiling indian shop owner standing proudly in front of a modern boutique store during daytime with soft natural lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq_mZNXFk00WD8l5WlUWd6eWuDcX3atCosvvqTSRJzv-x4w_zqt075QIQcYitK_cjVh-va4vvADIFAGsZXVdutQgF9DDgYJdJLQWTIMtCDu6p1AIetvrXy_o_3Rh2G0LfyNfESn0yZC0_X6G26tZK893UcAg11pVMM6sL57oK9Ia-U9EoHOF1jy3quo6ztWUk4MUKPfWGt10Hc3LEEQobN_juglxd6MMYubXPFo3Af_ErhXT8LUEi2ET7fcuHD8SQvcKyraABTptI" />
+            </div>
+            <div class="p-4">
+                <p class="text-[10px] font-bold text-[#E85D04] uppercase mb-1">Featured Merchant</p>
+                <p class="text-sm font-semibold">"Dealzy helped me clear 2x inventory this Diwali season!"</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

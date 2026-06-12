@@ -1,0 +1,932 @@
+DEALZY
+Find Deals. Near You. Right Now.
+Project Documentation
+Version 2.3  |  2026  |  Map Strategy & Shop GPS Registration Update
+Project
+Version
+Dealzy — Deal Discovery Platform
+v2.2 — Map Strategy & Shop GPS Registration Update
+Platform
+Backend
+Web App (Next.js) — India First
+Supabase (PostgreSQL) + Backblaze B2 + Cloudflare CDN
+Launch Market
+Status
+India — Tamil Nadu first
+Planning & Development Phase
+What Changed in v2.2
+Section Updated
+What Changed
+Image Storage Architecture
+Replaced Supabase Storage with Backblaze B2 + Cloudflare CDN — ~1/5th the cost, faster image delivery across India
+Mini Storefront Categories
+Added full breakdown of all 9 shop categories with JSONB attribute design — clothing, food, electronics, grocery, pharmacy, salon, jewellery, furniture, services
+Database Schema — Products Table
+Updated products table design with JSONB attributes column, thumbnail_url, category_type, stock_status fields
+Technology Stack
+Added Backblaze B2 and Cloudflare CDN as dedicated image storage and delivery layer
+Storage Cost Model
+Clear upgrade path: free tier → Backblaze B2 at $6/TB — almost zero cost for years of growth
+Map Strategy
+Replaced Google Maps API with Leaflet + OpenStreetMap (free, no API key). Location search uses Nominatim. Navigation uses Google Maps deep link URL redirect. Zero map cost at any scale.
+Shop Registration GPS Flow
+Full GPS registration flow documented — non-blocking acquisition, accuracy thresholds (under 20m / 20–50m / over 50m), pin confirmation with drag-to-correct, structured address fields (including mandatory landmark), location lock after submission, and admin review flag for low-accuracy registrations. Shops table schema updated with gps_accuracy_metres, address_line1, address_line2, landmark, city, state, pincode, location_locked fields.
+1. Project Overview
+Dealzy is a geo-based deal discovery platform that connects users with the best discounts, flash sales, loyalty rewards and gift cards from shops and brands near them — displayed on an interactive map view (Leaflet + OpenStreetMap). Users can browse deals by location, compare offers across shops, browse product catalogues, and either visit the shop, order delivery or book a ride — all from within Dealzy.
+The platform targets India first with plans to scale globally. It serves three key audiences: end users looking for deals, shop owners and brands wanting to promote offers, and platform administrators managing the ecosystem.
+1.1 Vision & Mission
+Vision: To become India's #1 geo-based deal discovery platform, helping millions of users save money every day.
+Mission: Make every deal and discount from every shop and brand near you visible, accessible and redeemable in seconds.
+1.2 Core Value Proposition
+For Users
+For Shops & Brands
+For Dealzy
+Find best deals near them on a map
+Reach customers actively looking to buy
+Monthly subscription revenue
+Compare offers across shops instantly
+Post and manage deals in real time
+Delivery partner commission per order
+Browse product catalogue before ordering
+Free mini digital storefront included
+Brand enterprise contract revenue
+Order delivery or ride to the shop
+Analytics on views, clicks and redemptions
+Restaurant onboarding referral fees
+Never miss a flash sale or reward
+Affordable vs traditional advertising
+Scale to global markets
+2. Account Types
+Dealzy supports two distinct account types to handle everything from a single local bakery to a national brand with hundreds of branches across India.
+2.1 Individual Shop Account
+For single-location businesses — local shops, restaurants, salons, pharmacies. One login, one map pin, their own deals and product catalogue.
+Feature
+Description
+Single location
+One shop, one pin on the map
+Mini storefront
+Upload products with photos, prices, sizes and descriptions
+Deal management
+Add, edit, pause and delete deals with validity dates
+Media uploads
+Shop photos, deal banners and product images
+Analytics
+Impressions, clicks, redemptions and engagement
+Delivery toggle
+Enable or disable delivery options per deal or per product
+Business hours
+Set opening/closing times shown on map pin
+Subscription billing
+Monthly plan management and payment history
+2.2 Brand Account — Multi-Branch
+For chains and franchises with multiple locations across cities. One master Brand HQ login manages everything. Each branch also gets its own login so local managers can add branch-specific deals on top of HQ deals.
+Feature
+Description
+Brand HQ dashboard
+One master login to manage all branches across India
+Bulk branch upload
+Upload all branch locations at once with addresses and coordinates
+Publish deal to ALL branches
+One click — deal goes live on every branch pin on the map instantly
+Publish to SELECTED branches
+Choose specific cities, regions or individual branches
+Deal scope control
+Set scope as: Brand-wide / City-wide / Selected branches / Single branch
+Branch manager logins
+Each branch gets its own login to post local deals alongside HQ deals
+HQ override
+HQ can pause, edit or remove any branch deal at any time
+Analytics per branch
+Compare deal performance across all branches and cities
+Brand profile page
+Unified public page showing the brand and all its active deals
+How deals stack on a branch map pin:
+A user near a McDonald's in Anna Nagar, Chennai will see:
+1. HQ Deal — published by McDonald's India: Buy 1 Get 1 McSpicy (valid all branches)
+2. Branch Deal — published by Anna Nagar manager: Free McFlurry on weekends
+Both appear on the same map pin. User taps to see all active deals for that branch.
+HQ can remove or pause the branch deal at any time from the master dashboard.
+2.3 Brand Subscription Tiers
+Plan
+Price
+Branches
+Best For
+Individual
+Rs. 499 – 999/month
+1 location
+Local shops, standalone businesses
+Brand Starter
+Rs. 4,999/month
+Up to 10 branches
+Small regional chains
+Brand Pro
+Rs. 12,999/month
+Up to 50 branches
+State-level chains
+Brand Enterprise
+Custom pricing
+Unlimited branches
+McDonald's, Domino's, Tanishq scale
+2.4 Target Brands — India Launch
+Category
+Target Brands
+Food & Restaurants
+McDonald's, Domino's, KFC, Burger King, Subway, Cafe Coffee Day
+Fashion & Clothing
+Zara, H&M, Westside, Pantaloons, FabIndia, Max Fashion
+Jewellery
+Tanishq, Malabar Gold, Kalyan Jewellers, Joyalukkas
+Pharmacy
+Apollo Pharmacy, MedPlus, Wellness Forever, Netmeds
+Grocery & Supermarket
+Reliance Fresh, DMart, More Supermarket, Spencer's
+Beauty & Wellness
+Lakme Salon, VLCC, Naturals, Green Trends
+3. Core Features
+3.1 Deal Types
+Deal Type
+Description
+Example
+Discounts & Offers
+Percentage or flat discounts on products/services
+20% off all footwear at Nike Store
+Flash Sales
+Time-limited deals with countdown timers
+50% off for next 2 hours only
+Loyalty Rewards
+Points-based rewards for repeat customers
+Earn 10 points per purchase, redeem for gifts
+Gift Cards
+Digital gift cards with bonus value
+Buy Rs.500 card, get Rs.600 value
+3.2 Mini Storefront — Built Into Every Shop
+Every shop on Dealzy gets a free mini digital storefront automatically. This solves the critical problem of users not being able to see products before ordering — especially for clothing, jewellery and electronics. Even a small shop with zero online presence can have a full product catalogue live in under 10 minutes using just a phone camera.
+Shop Category
+What They Upload
+User Experience
+Clothing & Fashion
+Product photos, sizes, colours, prices
+Browse items like an Instagram shop before ordering
+Electronics
+Product listings, specs, stock availability
+See what is available at what deal price
+Restaurants
+Full menu with photos and prices
+Browse menu and select items before ordering
+Grocery / Pharmacy
+Product catalogue with quantities and prices
+Add items to cart before confirming delivery
+Jewellery
+Product photos with weight, karat and price
+Shortlist pieces before visiting the shop
+Salons & Spas
+Service list with prices and duration
+Pick service and book appointment
+3.3 Shop Categories & Delivery Partners
+Shop Category
+Delivery Partner
+How It Works
+Restaurants listed on Zomato/Swiggy
+Zomato / Swiggy
+Order routed through their platform API
+Restaurants NOT on Zomato/Swiggy
+Dunzo / Porter / Rapido Parcel
+Rider goes to restaurant, picks up, delivers to user
+Groceries stocked by Zepto
+Zepto
+Only Zepto's own dark store items — order via their API
+Clothing, retail, electronics — any shop
+Dunzo / Porter / Rapido Parcel
+Rider picks from shop address, delivers to user
+Pharmacy — any shop
+Dunzo / Porter / Rapido Parcel
+Rider picks up items from shop, delivers
+Salons, spas — visit required
+Rapido ride to shop
+User books a ride directly to the salon
+Any shop — user prefers to visit
+Rapido ride
+Affordable bike taxi or auto to any shop
+4. Delivery Partner Integration
+Dealzy uses a smart category-based routing system that automatically selects the most appropriate delivery or travel option. Users can always override the suggestion.
+4.1 What Each Partner Will and Will Not Do
+Partner
+Will Do
+Will Not Do
+Zomato / Swiggy
+Deliver food from their own listed restaurant partners. Show Dealzy deal badges.
+Pick up from unlisted restaurants or any non-food shop. Act as a general courier.
+Zepto
+Deliver groceries and daily items from their own dark store inventory.
+Go to a random third-party shop. Deliver clothing or electronics.
+Dunzo / Porter
+Go to ANY shop address, pick up ANY item and deliver to user. This is their exact business model.
+Heavy or industrial cargo beyond standard parcel limits.
+Rapido Parcel
+Pick up items from any shop and deliver to user. Bike taxi rides to shops.
+Very heavy orders or items needing special handling.
+4.2 Money Flow — Who Pays Who
+Step
+Action
+Who Pays
+1
+User places order on Dealzy
+Nothing yet
+2
+Dealzy routes order to correct delivery partner
+Nothing
+3
+User pays product price + delivery fee to partner
+User pays partner directly
+4
+Delivery partner picks up and delivers the order
+—
+5
+Partner sends referral commission back to Dealzy
+Partner pays Dealzy 5–15%
+6
+Shop receives product payment
+User or partner pays shop
+Critical Business Point — Zero Delivery Cost for Dealzy:
+Dealzy NEVER pays the delivery partners. The user pays the delivery fee directly.
+Dealzy EARNS a referral commission from partners for sending them orders.
+This means zero delivery financial risk for Dealzy at any stage of growth.
+4.3 Unlisted Restaurant Strategy
+When a restaurant with no Zomato/Swiggy presence registers on Dealzy, we offer to help them get listed on those platforms for free. Zomato and Swiggy pay a referral fee for new restaurant sign-ups. This creates three revenue streams from a single small restaurant:
+Revenue Stream
+When It Happens
+Monthly Dealzy subscription fee
+From the moment they register on Dealzy
+Zomato/Swiggy onboarding referral fee
+One-time when we get them listed on those platforms
+Order commission via Dealzy
+Ongoing — every order placed through Dealzy earns commission
+5. Mini Storefront — Full Category Design
+Every category needs different product fields because a clothing shop needs 'sizes' but a restaurant needs 'spice level' and a pharmacy needs 'prescription required'. Here is the full breakdown of all 9 storefront categories and what the shop owner fills in.
+5.1 All Storefront Categories
+Category
+Required Fields
+Optional Fields
+Delivery
+Example Shops
+Clothing & Fashion
+Photos, name, price, sizes, colours
+Material, brand, discount
+Dunzo / Porter
+Local boutique, Westside
+Food & Restaurant
+Photos, name, price, veg/non-veg
+Spice level, add-ons, combo
+Zomato / Swiggy / Dunzo
+Biryani Corner, Domino's
+Electronics
+Photos, name, price, brand, model
+Specs, warranty, stock qty
+Dunzo / Porter
+Mobile shop, laptop store
+Grocery & Supermarket
+Photos, name, price, unit (kg/L/pcs)
+Brand, expiry info, organic
+Dunzo / Porter / Zepto
+Kirana store, DMart
+Pharmacy
+Name, price, prescription required?
+Dosage, generic available, brand
+Dunzo / Porter / Rapido
+Apollo Pharmacy, MedPlus
+Salon & Spa
+Service name, duration, price
+Gender (M/F/all), add-ons, stylist
+Rapido ride (visit)
+Lakme Salon, Naturals
+Jewellery
+Photos, name, metal, karat, weight (g)
+Making charges, stone, design
+Dunzo / Porter or visit
+Tanishq, Malabar Gold
+Furniture & Home
+Photos, name, price, dimensions
+Material, colour, assembly req.
+Porter (large item)
+Urban Ladder, local store
+Services
+Service name, price, duration
+At-home available, booking link
+Visit or home visit
+Plumber, AC repair shop
+5.2 The Smart Database Solution — JSONB Attributes
+Instead of creating 9 separate tables for 9 categories, we use one products table with a special flexible column called attributes (JSONB in PostgreSQL). It stores totally different data per category — all in the same table. Super clean and scalable.
+Category
+Example attributes JSON
+Clothing
+{ "sizes": ["S","M","L","XL"], "colours": ["White","Black"], "material": "Cotton" }
+Restaurant
+{ "veg": true, "spice_level": "medium", "addons": ["Extra cheese", "Sauce"] }
+Jewellery
+{ "metal": "Gold", "karat": "22K", "weight_grams": 5.2, "making_charges": 800 }
+Pharmacy
+{ "prescription": true, "dosage": "500mg", "generic": false }
+Salon
+{ "duration_mins": 60, "gender": "all", "at_home": false }
+Same one products table — totally different data per category.
+JSONB lets us query inside the JSON: e.g. find all clothing products with size 'L'.
+No schema migrations needed when adding a new category — just add a new JSON shape.
+6. Image Storage Architecture — Backblaze B2 + Cloudflare CDN
+After evaluating all options, Dealzy uses Backblaze B2 for image storage combined with Cloudflare CDN for delivery. This gives us AWS-quality image delivery across India at roughly 1/5th the cost of Amazon S3 or Supabase Storage.
+6.1 Why Backblaze B2
+Factor
+Backblaze B2 vs Alternatives
+Price
+$6/TB/month vs ~$23/TB on AWS S3 and ~$25/TB on Supabase Pro — roughly 1/5th the cost
+Egress cost
+Zero egress fees when serving through Cloudflare CDN — completely free bandwidth
+Free tier
+First 10 GB of storage free + first 1 GB of downloads per day free
+API compatibility
+S3-compatible API — works with standard upload libraries, easy to code
+Production scale
+Over 2 billion gigabytes under management, 100,000+ customers in 175 countries
+Cloudflare partnership
+Official Bandwidth Alliance partner — zero egress fees between the two
+6.2 Speed — How Images Load Fast in India
+Backblaze B2 stores images in the US. But Cloudflare CDN has data centres in Mumbai, Chennai, Delhi, Bangalore, and Hyderabad. When a user loads an image, Cloudflare serves it from the nearest Indian data centre — not from the US. This gives sub-second image loading across India.
+Image delivery flow — from upload to user:
+1. Shop owner uploads product image via Dealzy dashboard
+2. Dealzy auto-compresses to under 200 KB before upload
+3. Compressed image stored in Backblaze B2 ($6/TB)
+4. Cloudflare CDN caches the image at nearest Indian node (Chennai / Mumbai)
+5. User browses Dealzy — image loads from Cloudflare edge in under 1 second
+6. Zero egress cost — Backblaze + Cloudflare partnership covers bandwidth
+6.3 Image Compression & Storage Limits
+Strategy
+How We Implement It
+Compress before upload
+Auto-compress every image to under 200 KB on the shop dashboard
+Max 5 images per product
+Enough to show the item well — not unlimited
+Max 3 images per shop profile
+Cover photo + 2 interior shots
+Thumbnail generation
+Store one small thumbnail (~50 KB) for map view, full image for product page
+Lazy loading
+Images only load when user scrolls to them — saves bandwidth
+6.4 Storage Cost Projections
+Shops
+Est. Images
+Storage Needed
+Monthly Cost (Backblaze)
+500 shops
+~10,000 images
+~5 GB
+$0.03
+2,000 shops
+~40,000 images
+~20 GB
+$0.06
+10,000 shops
+~200,000 images
+~100 GB
+$0.54
+50,000 shops
+~1 million images
+~500 GB
+$2.70
+Upgrade path — no wasted money:
+0 – 500 shops    → Backblaze B2 free tier (10 GB storage) — costs literally $0
+500 – 10,000 shops  → Backblaze B2 pay-as-you-go — under $1/month
+10,000+ shops    → Still under $3/month on Backblaze B2
+Compare: Supabase Pro charges $25/month for just 100 GB. Backblaze charges $0.60 for the same.
+6.5 Pricing Comparison — All Storage Options
+Provider
+Price/TB/month
+Egress Fees
+Verdict for Dealzy
+AWS S3
+~$23/TB
+~$90/TB
+Too expensive — enterprise scale only
+Google Cloud Storage
+~$20/TB
+~$80/TB
+Too expensive — similar to AWS
+Supabase Storage
+~$25/TB (Pro plan)
+Included in Pro
+Was our original plan — now replaced
+Backblaze B2
+$6/TB
+FREE via Cloudflare CDN
+Our choice — cheapest + fast delivery in India
+7. Database Schema
+Built on PostgreSQL via Supabase. The schema supports both individual shops and multi-branch brand accounts through a clean parent-child relationship model. Images are stored in Backblaze B2 — only the URLs are stored in the database.
+7.1 Core Tables
+Table
+Key Fields
+Purpose
+users
+id, name, email, phone, location, created_at
+End user accounts
+brands
+id, name, category, logo_url, hq_address, subscription_plan, status
+Brand HQ accounts
+shops
+id, brand_id (nullable), owner_id, name, category, lat, lng, gps_accuracy_metres, address_line1, address_line2, landmark, city, state, pincode, is_branch, location_locked, subscription_plan, status
+Individual shops and brand branches
+products
+id, shop_id, category_type, name, description, price, discount_price, images[], thumbnail_url, attributes (JSONB), stock_status, is_active, created_at
+Mini storefront product listings — all categories in one table
+deals
+id, shop_id, brand_id (nullable), scope, type, title, description, discount_value, start_date, end_date, is_active
+All deals — scope: brand/city/selected/branch
+deal_branches
+id, deal_id, shop_id
+Maps brand-level deals to specific branches
+deal_redemptions
+id, deal_id, user_id, shop_id, redeemed_at, method
+Tracks deal usage by users
+shop_subscriptions
+id, shop_id, brand_id, plan, amount, start_date, end_date, status
+Billing records
+delivery_orders
+id, deal_id, product_ids, user_id, shop_id, partner, status, order_ref, created_at
+Orders via delivery partners
+ride_bookings
+id, shop_id, user_id, partner, status, booking_ref, created_at
+Rapido ride bookings
+notifications
+id, user_id, type, message, is_read, created_at
+User notifications
+shop_analytics
+id, shop_id, date, impressions, clicks, redemptions, orders
+Daily analytics per shop
+7.2 Updated Products Table — Full Design
+The products table uses a JSONB attributes column to handle all 9 shop categories in a single table. Images are stored as an array of Backblaze B2 URLs.
+Column
+Description
+id
+Primary key
+shop_id
+References shops.id — which shop this product belongs to
+category_type
+food / clothing / electronics / grocery / pharmacy / salon / jewellery / furniture / services
+name
+Product or service name
+description
+Short description shown on product card
+price
+Regular price
+discount_price
+Deal price if a deal is active — null otherwise
+images[]
+Array of Backblaze B2 image URLs — up to 5 per product
+thumbnail_url
+Single compressed small image URL for map and list views (~50 KB)
+attributes
+JSONB — flexible fields per category (sizes, spice level, karat, prescription, etc.)
+stock_status
+in_stock / out_of_stock / limited
+is_active
+Whether product is visible to users
+created_at
+Timestamp
+7.3 Key Relationships
+Relationship
+How It Works
+brands → shops
+One brand has many branch shops. shops.brand_id references brands.id. If brand_id is null, it is an individual shop.
+shops → products
+One shop has many products in their mini storefront. products.shop_id references shops.id.
+deals (brand scope) → deal_branches
+A brand-scoped deal connects to multiple branches via the deal_branches junction table.
+deals (branch scope) → shops
+A branch-specific deal links directly to one shop via deals.shop_id.
+users → deal_redemptions
+Tracks which user redeemed which deal at which shop and how.
+delivery_orders → products
+An order references one or more product IDs from the shop mini storefront.
+products.images[] → Backblaze B2
+Image URLs point to Backblaze B2. Served globally via Cloudflare CDN. Only URLs stored in DB.
+8. Technology Stack
+Layer
+Technology
+Purpose
+Cost
+Frontend
+Next.js 14 + Tailwind CSS
+Web app UI, SSR, routing, SEO
+Free
+Backend & Database
+Supabase (PostgreSQL)
+DB, Auth, Real-time (no file storage)
+Free tier to start
+Image Storage
+Backblaze B2
+All product, shop and deal images
+~$0 to start, $6/TB at scale
+Image Delivery CDN
+Cloudflare CDN
+Fast image loading across India — Mumbai, Chennai, Delhi nodes
+Free (Bandwidth Alliance)
+Maps
+Leaflet + OpenStreetMap + Nominatim
+Shop pins on map, location search, navigation via Google Maps URL redirect (no API key needed)
+Free
+Authentication
+Supabase Auth
+Google login, phone OTP, email
+Free
+Hosting
+Vercel
+Frontend deployment, CI/CD
+Free tier
+Food Delivery
+Zomato / Swiggy API
+Orders for their listed restaurants only
+Commission model
+Grocery Delivery
+Zepto API
+Orders for Zepto-stocked items only
+Commission model
+Hyperlocal Delivery
+Dunzo / Porter / Rapido Parcel
+Pickup from ANY shop, deliver to user
+Commission model
+Ride Booking
+Rapido Business API
+Bike taxi or auto ride to any shop
+Commission model
+Future Mobile
+React Native (Expo)
+Android and iOS app
+Free to build
+8.1 Full Storage Architecture
+What lives where:
+Supabase (PostgreSQL)  →  All database tables: users, shops, products, deals, analytics
+Supabase Auth          →  Login, OTP, session management
+Backblaze B2           →  All images: product photos, shop covers, deal banners
+Cloudflare CDN         →  Caches and delivers images fast to Indian users
+Result: Supabase stays lean (text data only). Images are cheap on Backblaze.
+Indian users get fast image loads from Cloudflare edge nodes — not from US servers.
+8.2 Supabase Free Tier Capacity
+Resource
+Free Tier Limit
+Estimated Usage at 500 Shops
+Database Storage
+500 MB
+~120–160 MB (text data only — no images in DB)
+File Storage
+1 GB
+Not used — images go to Backblaze B2
+Monthly Active Users
+50,000
+Sufficient for MVP launch
+API Requests
+Unlimited
+No concern
+Active Projects
+2
+1 production + 1 development
+Upgrade to Supabase Pro ($25/month) when approaching 2,000+ shops or 40,000+ monthly active users. Image storage upgrade is not needed until very large scale — Backblaze handles it at near-zero cost.
+8.3 Map Strategy — No Google Maps API Required
+Dealzy uses a hybrid map strategy that costs nothing. OpenStreetMap + Leaflet handles all map display inside the app. When a user needs directions to a shop, the app opens Google Maps via a simple URL redirect — no API key, no billing, no SDK. This is called a deep link and any app can use it freely. Google Maps is being used as the navigation app already installed on the user’s phone, not as an embedded service.
+Map Function
+Tool Used
+API Key Required
+Cost
+Map display inside app
+Leaflet + OpenStreetMap (open source)
+10,000 map loads/month
+~$2–7 per 1,000 loads
+Location search (city / area)
+Nominatim (OSM free geocoding) — user types city or area, gets lat/lng back
+No
+Free
+Navigation to shop
+Google Maps deep link URL redirect — opens Google Maps app already on user’s phone
+No
+Free
+Map stack summary — all free: GPS capture uses the browser’s native navigator.geolocation API. Map display uses Leaflet + OpenStreetMap (open source, no key needed). Location search uses Nominatim (OSM’s free geocoding — user types a city or area and gets lat/lng back). Navigation uses a Google Maps deep link URL (https://www.google.com/maps/dir/?api=1&destination=LAT,LNG) — this opens the Google Maps app on the user’s phone with no API key required. Google Maps API is not used anywhere in Dealzy. No Google Cloud Console account is needed for maps.
+8.4 Loyalty Stamp Card — Database Schema
+The digital loyalty stamp card feature replaces paper stamp cards used by local shops. It requires three new Supabase tables that integrate cleanly with the existing schema. All tables are lightweight — minimal impact on the 500 MB free tier limit.
+Table 1: loyalty_cards
+One row per shop’s stamp card configuration. A shop can only have one active card at a time.
+Column
+Type
+Notes
+id
+uuid (PK)
+Primary key, auto-generated
+shop_id
+uuid (FK)
+References shops.id — one card per shop
+stamps_required
+integer
+How many stamps to earn the reward (e.g. 10)
+reward_description
+text
+What the customer gets (e.g. “1 free coffee”)
+expiry_days
+integer
+Days before stamps expire from last stamp date (e.g. 180)
+is_active
+boolean
+Shop can pause or archive their card without deleting
+created_at
+timestamptz
+Auto-set by Supabase
+Table 2: customer_stamps
+One row per customer per shop. Tracks how many stamps they have collected. Anti-fraud rule enforced here: only one stamp per customer per shop per day, checked via last_stamped_at.
+Column
+Type
+Notes
+id
+uuid (PK)
+Primary key
+user_id
+uuid (FK)
+References auth.users.id (Supabase Auth)
+shop_id
+uuid (FK)
+References shops.id
+stamps_collected
+integer
+Current count. Resets to 0 after redemption
+last_stamped_at
+timestamptz
+Used for anti-fraud: reject if same date as today
+card_started_at
+timestamptz
+When the customer got their first stamp. Used to calculate expiry
+Table 3: stamp_redemptions
+One row per completed reward redemption. Redemption codes are short alphanumeric strings (e.g. D7X-429) generated server-side and stored hashed. The reward_snapshot stores a copy of the reward description at time of redemption in case the shop later changes it.
+Column
+Type
+Notes
+id
+uuid (PK)
+Primary key
+user_id
+uuid (FK)
+Customer who redeemed
+shop_id
+uuid (FK)
+Which shop’s card was redeemed
+redemption_code
+text (hashed)
+Hashed version of the code shown to customer (e.g. D7X-429)
+reward_snapshot
+text
+Copy of reward at redemption time — preserved even if shop changes their card later
+redeemed_at
+timestamptz
+Null until shop confirms redemption
+expires_at
+timestamptz
+Reward codes expire 30 days after generation
+Anti-fraud enforcement: Add a Supabase RLS (Row Level Security) policy on customer_stamps that checks DATE(last_stamped_at) != CURRENT_DATE before allowing an INSERT or UPDATE. This is enforced at the database level, not just in the frontend, making it impossible to bypass via API calls.
+9. Platform Panels
+9.1 User Panel
+Feature
+Description
+Map view
+Leaflet + OpenStreetMap map with shop and brand pins showing deal badges. User can browse nearby deals or search any city/area via Nominatim.
+Location search
+Two modes: Near Me (GPS-based, shows deals within selected radius) and Search Location (type any city or area — powered by Nominatim free geocoding, map recentres to that location)
+Deal filters
+Filter by category, deal type, distance, discount percentage
+Mini storefront
+Browse shop products with photos and prices before ordering
+Shop/brand profile
+View all active deals, product catalogue, ratings and branch info
+Deal redemption
+QR code or deal code for use at checkout or shop counter
+Smart delivery
+Auto-routed to best partner based on shop category
+Ride booking
+Rapido bike taxi to any shop directly from Dealzy
+Push notifications
+Alerts for new deals near user's location
+Saved deals
+Bookmark deals to revisit later
+Deal sharing
+Share deals via WhatsApp, Instagram and other apps
+9.2 Individual Shop Dashboard
+Feature
+Description
+Shop registration
+Register with name, category, address details, and GPS-captured location pin (confirmed by shop owner on map)
+Mini storefront builder
+Upload products with photos, prices, sizes and descriptions — category-specific fields
+Deal management
+Create, edit, pause and delete deals with validity dates and deal type
+Media uploads
+Shop photos and deal banners — auto-compressed and stored in Backblaze B2
+Analytics
+Impressions, clicks, redemptions and customer engagement stats
+Subscription management
+Monthly plan, billing history and payment management
+Business hours
+Set and display opening and closing times on map
+Delivery toggle
+Enable or disable delivery options per deal or per product
+9.2.1 Shop Registration — GPS Location Flow
+When a shop owner registers on Dealzy, they must be physically inside their shop. The app captures their GPS coordinates on the spot — this gives Dealzy the most accurate possible location without relying on address geocoding which can be imprecise. The flow is designed to never block the owner and always have a fallback.
+Step 1 — GPS Acquisition (non-blocking)
+App starts acquiring GPS using watchPosition with enableHighAccuracy: true. Accuracy is shown live to the owner (“Getting your location... accuracy: 45m”). The app does not block — if accuracy reaches below 20m, it auto-proceeds. If after 10 seconds accuracy is still poor (20–50m), the owner is shown a warning and allowed to continue anyway. If GPS fails entirely (denied or unavailable), the owner is shown a manual location entry option via Nominatim search.
+GPS Accuracy Thresholds
+Under 20m — high confidence, green indicator, auto-proceeds. 20–50m — medium confidence, yellow indicator, owner warned but allowed to continue. Over 50m — low confidence, red indicator, flagged for admin review after submission. GPS denied or failed — fallback to manual location search via Nominatim.
+Step 2 — Pin Confirmation
+The GPS coordinates are dropped as a pin on a Leaflet + OSM map and shown to the owner. They are asked: “Is this pin exactly on your shop?” with two options — confirm or drag to correct. If the pin is slightly off (common in dense streets or malls), the owner drags it to the exact shopfront. The corrected coordinates are saved. The gps_accuracy_metres value from the original GPS read is always stored in the database for internal reference regardless of whether the pin was manually adjusted.
+Step 3 — Address Details
+After the pin is confirmed, the owner fills in their address manually for human-readable reference. Fields collected: Shop Name, Door/Flat Number, Street and Area (address_line1, address_line2), Landmark (near X — mandatory, critical for navigation in India), City, State, Pincode. Both the GPS coordinates and the structured address are stored. Coordinates are used for map pins and Google Maps navigation. The address is used for human reference, delivery instructions, support queries, and billing records.
+Location Lock and Fraud Prevention
+Coordinates are locked after the first submission — location_locked is set to true in the database. A shop owner cannot self-serve change their location after registration. To request a location update (e.g. shop moved to new premises), the owner must contact support and go through admin approval. This prevents fake listings and stops bad actors from registering a shop in one area while physically being elsewhere. Listings with gps_accuracy_metres above 50 are automatically flagged in the admin panel for manual review before going live.
+9.3 Brand HQ Dashboard
+Feature
+Description
+Brand registration
+Register brand with logo, category, HQ address and contact
+Branch management
+Add, edit and remove branches with individual map pins
+HQ deal publisher
+Publish one deal to all or selected branches in one click
+Deal scope selector
+Choose: Brand-wide / City-wide / Selected branches / Single branch
+Branch manager access
+Invite branch managers with limited login for local deals
+HQ override controls
+Pause or remove any branch deal from master HQ level
+Brand analytics
+Platform-wide performance stats across all branches
+City-level insights
+See which cities drive most engagement and redemptions
+Brand profile page
+Public unified page showing all brand deals across all branches
+9.4 Admin Panel
+Feature
+Description
+Shop & brand approvals
+Review and approve or reject new registrations
+Deal moderation
+Flag or remove inappropriate or misleading deals
+User management
+View, search and manage all user accounts
+Platform analytics
+Active shops, brands, deals, orders and revenue dashboard
+Subscription tracking
+Monitor all subscriptions, renewals and churns
+Delivery partner config
+Manage API keys for Dunzo, Porter, Rapido, Zomato, Zepto
+Brand account management
+Approve brand accounts and set enterprise pricing
+Notifications broadcast
+Send platform-wide announcements to users or shops
+Support management
+Handle shop, brand and user support requests
+10. Business Model & Revenue
+10.1 All Revenue Streams
+Revenue Stream
+Model
+Estimated Amount
+Individual shop subscription
+Monthly listing fee
+Rs. 499 – 999 / shop / month
+Brand Starter subscription
+Up to 10 branches
+Rs. 4,999 / brand / month
+Brand Pro subscription
+Up to 50 branches
+Rs. 12,999 / brand / month
+Brand Enterprise contract
+Unlimited branches — national chains
+Rs. 25,000 – 1,00,000+ / month
+Hyperlocal delivery commission
+Per order via Dunzo/Porter/Rapido Parcel
+5–15% per order
+Food delivery commission
+Per order via Zomato/Swiggy
+3–8% per order
+Ride referral commission
+Per Rapido ride booked via Dealzy
+5–10% per ride
+Restaurant onboarding referral
+One-time fee from Zomato/Swiggy
+Per new restaurant listed
+Premium map placement
+Featured pin for shops or brands
+Rs. 1,999 – 4,999 / month
+Future: In-app advertising
+Targeted deal ads on user feed
+CPM / CPC model
+11. Launch Roadmap
+Phase
+Timeline
+Goal
+Key Deliverables
+Phase 1 — Build Core
+Weeks 1–6
+Full web app MVP
+Supabase schema, Next.js, shop dashboard, brand dashboard, user map, mini storefront, admin panel. Set up Backblaze B2 + Cloudflare integration.
+Phase 2 — Soft Launch
+Weeks 7–10
+100–200 shops in Tamil Nadu
+Deal flow, subscriptions, payments, user feedback
+Phase 3 — Delivery Partners
+Weeks 11–14
+All delivery and ride APIs live
+Dunzo, Porter, Rapido Parcel, Zomato, Zepto — commission revenue starts
+Phase 4 — Brand Onboarding
+Month 4–5
+First brand contracts signed
+Brand dashboard live, regional chains, then national brands
+Phase 5 — India Scale
+Month 5–8
+10+ Indian cities
+City rollout, marketing, shop and brand partnerships
+Phase 6 — Mobile App
+Month 8–10
+Android and iOS launch
+React Native app, push notifications, GPS deal alerts
+Phase 7 — Global
+Month 12+
+Beyond India
+Multi-currency, multi-language, global partners
+12. Development Setup
+12.1 Required Accounts
+Supabase (supabase.com) — free tier for database, auth and real-time
+Backblaze B2 (backblaze.com) — free tier for image storage (first 10 GB free)
+Cloudflare (cloudflare.com) — free CDN and DNS — connect to Backblaze B2 bucket
+Vercel (vercel.com) — free tier for hosting and CI/CD pipeline
+Google Cloud Console (console.cloud.google.com) — NOT required for maps. Dealzy uses Leaflet + OpenStreetMap for map display and Nominatim for location search (both free, no key needed). Google Maps is only used as a deep link URL redirect for navigation — no API key required for this.
+Claude.ai Pro ($20/month) — AI-assisted development using Claude Code
+12.2 Tech Prerequisites
+Node.js LTS version — download from nodejs.org
+Git and Git Bash (Windows) — download from git-scm.com
+VS Code — download from code.visualstudio.com
+Claude Code CLI — run: npm install -g @anthropic-ai/claude-code
+12.3 Build Order
+Week
+Task
+Output
+Week 1
+Supabase setup — full schema: brands, shops, products (with JSONB attributes), deals with scope, deal_branches. Set up Backblaze B2 bucket + Cloudflare CDN.
+All tables, RLS policies, relationships, seed data. Image upload pipeline ready.
+Week 2
+Next.js project setup + Supabase authentication
+Google login, phone OTP, protected routes working
+Week 3
+Individual shop dashboard + mini storefront builder with category-specific fields
+Shop can register, upload products (images go to Backblaze) and post deals
+Week 4
+Brand dashboard + multi-branch deal publisher
+Brand HQ can manage branches and publish scoped deals
+Week 5
+User map view + deal browsing + mini storefront browsing
+Leaflet + OSM map with pins, deal cards, product catalogue view. Nominatim location search. Google Maps deep link for directions.
+Week 6
+Admin panel + subscription billing + deploy to Vercel
+Full admin control, Stripe payments, live at dealzy.in
+13. Project Summary
+Item
+Detail
+Project Name
+Dealzy
+Tagline
+Find Deals. Near You. Right Now.
+Document Version
+v2.2 — Map Strategy & Shop GPS Registration Update
+Launch Market
+India — Tamil Nadu first, then pan-India, then global
+Launch Platform
+Web App (Next.js + Supabase + Vercel)
+Mobile App
+Phase 6 — React Native for Android and iOS
+Account Types
+Individual shop + Multi-branch brand account
+Deal Types
+Discounts, Flash Sales, Loyalty Rewards, Gift Cards
+Key Feature
+Mini storefront — free product catalogue for every shop
+Storefront Categories
+9 categories: Food, Clothing, Electronics, Grocery, Pharmacy, Salon, Jewellery, Furniture, Services
+Brand Feature
+HQ publishes one deal to all branches instantly
+Delivery Partners
+Dunzo, Porter, Rapido Parcel (hyperlocal — any shop)
+Food Partners
+Zomato, Swiggy (their listed restaurants only)
+Grocery Partner
+Zepto (their own dark store stock only)
+Ride Partner
+Rapido (bike taxi or auto to any shop)
+Revenue Model
+Shop and brand subscriptions + delivery commissions + referral fees
+Database
+Supabase PostgreSQL — text data only — free tier
+Image Storage
+Backblaze B2 — $6/TB — almost free at MVP scale
+Image Delivery
+Cloudflare CDN — Indian edge nodes — free egress via Bandwidth Alliance
+Built With
+Claude Code + Claude.ai Pro
+Dealzy — Confidential Project Documentation v2.1

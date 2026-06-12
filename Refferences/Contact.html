@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Dealzy | Curation in Motion</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#8b5000",
+                        "on-background": "#1d1c17",
+                        "surface-dim": "#ded9d2",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#ffb872",
+                        "outline": "#8d7165",
+                        "primary-fixed": "#ffdbcd",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f5f0e8",
+                        "background": "#fef9f1",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-primary-container": "#fffbff",
+                        "inverse-primary": "#ffb596",
+                        "on-primary-fixed": "#360f00",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "outline-variant": "#e1bfb2",
+                        "surface-container-highest": "#e7e2da",
+                        "primary": "#9f3d00",
+                        "tertiary-container": "#687688",
+                        "surface-container-high": "#ece8e0",
+                        "on-surface": "#1d1c17",
+                        "on-surface-variant": "#594137",
+                        "surface-variant": "#e7e2da",
+                        "surface": "#fef9f1",
+                        "primary-container": "#c74e00",
+                        "surface-container": "#f2ede5",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#505d6f",
+                        "secondary-container": "#fea443",
+                        "on-tertiary-container": "#fdfcff",
+                        "surface-tint": "#a33e00",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#d6e4f9",
+                        "inverse-surface": "#32302b",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f8f3eb",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fef9f1",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-secondary-container": "#6d3e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F0E8;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface-container-low text-on-surface">
+    <!-- TopAppBar from Shared Components JSON -->
+    <header class="fixed top-0 w-full z-50 bg-[#F5F0E8] dark:bg-[#0D1B2A] transition-colors">
+        <nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-8">
+                <span class="text-2xl font-bold tracking-tighter text-[#E85D04]">Dealzy</span>
+                <div class="hidden md:flex items-center gap-6">
+                    <a class="text-[#1D1C17] dark:text-[#F5F0E8] opacity-70 hover:text-[#E85D04] transition-colors"
+                        href="#">Browse Deals</a>
+                    <a class="text-[#1D1C17] dark:text-[#F5F0E8] opacity-70 hover:text-[#E85D04] transition-colors"
+                        href="#">Flash Sales</a>
+                    <a class="text-[#1D1C17] font-semibold border-b-2 border-[#E85D04] transition-colors"
+                        href="#">Contact</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div
+                    class="hidden md:flex items-center bg-[#F8F3EB] dark:bg-[#1D1C17] rounded-full px-4 py-2 border-none">
+                    <span class="material-symbols-outlined text-sm opacity-50 mr-2">search</span>
+                    <input class="bg-transparent border-none focus:ring-0 text-sm w-48"
+                        placeholder="Search curated deals..." type="text" />
+                </div>
+                <div class="flex items-center gap-3">
+                    <button
+                        class="material-symbols-outlined text-on-surface-variant hover:text-[#E85D04] transition-colors p-2">help</button>
+                    <button
+                        class="material-symbols-outlined text-on-surface-variant hover:text-[#E85D04] transition-colors p-2">notifications</button>
+                    <div
+                        class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high ml-2 border-2 border-white">
+                        <img alt="User profile" class="w-full h-full object-cover"
+                            data-alt="professional headshot of a friendly user in business casual attire with soft office background lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUoqVEpqnG_gGL3oqtEhOEIuJGctnhtqIoMlb6Wi-ba2hSEtVmI1NQFpp5fhlgMmYfaf4XJ1t6krL36QPDoxCD5uw3OQnQf4QRbmBLEy6SES9JggdvcYXwPH1IMCbJ1h1IX0tDRKmSj8ic-saKOXoOvSoxua5Ps-ALOzCUxLeU71QyoXnd-swgw3N9zQC72MmAsUziA9cibUHMxwQKRlLzjrz6HVpdj61KHI9DQYKn7lZd6XKj94lAMv-Zcxc9SHdpsEznChkQ-zU" />
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen">
+        <!-- Hero Section Header -->
+        <div class="mb-16">
+            <span class="text-[#E85D04] font-label text-xs uppercase tracking-[0.2em] font-semibold mb-4 block">Reach
+                Out</span>
+            <h1 class="text-5xl md:text-6xl font-extrabold tracking-tighter text-on-surface leading-[1.1]">We're here to
+                <br /><span class="text-[#E85D04]">accelerate</span> your search.</h1>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <!-- Left Column: Contact Details -->
+            <div class="lg:col-span-5 space-y-12">
+                <section class="space-y-8">
+                    <div class="group">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-[#E85D04]">mail</span>
+                            Direct Channels
+                        </h3>
+                        <p class="text-on-surface-variant leading-relaxed mb-4">Our curators are always ready to assist
+                            you with deal verifications or account inquiries.</p>
+                        <a class="text-2xl font-semibold hover:text-[#E85D04] transition-colors block"
+                            href="mailto:hello@dealzy.com">hello@dealzy.com</a>
+                    </div>
+                    <div class="group">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-[#E85D04]">map</span>
+                            Headquarters
+                        </h3>
+                        <div class="p-6 bg-surface-container-lowest rounded-2xl border-none">
+                            <p class="font-medium text-on-surface">Dealzy Kinetic Hub</p>
+                            <p class="text-on-surface-variant text-sm mt-1 leading-relaxed">
+                                No. 42, 5th Floor, Kinetic Plaza<br />
+                                GST Road, Guindy, Chennai<br />
+                                Tamil Nadu - 600032, India
+                            </p>
+                            <a class="inline-flex items-center gap-2 mt-4 text-[#E85D04] text-sm font-semibold hover:underline"
+                                href="#">
+                                View on Map <span class="material-symbols-outlined text-sm">north_east</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="group">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-[#E85D04]">verified</span>
+                            Quick Resources
+                        </h3>
+                        <ul class="space-y-3">
+                            <li><a class="flex justify-between items-center p-4 bg-surface-container-lowest rounded-xl hover:bg-[#F9A03F] hover:bg-opacity-10 transition-all"
+                                    href="#">
+                                    <span class="font-medium">Help Center &amp; FAQ</span>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </a></li>
+                            <li><a class="flex justify-between items-center p-4 bg-surface-container-lowest rounded-xl hover:bg-[#F9A03F] hover:bg-opacity-10 transition-all"
+                                    href="#">
+                                    <span class="font-medium">Curator Partnership Program</span>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </a></li>
+                        </ul>
+                    </div>
+                </section>
+                <!-- Brand Enterprise Sales Card -->
+                <div class="relative overflow-hidden rounded-3xl bg-[#0D1B2A] p-8 text-[#F5F0E8] shadow-xl">
+                    <div class="relative z-10">
+                        <div
+                            class="inline-block bg-[#F9A03F] text-[#0D1B2A] text-[10px] font-bold uppercase px-3 py-1 rounded-full mb-6 tracking-widest">
+                            Enterprise Focus
+                        </div>
+                        <h2 class="text-3xl font-bold mb-4">National Chain Solutions</h2>
+                        <p class="text-[#F5F0E8] text-opacity-70 mb-8 leading-relaxed">
+                            Customizable curation workflows and real-time inventory sync for brands with 50+ locations
+                            across India.
+                        </p>
+                        <button
+                            class="bg-[#E85D04] hover:bg-[#F9A03F] text-white font-bold py-4 px-8 rounded-[10px] transition-all flex items-center gap-3 w-full justify-center group">
+                            Schedule a Demo
+                            <span
+                                class="material-symbols-outlined group-hover:translate-x-1 transition-transform">calendar_today</span>
+                        </button>
+                    </div>
+                    <!-- Decorative background element -->
+                    <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-[#E85D04] opacity-10 rounded-full blur-3xl">
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Contact Form -->
+            <div class="lg:col-span-7 bg-surface-container-lowest rounded-[24px] p-8 md:p-12 shadow-sm">
+                <h2 class="text-3xl font-bold mb-2">Send a Message</h2>
+                <p class="text-on-surface-variant mb-10">Average response time: &lt; 2 hours.</p>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-semibold text-on-surface-variant ml-1" for="name">Full
+                                Name</label>
+                            <input
+                                class="w-full bg-surface-container-highest border-none rounded-[10px] p-4 focus:ring-2 focus:ring-[#E85D04] placeholder:opacity-40 transition-all"
+                                id="name" placeholder="John Doe" type="text" />
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-semibold text-on-surface-variant ml-1" for="email">Work
+                                Email</label>
+                            <input
+                                class="w-full bg-surface-container-highest border-none rounded-[10px] p-4 focus:ring-2 focus:ring-[#E85D04] placeholder:opacity-40 transition-all"
+                                id="email" placeholder="john@company.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold text-on-surface-variant ml-1" for="subject">Inquiry
+                            Type</label>
+                        <div class="relative">
+                            <select
+                                class="w-full bg-surface-container-highest border-none rounded-[10px] p-4 focus:ring-2 focus:ring-[#E85D04] appearance-none cursor-pointer"
+                                id="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Support</option>
+                                <option value="brand">Brand Enterprise</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span
+                                class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none opacity-50">expand_more</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold text-on-surface-variant ml-1" for="message">Your
+                            Message</label>
+                        <textarea
+                            class="w-full bg-surface-container-highest border-none rounded-[10px] p-4 focus:ring-2 focus:ring-[#E85D04] placeholder:opacity-40 transition-all resize-none"
+                            id="message" placeholder="How can we help your business thrive?" rows="6"></textarea>
+                    </div>
+                    <div class="pt-4">
+                        <button
+                            class="bg-[#E85D04] hover:bg-opacity-90 text-white font-bold py-5 px-10 rounded-[10px] transition-all flex items-center gap-3 w-full justify-center group active:scale-95 duration-100"
+                            type="submit">
+                            Send Curated Inquiry
+                            <span
+                                class="material-symbols-outlined group-hover:translate-x-1 transition-transform">send</span>
+                        </button>
+                    </div>
+                    <p class="text-center text-xs text-on-surface-variant opacity-60 px-4">
+                        By clicking send, you agree to our Terms of Service and Privacy Policy regarding data handling.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </main>
+    <!-- Map Section Bleed -->
+    <section class="w-full h-96 bg-surface-container-high relative overflow-hidden">
+        <img class="w-full h-full object-cover filter grayscale opacity-40"
+            data-alt="minimalist clean cartography map of Chennai city with soft sepia tones and architectural landmarks highlighted"
+            data-location="Chennai"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0UuFPPi75uYsAImuuLaAC4xE1wWG4w7NM-6Qc6yO4uWl1B1s-iXfQh6FO87FTEKjW6UlGjEv6cRW1WyDjPvlhYkWUzMbvqFMBvHE_n7B_w8VHx2T98QtpQEuaSMGRPpPVo022cxr38UjyK6oSLpY88gM2RtRVXBxYaGQyrHbywxESoYTWdpSHtv2jCa2EObbtQbyUZX9A2RpMy0n2Fd1RcjlF-bi8CTpSNMiGkXa-8whp20t4hKg1szrexn2lW4z9sX6fQs8zIvg" />
+        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low to-transparent"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+            <div
+                class="w-16 h-16 bg-[#E85D04] rounded-full flex items-center justify-center text-white shadow-2xl animate-pulse">
+                <span class="material-symbols-outlined text-3xl"
+                    style="font-variation-settings: 'FILL' 1;">location_on</span>
+            </div>
+        </div>
+    </section>
+    <!-- Footer from Shared Components JSON -->
+    <footer class="bg-[#0D1B2A] dark:bg-[#000000] w-full mt-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 w-full max-w-7xl mx-auto">
+            <div class="mb-8 md:mb-0">
+                <span class="text-xl font-bold text-[#F5F0E8]">Dealzy</span>
+                <p class="text-[#F5F0E8] opacity-60 text-xs mt-2 tracking-wide">© 2024 Dealzy Kinetic. Curation in
+                    Motion.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+                <a class="text-[#F5F0E8] opacity-60 hover:opacity-100 transition-opacity text-sm" href="#">Privacy
+                    Policy</a>
+                <a class="text-[#F5F0E8] opacity-60 hover:opacity-100 transition-opacity text-sm" href="#">Terms of
+                    Service</a>
+                <a class="text-[#F5F0E8] opacity-60 hover:opacity-100 transition-opacity text-sm" href="#">Brand
+                    Partnerships</a>
+                <a class="text-[#F5F0E8] opacity-60 hover:opacity-100 transition-opacity text-sm" href="#">Press Kit</a>
+            </div>
+            <div class="mt-8 md:mt-0 flex gap-4">
+                <div
+                    class="w-10 h-10 rounded-full border border-[#F5F0E8] border-opacity-20 flex items-center justify-center hover:border-[#F9A03F] transition-colors cursor-pointer group">
+                    <span
+                        class="material-symbols-outlined text-sm text-[#F5F0E8] group-hover:text-[#F9A03F]">public</span>
+                </div>
+                <div
+                    class="w-10 h-10 rounded-full border border-[#F5F0E8] border-opacity-20 flex items-center justify-center hover:border-[#F9A03F] transition-colors cursor-pointer group">
+                    <span
+                        class="material-symbols-outlined text-sm text-[#F5F0E8] group-hover:text-[#F9A03F]">share</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

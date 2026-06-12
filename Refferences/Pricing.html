@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#8d7165",
+                        "surface-container-highest": "#e7e2da",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "surface-tint": "#a33e00",
+                        "surface-container-high": "#ece8e0",
+                        "outline-variant": "#e1bfb2",
+                        "primary-container": "#c74e00",
+                        "inverse-primary": "#ffb596",
+                        "on-secondary-container": "#6d3e00",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#687688",
+                        "on-surface": "#1d1c17",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f8f3eb",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fef9f1",
+                        "on-primary-container": "#fffbff",
+                        "inverse-surface": "#32302b",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#fea443",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1d1c17",
+                        "primary": "#9f3d00",
+                        "primary-fixed": "#ffdbcd",
+                        "surface-dim": "#ded9d2",
+                        "secondary-fixed-dim": "#ffb872",
+                        "secondary": "#8b5000",
+                        "background": "#fef9f1",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "on-primary-fixed": "#360f00",
+                        "surface": "#fef9f1",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "surface-variant": "#e7e2da",
+                        "on-surface-variant": "#594137",
+                        "on-secondary-fixed": "#2d1600",
+                        "surface-container": "#f2ede5",
+                        "tertiary": "#505d6f",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "tertiary-fixed": "#d6e4f9",
+                        "primary-fixed-dim": "#ffb596",
+                        "inverse-on-surface": "#f5f0e8",
+                        "on-tertiary-container": "#fdfcff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F0E8;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface">
+    <!-- TopAppBar -->
+    <nav class="bg-[#F5F0E8] dark:bg-[#0D1B2A] sticky top-0 z-50">
+        <div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+            <div class="text-2xl font-bold text-[#E85D04] tracking-tight">Dealzy</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-[#1D1C17] dark:text-[#F5F0E8] font-medium hover:text-[#F9A03F] transition-colors duration-200"
+                    href="#">Explore</a>
+                <a class="text-[#1D1C17] dark:text-[#F5F0E8] font-medium hover:text-[#F9A03F] transition-colors duration-200"
+                    href="#">Flash Sales</a>
+                <a class="text-[#1D1C17] dark:text-[#F5F0E8] font-medium hover:text-[#F9A03F] transition-colors duration-200"
+                    href="#">Shops</a>
+                <a class="text-[#1D1C17] dark:text-[#F5F0E8] font-medium hover:text-[#F9A03F] transition-colors duration-200"
+                    href="#">Categories</a>
+            </div>
+            <button
+                class="bg-[#E85D04] text-white px-6 py-2 rounded-[10px] font-semibold active:opacity-80 active:scale-95 transition-all">Sign
+                In</button>
+        </div>
+    </nav>
+    <main>
+        <!-- Hero Header -->
+        <section class="relative py-24 px-6 overflow-hidden">
+            <div class="max-w-7xl mx-auto relative z-10 text-center">
+                <span
+                    class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase mb-6">Partnership
+                    Models</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-on-surface mb-8 tracking-tight leading-tight">
+                    Choose the <span class="text-primary italic">Fuel</span><br />for Your Growth.
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg text-on-surface-variant font-medium">
+                    Whether you are a local boutique or a national enterprise, Dealzy provides the kinetic energy to
+                    accelerate your marketplace presence.
+                </p>
+            </div>
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-secondary-container/10 rounded-full blur-3xl">
+            </div>
+        </section>
+        <!-- Individual Shop Plan (Highlighted/Bento Style) -->
+        <section class="px-6 mb-24">
+            <div class="max-w-7xl mx-auto">
+                <div
+                    class="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-surface-container-lowest p-8 md:p-12 rounded-[16px]">
+                    <div class="lg:col-span-5 flex flex-col justify-center">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="material-symbols-outlined text-primary text-3xl">storefront</span>
+                            <h2 class="text-3xl font-bold">Individual Shop</h2>
+                        </div>
+                        <p class="text-on-surface-variant mb-8 text-lg">Ideal for local boutiques and standalone
+                            businesses looking to dominate their local neighborhood.</p>
+                        <div class="flex items-baseline gap-2 mb-8">
+                            <span class="text-4xl font-bold text-on-surface">Rs. 499 – 999</span>
+                            <span class="text-on-surface-variant">/month</span>
+                        </div>
+                        <button
+                            class="w-full md:w-max px-10 py-4 bg-primary text-white font-bold rounded-[10px] hover:shadow-lg transition-all active:scale-95">Select
+                            Plan</button>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-6 bg-surface-container-low rounded-[16px] flex flex-col gap-3">
+                            <span class="material-symbols-outlined text-primary">location_on</span>
+                            <h4 class="font-bold text-lg">1 Location</h4>
+                            <p class="text-sm text-on-surface-variant">Perfectly curated presence for your single
+                                physical storefront.</p>
+                        </div>
+                        <div class="p-6 bg-surface-container-low rounded-[16px] flex flex-col gap-3">
+                            <span class="material-symbols-outlined text-primary">web</span>
+                            <h4 class="font-bold text-lg">Mini Storefront</h4>
+                            <p class="text-sm text-on-surface-variant">A sleek, mobile-optimized digital page for your
+                                brand.</p>
+                        </div>
+                        <div class="p-6 bg-surface-container-low rounded-[16px] flex flex-col gap-3">
+                            <span class="material-symbols-outlined text-primary">campaign</span>
+                            <h4 class="font-bold text-lg">Active Deal Management</h4>
+                            <p class="text-sm text-on-surface-variant">Launch and pause flash sales in real-time with
+                                zero lag.</p>
+                        </div>
+                        <div class="p-6 bg-surface-container-low rounded-[16px] flex flex-col gap-3">
+                            <span class="material-symbols-outlined text-primary">query_stats</span>
+                            <h4 class="font-bold text-lg">Basic Analytics</h4>
+                            <p class="text-sm text-on-surface-variant">Understand your traffic and conversion at a
+                                glance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Brand HQ Tiers -->
+        <section class="px-6 py-20 bg-surface-container-low">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div class="max-w-xl">
+                        <h2 class="text-4xl font-bold mb-4">Brand HQ Tiers</h2>
+                        <p class="text-on-surface-variant">Unified control for multi-branch empires. Scale your
+                            discounts across cities from a single dashboard.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Brand Starter -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-[16px] flex flex-col h-full border-b-4 border-transparent hover:border-primary transition-all">
+                        <h3 class="text-xl font-bold mb-2">Brand Starter</h3>
+                        <p class="text-sm text-on-surface-variant mb-6">For small regional chains finding their rhythm.
+                        </p>
+                        <div class="flex items-baseline gap-1 mb-8">
+                            <span class="text-3xl font-bold">Rs. 4,999</span>
+                            <span class="text-sm text-on-surface-variant">/mo</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 flex-grow">
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Up to 10 branches
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Centralized HQ Dashboard
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Regional Flash Sales
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-outline-variant rounded-[10px] font-bold text-on-surface hover:bg-surface-container-high transition-colors">Choose
+                            Starter</button>
+                    </div>
+                    <!-- Brand Pro -->
+                    <div
+                        class="bg-on-tertiary-fixed text-on-tertiary p-8 rounded-[16px] flex flex-col h-full relative overflow-hidden transform md:-translate-y-4 shadow-xl">
+                        <div
+                            class="absolute top-0 right-0 bg-secondary-container text-on-secondary-container px-4 py-1 text-[10px] font-black uppercase tracking-widest rounded-bl-lg">
+                            Most Popular</div>
+                        <h3 class="text-xl font-bold mb-2">Brand Pro</h3>
+                        <p class="text-sm opacity-70 mb-6">For state-level chains scaling rapidly.</p>
+                        <div class="flex items-baseline gap-1 mb-8">
+                            <span class="text-3xl font-bold">Rs. 12,999</span>
+                            <span class="text-sm opacity-70">/mo</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 flex-grow">
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-secondary-container text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Up to 50 branches
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-secondary-container text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Advanced Cohort Analytics
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-secondary-container text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Dedicated Account Manager
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-secondary-container text-xl"
+                                    data-weight="fill">check_circle</span>
+                                API Access for POS
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 bg-primary text-white rounded-[10px] font-bold hover:opacity-90 transition-opacity">Choose
+                            Pro</button>
+                    </div>
+                    <!-- Brand Enterprise -->
+                    <div class="bg-surface-container-lowest p-8 rounded-[16px] flex flex-col h-full">
+                        <h3 class="text-xl font-bold mb-2">Brand Enterprise</h3>
+                        <p class="text-sm text-on-surface-variant mb-6">National brands requiring custom scale.</p>
+                        <div class="flex items-baseline gap-1 mb-8">
+                            <span class="text-3xl font-bold">Custom</span>
+                        </div>
+                        <ul class="space-y-4 mb-10 flex-grow">
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Unlimited branches
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                White-label Options
+                            </li>
+                            <li class="flex items-center gap-3 text-sm font-medium">
+                                <span class="material-symbols-outlined text-primary text-xl"
+                                    data-weight="fill">check_circle</span>
+                                Custom Integration Support
+                            </li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-outline-variant rounded-[10px] font-bold text-on-surface hover:bg-surface-container-high transition-colors">Contact
+                            Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Feature Comparison Table -->
+        <section class="px-6 py-24">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center">Feature Comparison</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-separate border-spacing-0">
+                        <thead>
+                            <tr>
+                                <th
+                                    class="p-6 bg-surface-container rounded-tl-[16px] font-bold text-on-surface-variant uppercase text-xs tracking-widest">
+                                    Feature</th>
+                                <th
+                                    class="p-6 bg-surface-container font-bold text-on-surface-variant uppercase text-xs tracking-widest text-center">
+                                    Individual</th>
+                                <th
+                                    class="p-6 bg-surface-container font-bold text-on-surface-variant uppercase text-xs tracking-widest text-center">
+                                    Starter</th>
+                                <th
+                                    class="p-6 bg-surface-container font-bold text-on-surface-variant uppercase text-xs tracking-widest text-center">
+                                    Pro</th>
+                                <th
+                                    class="p-6 bg-surface-container rounded-tr-[16px] font-bold text-on-surface-variant uppercase text-xs tracking-widest text-center">
+                                    Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-surface-container-lowest">
+                            <tr>
+                                <td class="p-6 border-b border-surface-container font-semibold">Branch Limit</td>
+                                <td class="p-6 border-b border-surface-container text-center">1</td>
+                                <td class="p-6 border-b border-surface-container text-center">10</td>
+                                <td class="p-6 border-b border-surface-container text-center">50</td>
+                                <td class="p-6 border-b border-surface-container text-center">Unlimited</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b border-surface-container font-semibold">Analytics Depth</td>
+                                <td class="p-6 border-b border-surface-container text-center text-on-surface-variant">
+                                    Basic</td>
+                                <td class="p-6 border-b border-surface-container text-center text-on-surface-variant">
+                                    Advanced</td>
+                                <td class="p-6 border-b border-surface-container text-center text-on-surface-variant">
+                                    Predictive</td>
+                                <td class="p-6 border-b border-surface-container text-center text-on-surface-variant">
+                                    Custom</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b border-surface-container font-semibold">HQ Control Panel</td>
+                                <td class="p-6 border-b border-surface-container text-center">—</td>
+                                <td class="p-6 border-b border-surface-container text-center">
+                                    <span class="material-symbols-outlined text-primary">check</span>
+                                </td>
+                                <td class="p-6 border-b border-surface-container text-center">
+                                    <span class="material-symbols-outlined text-primary">check</span>
+                                </td>
+                                <td class="p-6 border-b border-surface-container text-center">
+                                    <span class="material-symbols-outlined text-primary">check</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b border-surface-container font-semibold">Support Tier</td>
+                                <td
+                                    class="p-6 border-b border-surface-container text-center text-on-surface-variant text-sm">
+                                    Community</td>
+                                <td
+                                    class="p-6 border-b border-surface-container text-center text-on-surface-variant text-sm">
+                                    Priority Email</td>
+                                <td
+                                    class="p-6 border-b border-surface-container text-center text-on-surface-variant text-sm">
+                                    24/7 Phone</td>
+                                <td
+                                    class="p-6 border-b border-surface-container text-center text-on-surface-variant text-sm">
+                                    SLA Backed</td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 rounded-bl-[16px] font-semibold">API Access</td>
+                                <td class="p-6 text-center text-on-surface-variant">—</td>
+                                <td class="p-6 text-center text-on-surface-variant">—</td>
+                                <td class="p-6 text-center">
+                                    <span class="material-symbols-outlined text-primary">check</span>
+                                </td>
+                                <td class="p-6 rounded-br-[16px] text-center">
+                                    <span class="material-symbols-outlined text-primary">check</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ Section -->
+        <section class="px-6 py-24 bg-surface-container-low">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl font-bold mb-12 text-center">Frequently Asked Questions</h2>
+                <div class="space-y-6">
+                    <div class="bg-surface-container-lowest p-6 rounded-[16px]">
+                        <h4 class="font-bold text-lg mb-2">How does billing work for upgrades?</h4>
+                        <p class="text-on-surface-variant">When you upgrade mid-cycle, we prorate the remaining days of
+                            your current plan and apply them as a credit toward your new tier.</p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-6 rounded-[16px]">
+                        <h4 class="font-bold text-lg mb-2">Are there commissions on delivery partner orders?</h4>
+                        <p class="text-on-surface-variant">Dealzy is a marketplace for discovery. While we connect you
+                            to delivery partners, we take a 0% commission on the transaction, charging only your fixed
+                            monthly subscription.</p>
+                    </div>
+                    <div class="bg-surface-container-lowest p-6 rounded-[16px]">
+                        <h4 class="font-bold text-lg mb-2">Can I manage multiple brands under one HQ?</h4>
+                        <p class="text-on-surface-variant">The Brand Pro and Enterprise plans allow for sub-brand
+                            segmentation within the same HQ dashboard, perfect for holding companies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Final CTA -->
+        <section class="px-6 py-24 overflow-hidden relative">
+            <div class="max-w-7xl mx-auto bg-primary rounded-[24px] p-12 md:p-20 text-center relative overflow-hidden">
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">Ready to curate your growth?</h2>
+                    <p class="text-white/80 text-lg mb-10 max-w-xl mx-auto">Join over 5,000 merchants who have
+                        transformed their local footfall with Dealzy.</p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <button
+                            class="px-10 py-4 bg-white text-primary font-black rounded-[10px] hover:bg-surface-bright transition-colors shadow-xl">Get
+                            Started Now</button>
+                        <button
+                            class="px-10 py-4 bg-primary-container text-white font-bold rounded-[10px] border border-white/20 hover:bg-white/10 transition-colors">Book
+                            a Demo</button>
+                    </div>
+                </div>
+                <!-- Abstract patterns -->
+                <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                    <div class="absolute -top-10 -left-10 w-64 h-64 border-4 border-white rounded-full"></div>
+                    <div class="absolute -bottom-20 -right-20 w-96 h-96 border-8 border-white rounded-full"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#F8F3EB] dark:bg-[#0D1B2A] py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6 max-w-7xl mx-auto">
+            <div>
+                <div class="text-lg font-bold text-[#E85D04] mb-4">Dealzy</div>
+                <p class="text-[#5F5E5A] dark:text-[#E7E2DA] max-w-md mb-6 leading-relaxed">
+                    © 2024 Dealzy Marketplace. The Kinetic Curator. We bridge the gap between local artisan shops and
+                    the high-speed digital consumer.
+                </p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+                        href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+                    <a class="w-10 h-10 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+                        href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="flex flex-col gap-3">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#1D1C17]/40 mb-2">Legal</span>
+                    <a class="text-[#5F5E5A] dark:text-[#E7E2DA] text-sm hover:text-[#E85D04] transition-colors"
+                        href="#">Privacy Policy</a>
+                    <a class="text-[#5F5E5A] dark:text-[#E7E2DA] text-sm hover:text-[#E85D04] transition-colors"
+                        href="#">Terms of Service</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#1D1C17]/40 mb-2">Support</span>
+                    <a class="text-[#5F5E5A] dark:text-[#E7E2DA] text-sm hover:text-[#E85D04] transition-colors"
+                        href="#">Refund Policy</a>
+                    <a class="text-[#5F5E5A] dark:text-[#E7E2DA] text-sm hover:text-[#E85D04] transition-colors"
+                        href="#">Merchant Agreement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

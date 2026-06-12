@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About Dealzy | The Kinetic Curator</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fea443",
+                        "on-primary-fixed": "#360f00",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e7e2da",
+                        "on-secondary-container": "#6d3e00",
+                        "inverse-on-surface": "#f5f0e8",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-tertiary-container": "#fdfcff",
+                        "on-primary-container": "#fffbff",
+                        "on-error": "#ffffff",
+                        "background": "#fef9f1",
+                        "primary-fixed-dim": "#ffb596",
+                        "surface-container-highest": "#e7e2da",
+                        "surface-container-high": "#ece8e0",
+                        "outline-variant": "#e1bfb2",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1d1c17",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#687688",
+                        "on-background": "#1d1c17",
+                        "surface": "#fef9f1",
+                        "secondary-fixed-dim": "#ffb872",
+                        "primary-container": "#c74e00",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "primary-fixed": "#ffdbcd",
+                        "inverse-primary": "#ffb596",
+                        "surface-dim": "#ded9d2",
+                        "outline": "#8d7165",
+                        "tertiary": "#505d6f",
+                        "primary": "#9f3d00",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#a33e00",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "surface-container-low": "#f8f3eb",
+                        "surface-bright": "#fef9f1",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "inverse-surface": "#32302b",
+                        "surface-container": "#f2ede5",
+                        "on-surface-variant": "#594137",
+                        "error-container": "#ffdad6",
+                        "secondary": "#8b5000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .asymmetric-clip {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-[#F5F0E8] font-body text-on-surface">
+    <!-- TopAppBar -->
+    <header class="bg-[#F5F0E8] dark:bg-slate-950 sticky top-0 z-50">
+        <nav class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+            <div class="text-2xl font-bold text-[#E85D04] tracking-tighter font-headline">Dealzy</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">Explore</a>
+                <a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#E85D04] transition-colors duration-200"
+                    href="#">Deals</a>
+                <a class="text-[#E85D04] font-semibold border-b-2 border-[#E85D04] pb-1" href="#">About Us</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <span
+                    class="material-symbols-outlined text-slate-600 cursor-pointer hover:text-[#E85D04] transition-all"
+                    data-icon="notifications">notifications</span>
+                <span
+                    class="material-symbols-outlined text-slate-600 cursor-pointer hover:text-[#E85D04] transition-all"
+                    data-icon="person">person</span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative px-6 pt-20 pb-32 overflow-hidden">
+            <div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 z-10">
+                    <span
+                        class="text-[#E85D04] font-headline font-bold uppercase tracking-widest text-xs mb-4 block">India-First
+                        Vision</span>
+                    <h1
+                        class="text-6xl md:text-8xl font-headline font-extrabold text-on-surface leading-[0.9] tracking-tighter mb-8">
+                        The <span class="text-[#E85D04]">Dealzy</span> Story
+                    </h1>
+                    <p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+                        Born in the heart of chaotic bazaars and high-end tech parks, we are the digital bridge between
+                        your city's best kept secrets and your front door.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-surface-container-lowest p-6 rounded-2xl flex flex-col min-w-[160px]">
+                            <span class="text-4xl font-headline font-extrabold text-[#E85D04]">10+</span>
+                            <span class="text-sm font-label uppercase tracking-wider text-on-surface-variant">Cities
+                                Targeted</span>
+                        </div>
+                        <div class="bg-surface-container-lowest p-6 rounded-2xl flex flex-col min-w-[160px]">
+                            <span class="text-4xl font-headline font-extrabold text-[#E85D04]">M+</span>
+                            <span class="text-sm font-label uppercase tracking-wider text-on-surface-variant">Potential
+                                Users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative h-[500px]">
+                    <div
+                        class="absolute inset-0 bg-secondary-fixed rounded-[40px] transform rotate-3 scale-105 opacity-20">
+                    </div>
+                    <img class="w-full h-full object-cover rounded-[40px] relative z-10 grayscale-[30%] hover:grayscale-0 transition-all duration-700"
+                        data-alt="vibrant indian street market with colorful shop fronts and crowds of people walking during daylight, cinematic street photography style"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOfP8VwbTPl5xHkJxlP3nyKH915SaRY6HiENZ52VSAyMmUwcqQbVN8lcDp88nfqM3I7hivsbcK9TByFK_DTdL3z71IGt4VNk-7WsyfkT83iQADsYylntR3E9Xhs_tijzJL5i3drPA8-NRS30OXAPgGxV_Tes09sLYGMvk_t1ZzftINKwLYUem8CnPSSMzRqjOGpDNVg0Pb2yupp4u8nTQNZdOhtdZYCelkgCpCGji0XM9YGOr4K70Mz249dSzHoCBEMEJI4fA8XHA" />
+                </div>
+            </div>
+        </section>
+        <!-- Mission Section: Bento Style -->
+        <section class="bg-surface-container-low py-24 px-6">
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                    <div
+                        class="md:col-span-8 bg-surface-container-lowest p-12 rounded-[32px] flex flex-col justify-end min-h-[400px]">
+                        <h2 class="text-sm font-label uppercase tracking-[0.2em] text-[#E85D04] mb-6">Our Mission</h2>
+                        <h3 class="text-4xl md:text-6xl font-headline font-bold text-on-surface leading-tight">
+                            Making every <span class="bg-[#F9A03F] px-2 text-white">deal</span> visible in a world of
+                            noise.
+                        </h3>
+                    </div>
+                    <div class="md:col-span-4 bg-[#0D1B2A] p-12 rounded-[32px] flex flex-col justify-center">
+                        <span class="material-symbols-outlined text-[#F9A03F] text-6xl mb-6"
+                            data-icon="explore">explore</span>
+                        <h4 class="text-white text-2xl font-headline font-bold mb-4">The Kinetic Curator</h4>
+                        <p class="text-slate-400 leading-relaxed">
+                            We don't just aggregate; we curate. Every listing on Dealzy is verified for intent, value,
+                            and speed.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Values Section -->
+        <section class="py-32 px-6">
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="mb-20 text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tighter">Our Editorial DNA
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <!-- Value 1 -->
+                    <div class="group">
+                        <div
+                            class="w-16 h-16 bg-[#F9A03F] bg-opacity-10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#F9A03F] transition-all duration-300">
+                            <span class="material-symbols-outlined text-[#F9A03F] group-hover:text-white"
+                                data-icon="favorite">favorite</span>
+                        </div>
+                        <h4 class="text-2xl font-headline font-bold mb-4">Warm and Trustworthy</h4>
+                        <p class="text-on-surface-variant leading-relaxed">
+                            We treat every transaction as a relationship. No fine print, no hidden catches—just pure
+                            value delivered with a human touch.
+                        </p>
+                    </div>
+                    <!-- Value 2 -->
+                    <div class="group">
+                        <div
+                            class="w-16 h-16 bg-[#E85D04] bg-opacity-10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#E85D04] transition-all duration-300">
+                            <span class="material-symbols-outlined text-[#E85D04] group-hover:text-white"
+                                data-icon="bolt">bolt</span>
+                        </div>
+                        <h4 class="text-2xl font-headline font-bold mb-4">Fast and Decisive</h4>
+                        <p class="text-on-surface-variant leading-relaxed">
+                            In the kinetic world of commerce, speed is the ultimate currency. We curate deals that match
+                            the pace of your life.
+                        </p>
+                    </div>
+                    <!-- Value 3 -->
+                    <div class="group">
+                        <div
+                            class="w-16 h-16 bg-[#185FA5] bg-opacity-10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-[#185FA5] transition-all duration-300">
+                            <span class="material-symbols-outlined text-[#185FA5] group-hover:text-white"
+                                data-icon="lightbulb">lightbulb</span>
+                        </div>
+                        <h4 class="text-2xl font-headline font-bold mb-4">Smart Not Corporate</h4>
+                        <p class="text-on-surface-variant leading-relaxed">
+                            We're a team of engineers and shoppers. We build intelligent discovery, not just another
+                            automated advertising platform.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Team/Vision Highlight -->
+        <section class="mb-32 px-6">
+            <div class="max-w-screen-2xl mx-auto rounded-[48px] overflow-hidden bg-[#0D1B2A] relative">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <div class="p-16 md:p-24 flex flex-col justify-center relative z-10">
+                        <h2 class="text-4xl md:text-5xl font-headline font-black text-white mb-8 leading-tight">
+                            India's #1 geo-based discovery platform.
+                        </h2>
+                        <p class="text-slate-300 text-lg mb-12 max-w-md">
+                            By leveraging hyper-local data and editorial curation, Dealzy brings the best of your
+                            neighborhood directly to your fingertips.
+                        </p>
+                        <button
+                            class="bg-[#E85D04] text-white font-headline font-bold py-4 px-10 rounded-xl w-fit hover:scale-105 active:opacity-80 transition-all">
+                            Partner with Us
+                        </button>
+                    </div>
+                    <div class="relative h-[400px] lg:h-auto overflow-hidden">
+                        <img class="w-full h-full object-cover opacity-60"
+                            data-alt="abstract tech visualization with data points over a map of india city streets, digital navy and gold aesthetic"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsKE1dHl29rzo6KA_-14N-Q5IQHcpuko2eE02vIcacMufTksmEzsiCga3uR0MH4xm3NTKxv8YK9gOWUAuQw1xHq89Bg1SPyq5jFwlUSY83c81eb0wfbbGip-ocslCu8a_gsdVkdxGBE5biEp6ubBtsidL-JMr4vM6OPYjGb-JsiTvwGaZNvq06mT7unLmlU1t5DvaQUh9Zs6aaTA0gel9qvmXbYv2N-y4WeTRWNbV05klyEBKT7E5_sPeeHpy61_RR7gi3MLfM50o" />
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#0D1B2A] via-transparent to-transparent">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#0D1B2A] dark:bg-black text-white w-full px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="col-span-1 md:col-span-1">
+            <div class="text-xl font-black text-white mb-6 font-headline">Dealzy</div>
+            <p class="text-slate-400 text-sm leading-relaxed font-body">
+                The Kinetic Curator of Commerce. Discover the heartbeat of your city through curated deals.
+            </p>
+        </div>
+        <div>
+            <h5 class="font-headline font-bold text-[#F9A03F] mb-6">Company</h5>
+            <ul class="space-y-4">
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">About Us</a></li>
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">Careers</a></li>
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">Partner with Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-headline font-bold text-[#F9A03F] mb-6">Support</h5>
+            <ul class="space-y-4">
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">Help Center</a></li>
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">Contact</a></li>
+                <li><a class="text-slate-300 hover:text-white transition-all text-sm" href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-headline font-bold text-[#F9A03F] mb-6">Subscribe</h5>
+            <div class="flex">
+                <input
+                    class="bg-slate-800 border-none rounded-l-xl px-4 py-2 w-full text-sm focus:ring-1 focus:ring-[#F9A03F]"
+                    placeholder="Email" type="text" />
+                <button class="bg-[#E85D04] px-4 py-2 rounded-r-xl transition-all hover:opacity-80">
+                    <span class="material-symbols-outlined text-white" data-icon="send">send</span>
+                </button>
+            </div>
+            <div class="mt-8 text-xs text-slate-500 font-body">
+                © 2024 Dealzy India. The Kinetic Curator of Commerce.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+    <title>Select Delivery - Dealzy</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e7e2da",
+                        "surface-tint": "#a33e00",
+                        "surface-container": "#f2ede5",
+                        "on-primary-fixed-variant": "#7c2e00",
+                        "tertiary-fixed": "#d6e4f9",
+                        "on-tertiary-fixed-variant": "#3a4859",
+                        "tertiary-container": "#687688",
+                        "surface-container-low": "#f8f3eb",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "background": "#fef9f1",
+                        "primary": "#9f3d00",
+                        "outline-variant": "#e1bfb2",
+                        "primary-fixed-dim": "#ffb596",
+                        "on-primary-container": "#fffbff",
+                        "tertiary": "#505d6f",
+                        "on-surface": "#1d1c17",
+                        "on-tertiary-container": "#fdfcff",
+                        "on-secondary-fixed": "#2d1600",
+                        "inverse-on-surface": "#f5f0e8",
+                        "on-surface-variant": "#594137",
+                        "on-secondary-fixed-variant": "#6a3b00",
+                        "outline": "#8d7165",
+                        "surface-bright": "#fef9f1",
+                        "primary-container": "#c74e00",
+                        "primary-fixed": "#ffdbcd",
+                        "secondary-fixed-dim": "#ffb872",
+                        "on-tertiary-fixed": "#0f1c2c",
+                        "inverse-primary": "#ffb596",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e7e2da",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffdcbf",
+                        "on-background": "#1d1c17",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#ece8e0",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fea443",
+                        "secondary": "#8b5000",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#bac8dc",
+                        "on-secondary-container": "#6d3e00",
+                        "on-primary-fixed": "#360f00",
+                        "inverse-surface": "#32302b",
+                        "surface": "#fef9f1",
+                        "surface-dim": "#ded9d2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f0e8;
+        }
+
+        .editorial-shadow {
+            box-shadow: 0 4px 20px -2px rgba(29, 28, 23, 0.04);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface select-none">
+    <!-- TopAppBar (From JSON) -->
+    <header class="fixed top-0 w-full z-50 flex items-center px-4 h-16 w-full bg-[#F5F0E8] dark:bg-slate-950">
+        <div class="flex items-center gap-4 w-full">
+            <button
+                class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-orange-50 dark:hover:bg-slate-800 transition-colors duration-200">
+                <span class="material-symbols-outlined text-[#E85D04] dark:text-orange-500">arrow_back</span>
+            </button>
+            <h1 class="font-['Plus_Jakarta_Sans'] font-semibold text-lg text-on-surface">Select Delivery</h1>
+        </div>
+    </header>
+    <main class="pt-20 pb-28 px-4 max-w-md mx-auto">
+        <!-- Order Summary Section -->
+        <section class="mb-6">
+            <div
+                class="bg-surface-container-lowest rounded-[16px] p-5 shadow-sm border-[0.5px] border-surface-variant/30">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h3 class="font-headline font-bold text-on-surface text-base mb-1">Order Summary</h3>
+                        <p class="font-body text-sm text-on-surface-variant">2x McSpicy Burger</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-body font-bold text-lg text-on-surface">₹738</p>
+                    </div>
+                </div>
+                <div class="bg-surface-container-high rounded-[10px] p-3 flex items-start gap-3 mt-4 group">
+                    <span class="material-symbols-outlined text-primary text-xl mt-0.5">location_on</span>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-center mb-0.5">
+                            <span
+                                class="font-label text-[10px] uppercase tracking-wider font-bold text-on-surface-variant">Delivery
+                                Address</span>
+                            <button class="text-xs font-bold text-primary">Edit</button>
+                        </div>
+                        <p class="font-body text-sm text-on-surface leading-snug">H-24, 5th Floor, Skyview Towers,
+                            Sector 44, Gurgaon</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Delivery Partner Grid -->
+        <div class="flex justify-between items-center mb-4">
+            <h2 class="font-headline font-extrabold text-xl tracking-tight text-on-surface">Choose Delivery</h2>
+            <span
+                class="font-label text-[10px] uppercase font-bold text-primary-container bg-primary-fixed px-2 py-1 rounded-full">Best
+                Prices</span>
+        </div>
+        <div class="grid grid-cols-1 gap-4">
+            <!-- Zomato -->
+            <div
+                class="bg-surface-container-lowest rounded-[16px] p-4 flex flex-col border-[0.5px] border-surface-variant/40 group">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 flex items-center justify-center overflow-hidden">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Minimalist red and white logo of a popular food delivery service on a clean background"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnymInoUbAII4x8RzdZNcapxDiXAaGTnqu8724AiX0Ch1F2r3Ik72Xwyx1kyI_qiuNICFpS8hCa5dA6ItYbHb-NdB_jkbqYcGPWc57hdlfoYO3SIgfVQr8wxhTLOZBLqWAYPOalHNvXMq38EIxUphn4yA0Ii59xveHRKgUOCAQZy0A2CJrQoQxhCPycza19n1xLNDBkEX5TlDqA8PYW_oZivQGqlEf_p3zdkfcbor9KVqyEsrxO5ChB_jZwJLCXKyRduRNIkzmgU0" />
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-bold text-lg text-on-surface">Zomato</h3>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-sm text-on-surface-variant">schedule</span>
+                                <span class="font-body text-sm text-on-surface-variant">15-20 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-body font-bold text-primary text-lg">₹29</p>
+                        <p class="font-label text-[10px] text-on-surface-variant uppercase">Delivery Fee</p>
+                    </div>
+                </div>
+                <button
+                    class="w-full bg-[#E85D04] text-white font-headline font-bold py-3.5 rounded-[10px] shadow-[0_4px_12px_rgba(232,93,4,0.2)] active:scale-[0.98] transition-all">
+                    Order via Zomato
+                </button>
+            </div>
+            <!-- Swiggy -->
+            <div
+                class="bg-surface-container-lowest rounded-[16px] p-4 flex flex-col border-[0.5px] border-surface-variant/40">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center overflow-hidden">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Abstract orange and white branding representing a fast courier delivery platform"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5anwHkLelyXlvsZle22Ef6kHwz8P12JUs4uhfE_ekXOc4n4oc3DX6Holj_JvcZY3gLUY3eFM7sGJC8sBpvG61PcQUZ2YSSy8usnFGtFF2h9N6dleDtPW7yZlikvG0XNNCMm8ig7rkjeD7jjie5wQUESKUMFLSVH9O9S7UZl6LMPLFRFHPgW0_jqsNnUPpU8-OB9rWbe0QvgDgVJNMEnPPxlJoSpYObtQfYl7fXmEafOKccztbTTaKaSMkaJVXcH846YhpvCTTCqY" />
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-bold text-lg text-on-surface">Swiggy</h3>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-sm text-on-surface-variant">schedule</span>
+                                <span class="font-body text-sm text-on-surface-variant">18-22 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-body font-bold text-primary text-lg">₹35</p>
+                        <p class="font-label text-[10px] text-on-surface-variant uppercase">Delivery Fee</p>
+                    </div>
+                </div>
+                <button
+                    class="w-full border-[1.5px] border-primary text-primary font-headline font-bold py-3.5 rounded-[10px] active:scale-[0.98] transition-all">
+                    Order via Swiggy
+                </button>
+            </div>
+            <!-- Dunzo (Flash Style Highlight) -->
+            <div class="bg-[#0D1B2A] rounded-[16px] p-4 flex flex-col border-[0.5px] border-slate-700">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-teal-900 flex items-center justify-center overflow-hidden">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Teal colored delivery app logo with modern geometric typography on a dark background"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgUEfrsYvoFz2XvFTZf1vOuHRxUiUkizE8LIRLZDbsQmhRi4EGNkV8v9NziQ4PlEnqBlqloMvB1sD0MjF0hYD9XctW_mb_sg3KFpkznKoeWWqOyunkYipSQ_p8Xb2UmJq44_DRHP5l978vrFxBJQE_vx0bJRRp5y_-7Hu3qIAndepoc9QVwg53B7stSEFpaXvsFAZIwikOxYae_oSjO7gbs7QFZhuoXfwxQrmMK7qLNFYOVoapACemJ5x-mujdv7swvB8-XA3NWsI" />
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-bold text-lg text-white">Dunzo</h3>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-sm text-[#F9A03F]">bolt</span>
+                                <span class="font-body text-sm text-slate-300">25 min • Flash</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-body font-bold text-[#F9A03F] text-lg">₹45</p>
+                        <p class="font-label text-[10px] text-slate-400 uppercase">Express Fee</p>
+                    </div>
+                </div>
+                <button
+                    class="w-full bg-[#F9A03F] text-[#0D1B2A] font-headline font-extrabold py-3.5 rounded-[10px] active:scale-[0.98] transition-all">
+                    Order via Dunzo
+                </button>
+            </div>
+            <!-- Rapido Parcel -->
+            <div
+                class="bg-surface-container-lowest rounded-[16px] p-4 flex flex-col border-[0.5px] border-surface-variant/40">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-yellow-50 flex items-center justify-center overflow-hidden">
+                            <img class="w-full h-full object-cover"
+                                data-alt="Yellow and black speed themed icon for a bike taxi and parcel service"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3br5BmkpVIK7r8yrz3putR6t7GejBi2mWc-p5_nk--qCYCMXM4V0WtZP77LghGDkAXAEvs9lEq64PLQmynHqpZy4f58vI8e2DUGbVnf8WUpbi1FBLrGtWI1JoR6SrtfOOr6JlT7yYDuTYxBV2hiAdEsRhiG0hUWRXEW4cV-07ZdLJYbivjQ9woI-q1j1D4P06CpgrrSRZaUYeQyhEdqANx74U5HjTqXO3IvR0YlVwLSPZ5Andx3KNIL95fjrtD1xnFMMHhaBeMAI" />
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-bold text-lg text-on-surface">Rapido</h3>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-sm text-on-surface-variant">moped</span>
+                                <span class="font-body text-sm text-on-surface-variant">20 min</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-body font-bold text-primary text-lg">₹30</p>
+                        <p class="font-label text-[10px] text-on-surface-variant uppercase">Parcel Fee</p>
+                    </div>
+                </div>
+                <button
+                    class="w-full border-[1.5px] border-primary/20 text-on-surface font-headline font-bold py-3.5 rounded-[10px] active:scale-[0.98] transition-all">
+                    Order via Rapido
+                </button>
+            </div>
+        </div>
+    </main>
+    <!-- BottomNavBar (From JSON) -->
+    <nav
+        class="fixed bottom-0 w-full z-50 rounded-t-2xl bg-white dark:bg-slate-900 border-t border-[#F8F3EB] dark:border-slate-800 shadow-[0_-4px_24px_rgba(0,0,0,0.06)] flex justify-around items-center h-20 px-2 pb-safe">
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:scale-95 transition-transform hover:text-[#E85D04]"
+            href="#">
+            <span class="material-symbols-outlined">local_offer</span>
+            <span class="font-['Inter'] text-[10px] uppercase tracking-wider font-medium">Deals</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:scale-95 transition-transform hover:text-[#E85D04]"
+            href="#">
+            <span class="material-symbols-outlined">explore</span>
+            <span class="font-['Inter'] text-[10px] uppercase tracking-wider font-medium">Explore</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:scale-95 transition-transform hover:text-[#E85D04]"
+            href="#">
+            <span class="material-symbols-outlined">bolt</span>
+            <span class="font-['Inter'] text-[10px] uppercase tracking-wider font-medium">Flash</span>
+        </a>
+        <!-- Orders is Active -->
+        <a class="flex flex-col items-center justify-center text-[#E85D04] dark:text-orange-400 font-bold active:scale-95 transition-transform"
+            href="#">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+            <span class="font-['Inter'] text-[10px] uppercase tracking-wider">Orders</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:scale-95 transition-transform hover:text-[#E85D04]"
+            href="#">
+            <span class="material-symbols-outlined">person</span>
+            <span class="font-['Inter'] text-[10px] uppercase tracking-wider font-medium">Profile</span>
+        </a>
+    </nav>
+</body>
+
+</html>

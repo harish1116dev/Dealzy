@@ -1,0 +1,88 @@
+DEALZY — Pages Implementation Status
+Last updated: 2026-04-06
+
+Legend:
+- DONE    = page has real UI (not placeholder)
+- PENDING = still scaffold/placeholder; needs full implementation
+
+============================================================
+SECTION A — PUBLIC PAGES (9)
+============================================================
+- DONE    /                      -> src/features/pages/page.tsx/Page.tsx
+- DONE    /login                 -> src/features/pages/login/Page.tsx
+- DONE    /signup/user           -> src/features/pages/signup/user/Page.tsx
+- DONE    /signup/shop           -> src/features/pages/signup/shop/Page.tsx
+- DONE    /signup/brand          -> src/features/pages/signup/brand/Page.tsx
+- DONE    /forgot-password       -> src/features/pages/forgot-password/Page.tsx
+- DONE    /pricing               -> src/features/pages/pricing/Page.tsx
+- DONE    /about                 -> src/features/pages/about/Page.tsx
+- DONE    /contact               -> src/features/pages/contact/Page.tsx
+
+============================================================
+SECTION B — USER-FACING PAGES (14)
+============================================================
+- DONE    /map                                   -> src/features/pages/map/Page.tsx
+- DONE    /shop/[shopId]                         -> src/features/pages/shop/by-shopId/Page.tsx
+- DONE    /brand/[brandId]                       -> src/features/pages/brand/by-brandId/Page.tsx
+- DONE    /shop/[shopId]/products                -> src/features/pages/shop/by-shopId/products/Page.tsx
+- DONE    /shop/[shopId]/products/[productId]    -> src/features/pages/shop/by-shopId/products/by-productId/Page.tsx
+- DONE    /deal/[dealId]                         -> src/features/pages/deal/by-dealId/Page.tsx
+- DONE    /order/[shopId]                        -> src/features/pages/order/by-shopId/Page.tsx
+- DONE    /ride/[shopId]                         -> src/features/pages/ride/by-shopId/Page.tsx
+- DONE    /saved                                 -> src/features/pages/saved/Page.tsx
+- DONE    /redemptions                           -> src/features/pages/redemptions/Page.tsx
+- DONE    /notifications                         -> src/features/pages/notifications/Page.tsx
+- DONE    /profile                               -> src/features/pages/profile/Page.tsx
+- DONE    /loyalty/[shopId]                      -> src/features/pages/loyalty/by-shopId/Page.tsx
+- DONE    /search                                -> src/features/pages/search/Page.tsx
+
+============================================================
+SECTION C — SHOP OWNER DASHBOARD (10)
+============================================================
+- DONE    /dashboard/shop                    -> src/features/pages/dashboard/shop/Page.tsx
+- DONE    /dashboard/shop/register           -> src/features/pages/dashboard/shop/register/Page.tsx
+- DONE    /dashboard/shop/deals              -> src/features/pages/dashboard/shop/deals/Page.tsx
+- DONE    /dashboard/shop/products           -> src/features/pages/dashboard/shop/products/Page.tsx
+- DONE    /dashboard/shop/analytics          -> src/features/pages/dashboard/shop/analytics/Page.tsx
+- DONE    /dashboard/shop/settings           -> src/features/pages/dashboard/shop/settings/Page.tsx
+- DONE    /dashboard/shop/billing            -> src/features/pages/dashboard/shop/billing/Page.tsx
+- DONE    /dashboard/shop/loyalty            -> src/features/pages/dashboard/shop/loyalty/Page.tsx
+
+============================================================
+SECTION D — BRAND HQ DASHBOARD (8)
+============================================================
+- DONE    /dashboard/brand                   -> src/features/pages/dashboard/brand/Page.tsx
+- DONE    /dashboard/brand/branches          -> src/features/pages/dashboard/brand/branches/Page.tsx
+- DONE    /dashboard/brand/branches/new      -> src/features/pages/dashboard/brand/branches/new/Page.tsx
+- DONE    /dashboard/brand/branches/[id]/edit-> src/features/pages/dashboard/brand/branches/by-branchId/edit/Page.tsx
+- DONE    /dashboard/brand/deals/new         -> src/features/pages/dashboard/brand/deals/new/Page.tsx
+- DONE    /dashboard/brand/deals             -> src/features/pages/dashboard/brand/deals/Page.tsx
+- DONE    /dashboard/brand/analytics         -> src/features/pages/dashboard/brand/analytics/Page.tsx
+- DONE    /dashboard/brand/settings          -> src/features/pages/dashboard/brand/settings/Page.tsx
+- DONE    /dashboard/branch                  -> src/features/pages/dashboard/branch/Page.tsx
+
+============================================================
+SECTION E — ADMIN PANEL (13)
+============================================================
+- DONE    /admin                             -> src/features/pages/admin/Page.tsx
+- DONE    /admin/approvals/shops             -> src/features/pages/admin/approvals/shops/Page.tsx
+- DONE    /admin/approvals/brands            -> src/features/pages/admin/approvals/brands/Page.tsx
+- DONE    /admin/location-requests           -> src/features/pages/admin/location-requests/Page.tsx
+- DONE    /admin/users                       -> src/features/pages/admin/users/Page.tsx
+- DONE    /admin/shops                       -> src/features/pages/admin/shops/Page.tsx
+- DONE    /admin/brands                      -> src/features/pages/admin/brands/Page.tsx
+- DONE    /admin/deals                       -> src/features/pages/admin/deals/Page.tsx
+- DONE    /admin/analytics                   -> src/features/pages/admin/analytics/Page.tsx
+- DONE    /admin/subscriptions               -> src/features/pages/admin/subscriptions/Page.tsx
+- DONE    /admin/delivery-partners           -> src/features/pages/admin/delivery-partners/Page.tsx
+- DONE    /admin/notifications               -> src/features/pages/admin/notifications/Page.tsx
+- DONE    /admin/support                     -> src/features/pages/admin/support/Page.tsx
+
+============================================================
+EXTRA ROUTES (create/edit screens mentioned in spec)
+============================================================
+- DONE    /dashboard/shop/deals/new                 -> src/features/pages/dashboard/shop/deals/new/Page.tsx
+- DONE    /dashboard/shop/deals/[dealId]/edit       -> src/features/pages/dashboard/shop/deals/by-dealId/edit/Page.tsx
+- DONE    /dashboard/shop/products/new              -> src/features/pages/dashboard/shop/products/new/Page.tsx
+- DONE    /dashboard/shop/products/[productId]/edit -> src/features/pages/dashboard/shop/products/by-productId/edit/Page.tsx
+
